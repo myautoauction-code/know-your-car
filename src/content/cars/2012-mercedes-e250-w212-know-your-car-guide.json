@@ -1,0 +1,204 @@
+{
+  "make": "Mercedes-Benz",
+  "model": "E250",
+  "chassisCode": "W212",
+  "year": "2012",
+  "segment": "Euro Executive Sedan",
+  "verdict": "INSPECT",
+  "verdictSummary": "The 2012 Mercedes-Benz E250 W212 offers executive-class comfort and solid chassis durability for a modest entry price, but deferred maintenance on its M271 EVO engine can trigger massive bills. Buyers must carefully verify the timing chain, cam adjusters, and cooling system before purchasing to avoid immediate four-figure repair costs.",
+  "targetMileageKm": "135,000-140,000 km+",
+  "marketPriceRangeRm": "RM 23,800 - RM 45,800",
+  "tenYearCostRm": "RM 4,500 - RM 7,000/year ongoing",
+  "summary": "This guide provides a comprehensive used-buyer evaluation for the 2012 Mercedes-Benz E250 W212 in Malaysia, focusing on common mechanical failures, realistic maintenance costs, and inspection strategies. It is designed for used car buyers seeking executive comfort who want to avoid hidden financial pitfalls.",
+  "topFaults": [
+    "M271 timing chain stretch and cam adjuster failure",
+    "Cam magnet solenoid oil leaks wicking into the wiring harness",
+    "7G-Tronic Plus conductor plate and VGS speed-sensor failure",
+    "High-pressure fuel pump (HPFP) rail pressure loss and carbon build-up",
+    "Heat-brittle thermostat housing, coolant pipes, and cracked PCV hoses"
+  ],
+  "tags": [
+    "Budget Tier: RM 25k-45k",
+    "Fuel Type: Petrol Turbo",
+    "Engine Code: M271 DE18 AL",
+    "Drivetrain: RWD"
+  ],
+  "variants": [
+    {
+      "name": "E200 CGI BlueEFFICIENCY (CKD)",
+      "engine": "1.8L Turbo I4 (M271 DE18 AL / 271.820)",
+      "transmission": "5G-Tronic (early) / 7G-Tronic Plus (2012)",
+      "years": "2012",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Elegance / Avantgarde trim; softer tune with 184 PS / 270 Nm."
+    },
+    {
+      "name": "E250 CGI Avantgarde (CKD Pekan)",
+      "engine": "1.8L Turbo I4 (M271 DE18 AL / 271.860)",
+      "transmission": "5G-Tronic (2010-11) / 7G-Tronic Plus (2012)",
+      "years": "2012",
+      "recommendation": "RECOMMENDED",
+      "notes": "Official MBM volume spec with 204 PS / 310 Nm."
+    },
+    {
+      "name": "E250 1.8 AMG Sport (CBU Recond / Spec)",
+      "engine": "1.8L Turbo I4 (M271 DE18 AL / 271.860)",
+      "transmission": "7G-Tronic Plus (column stalk + paddles)",
+      "years": "2012",
+      "recommendation": "RECOMMENDED",
+      "notes": "UK/Japan CBU or kitted CKD; lowered suspension, AMG kit."
+    },
+    {
+      "name": "E300 Avantgarde (CKD Pekan)",
+      "engine": "3.0L NA V6 (M272 KE30)",
+      "transmission": "7G-Tronic / 7G-Tronic Plus",
+      "years": "2012",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Smooth V6 flagship; higher RM 2,125/yr road tax."
+    },
+    {
+      "name": "E350 (CBU / Private Import)",
+      "engine": "3.5L NA V6 (M272 / M276)",
+      "transmission": "7G-Tronic / 7G-Tronic Plus",
+      "years": "2012",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Rare in Malaysia; grey-import spec only."
+    }
+  ],
+  "diagnosticThresholds": [
+    {
+      "mileageKm": "50,000 - 160,000",
+      "system": "Engine",
+      "fault": "M271 Timing Chain & Cam Adjusters",
+      "obdCodes": "P0016, P0017, P001177, P001477",
+      "symptoms": "Xentry cam adaptation > ±3° or 2-8 s cold-start rattle",
+      "repairCostRm": "RM 4,000 - RM 7,500",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "80,000 - 140,000",
+      "system": "Electrical",
+      "fault": "Cam Magnet Solenoids",
+      "obdCodes": "Visual oil trace",
+      "symptoms": "Oil leaks through front magnet plugs wicking into engine ECU",
+      "repairCostRm": "RM 500 - RM 1,500",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "200,000 - 250,000",
+      "system": "Transmission",
+      "fault": "7G-Tronic Plus Conductor Plate",
+      "obdCodes": "0741, 2783, 0721",
+      "symptoms": "Conductor plate / VGS speed-sensor failure (limp mode); torque-converter lockup shudder",
+      "repairCostRm": "RM 2,000 - RM 5,500",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "100,000 - 150,000",
+      "system": "Fuel System",
+      "fault": "High-Pressure Fuel Pump (HPFP)",
+      "obdCodes": "P0087",
+      "symptoms": "Rail pressure loss causing long cranking; rough cold idle / misfire counters",
+      "repairCostRm": "RM 1,500+",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "100,000 - 140,000",
+      "system": "Cooling",
+      "fault": "Cooling System & PCV",
+      "obdCodes": "P0171",
+      "symptoms": "Heat-brittle thermostat housing, plastic coolant bleed pipes, water pump leaks, cracked PCV hoses",
+      "repairCostRm": "RM 2,500+",
+      "severity": "HIGH"
+    }
+  ],
+  "ownerConsensus": {
+    "summary": "Owners praise the robust steel-sprung chassis and comfortable ride quality, but strongly emphasize that the M271 EVO powertrain requires strict preventative maintenance and shorter oil change intervals.",
+    "strengths": [
+      "Solid non-Airmatic steel-sprung chassis with excellent cabin insulation and switchgear durability",
+      "Accessible Tier-1 parts ecosystem with readily available OES components in Klang Valley",
+      "Smooth 7G-Tronic Plus transmission performance when serviced regularly"
+    ],
+    "weaknesses": [
+      "Conditional M271 EVO timing durability requiring half-interval oil changes (8,000-10,000 km)",
+      "Tropical heat accelerates degradation of plastic coolant pipes, mounts, and air-conditioning compressors",
+      "Electronic Steering Lock (ESL) motor failure creates a sudden immobiliser risk"
+    ],
+    "mechanicQuote": "Halving Mercedes' factory oil interval to 8,000-10,000 km is the single biggest factor separating a 250,000 km engine from stretched chains and worn cam adjusters."
+  },
+  "ownershipCosts": [
+    {
+      "category": "Service A (Oil & Filter)",
+      "annualRm": "RM 550 - RM 900",
+      "tenYearRm": "RM 5,500 - RM 9,000",
+      "notes": "Done every 8k-10k km"
+    },
+    {
+      "category": "Service B (Major + Spark Plugs)",
+      "annualRm": "RM 1,200 - RM 1,800",
+      "tenYearRm": "RM 12,000 - RM 18,000",
+      "notes": "Includes filters and plugs"
+    },
+    {
+      "category": "Road Tax",
+      "annualRm": "RM 279",
+      "tenYearRm": "RM 2,790",
+      "notes": "1,796 cc private saloon tier"
+    },
+    {
+      "category": "Insurance & Special Perils",
+      "annualRm": "~RM 1,600",
+      "tenYearRm": "~RM 16,000",
+      "notes": "Comprehensive with flood cover"
+    }
+  ],
+  "rivals": [
+    {
+      "name": "BMW 520i / 528i (F10)",
+      "years": "2010-2012",
+      "priceRangeRm": "RM 24,500 - RM 35,800",
+      "comparison": "Superior 8-speed ZF automatic and handling, but features N20 timing chain and coolant wear risks."
+    },
+    {
+      "name": "Audi A6 2.0 TFSI (C7)",
+      "years": "2012-2014",
+      "priceRangeRm": "RM 18,000 - RM 35,000",
+      "comparison": "Roomier cabin and modern interior, but features an FWD layout with costly CVT/mechatronic upkeep."
+    },
+    {
+      "name": "Lexus GS 250 (L10)",
+      "years": "2012+",
+      "priceRangeRm": "RM 36,620+ (New era comparison)",
+      "comparison": "Higher long-term mechanical reliability, but slower acceleration and a higher RM 874+ road tax."
+    }
+  ],
+  "ppiChecklist": [
+    {
+      "area": "Documentation",
+      "item": "Geran & CBU Import History",
+      "redFlag": "Mismatch in build year or unverified recond auction history; console shifter instead of column stalk."
+    },
+    {
+      "area": "Engine Bay",
+      "item": "Cold-Start Acoustic Test",
+      "redFlag": "2 to 8 second metallic timing rattle on stone-cold startup."
+    },
+    {
+      "area": "Wiring Harness",
+      "item": "Cam-Magnet Check",
+      "redFlag": "Oil wicking into the electrical harness from cam magnet plugs."
+    },
+    {
+      "area": "Underbody",
+      "item": "Hoist Inspection",
+      "redFlag": "Rear subframe rust (especially on UK CBU imports), coolant hose leaks, and collapsed engine mounts."
+    }
+  ],
+  "slug": "2012-mercedes-e250-w212-know-your-car-guide",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases/download/guides-archive/2012-mercedes-e250-w212-know-your-car-guide.pdf",
+  "driveFileId": "1SAj74tADR59NA_HoAsETzTK0vfnwuL3P",
+  "safeFilename": "2012-mercedes-e250-w212-know-your-car-guide.pdf",
+  "pdfFileSizeBytes": 1253051,
+  "publishedAt": "2026-12-19",
+  "sampleGuide": false
+}
