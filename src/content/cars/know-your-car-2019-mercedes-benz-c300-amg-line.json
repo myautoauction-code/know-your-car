@@ -1,0 +1,195 @@
+{
+  "make": "Mercedes-Benz",
+  "model": "C300 AMG Line",
+  "chassisCode": "W205",
+  "year": "2019",
+  "segment": "Euro Executive Sedan",
+  "verdict": "INSPECT",
+  "verdictSummary": "The 2019 C300 AMG Line offers strong executive performance and lacks the 48V mild-hybrid headaches found in the C200. However, buyers must budget for high-tier maintenance, potential Airmatic air suspension wear, and inspect for M264 exhaust valve seat wear.",
+  "targetMileageKm": "55,000-60,000 km+",
+  "marketPriceRangeRm": "RM 99,888 - RM 125,000",
+  "tenYearCostRm": "RM 4,500 - RM 6,500 / year",
+  "summary": "The facelifted 2019 W205 C300 AMG Line brings a 2.0-litre M264 turbo engine paired with a 9G-Tronic transmission and standard Airmatic suspension. It delivers executive luxury at a fraction of its original price, making it an appealing used buy for those prepared for European maintenance costs.",
+  "topFaults": [
+    "M264 exhaust valve seat/guide wear causing low compression and misfires",
+    "Cracking plastic coolant pipes under the intake manifold",
+    "Crankcase breather membrane tears and sticking oil pressure control solenoids",
+    "Airmatic air suspension micro-leaks and compressor overheating",
+    "Sagging lower control arm bushes and engine mounts"
+  ],
+  "tags": [
+    "Luxury Sedan",
+    "CKD",
+    "M264",
+    "9G-Tronic",
+    "RWD",
+    "Turbo"
+  ],
+  "variants": [
+    {
+      "name": "C 200 Avantgarde",
+      "engine": "1.5L M264 Turbo + 48V EQ Boost",
+      "transmission": "9G-Tronic 9AT",
+      "years": "2018-2020",
+      "recommendation": "AVOID",
+      "notes": "Afflicted by costly 48V lithium battery and belt-driven starter-generator faults."
+    },
+    {
+      "name": "C 200 AMG Line",
+      "engine": "2.0L M264 Turbo (No 48V)",
+      "transmission": "9G-Tronic 9AT",
+      "years": "Jul 2020+",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Replaced the 1.5L EQ Boost setup; lacks the power of the C300 but avoids 48V complexity."
+    },
+    {
+      "name": "C 300 AMG Line",
+      "engine": "2.0L M264 E20 Turbo (No 48V)",
+      "transmission": "9G-Tronic 9AT",
+      "years": "2018-2021",
+      "recommendation": "RECOMMENDED",
+      "notes": "Features 255 hp, 9G-Tronic, and Airmatic suspension standard until Dec 2020 without 48V hybrid liabilities."
+    },
+    {
+      "name": "AMG C 43 4MATIC",
+      "engine": "3.0L V6 Biturbo (M276)",
+      "transmission": "9G-Tronic 9AT",
+      "years": "2018-2021",
+      "recommendation": "ACCEPTABLE",
+      "notes": "High-performance V6 option with significantly higher purchase and maintenance costs."
+    }
+  ],
+  "diagnosticThresholds": [
+    {
+      "mileageKm": "50,000-115,000+ km",
+      "system": "M264 Cylinder Head",
+      "fault": "Exhaust valve seat/guide wear",
+      "obdCodes": "P0300-P0304, P219x, P1CEF85 / P1CE577",
+      "symptoms": "Low compression, rough cold idle, and misfires",
+      "repairCostRm": "Variable",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "60,000-100,000 km",
+      "system": "Cooling System",
+      "fault": "Cracked plastic coolant pipe under intake manifold",
+      "obdCodes": "P00B700",
+      "symptoms": "Low coolant flow, dried pink/blue crust under intake manifold",
+      "repairCostRm": "RM 1,200 - RM 2,200",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "80,000-100,000 km",
+      "system": "PCV / Crankcase Vent",
+      "fault": "Crankcase breather membrane tears",
+      "obdCodes": "P052E",
+      "symptoms": "PCV valve performance issues, oil mist in intake tract",
+      "repairCostRm": "Variable",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "60,000 km service",
+      "system": "Transmission",
+      "fault": "Delayed or jerky 2-3 or 3-2 shifts if ATF is skipped",
+      "obdCodes": "N/A",
+      "symptoms": "Unsmooth gear shifts in heavy traffic",
+      "repairCostRm": "RM 2,000 - RM 3,000",
+      "severity": "HIGH"
+    }
+  ],
+  "ownerConsensus": {
+    "summary": "Owners appreciate the refined interior, powerful 2.0L engine without 48V hybrid headaches, and the rich equipment list including Multibeam LED and Burmester audio. However, running costs require careful budgeting beyond basic routine services.",
+    "strengths": [
+      "No 48V mild-hybrid battery or starter-generator faults",
+      "Plush cabin with Multibeam LED, 360-degree camera, and Burmester audio",
+      "Widely available Tier-1 OES replacement parts across Malaysia"
+    ],
+    "weaknesses": [
+      "Potential M264 exhaust valve seat wear",
+      "Stiff and crashy ride quality over potholes due to 19-inch run-flat tires",
+      "Dated non-touchscreen COMAND interface with rotary dial"
+    ],
+    "mechanicQuote": "Budgeting RM 2,000/year is unrealistic once 60,000 km 9G-Tronic servicing, tires, mounts, or Airmatic components fall due."
+  },
+  "ownershipCosts": [
+    {
+      "category": "Service A",
+      "annualRm": "RM 585 - RM 900",
+      "tenYearRm": "Variable",
+      "notes": "Every 10,000 km / 1 year"
+    },
+    {
+      "category": "Service B",
+      "annualRm": "RM 1,200 - RM 2,000+",
+      "tenYearRm": "Variable",
+      "notes": "Every 20,000 km / 2 years"
+    },
+    {
+      "category": "9G-Tronic ATF + Filter",
+      "annualRm": "N/A",
+      "tenYearRm": "Variable",
+      "notes": "Every 40,000 - 60,000 km (RM 2,000 - RM 3,000)"
+    },
+    {
+      "category": "Maintenance & Repair Reserve",
+      "annualRm": "RM 4,500 - RM 6,500",
+      "tenYearRm": "Variable",
+      "notes": "Recommended annual fund for unexpected repairs and wear items"
+    }
+  ],
+  "rivals": [
+    {
+      "name": "BMW 330i M Sport (G20)",
+      "years": "2019-2020",
+      "priceRangeRm": "RM 108,888 - RM 129,800",
+      "comparison": "Newer chassis and touchscreen CarPlay, but features a stiffer ride and requires monitoring of the B48 oil filter housing."
+    },
+    {
+      "name": "Volvo S60 T8 R-Design",
+      "years": "2020",
+      "priceRangeRm": "RM 79,888 - RM 118,800",
+      "comparison": "Offers 407 hp AWD and full ADAS, but carries high out-of-warranty plug-in hybrid component risk."
+    },
+    {
+      "name": "Honda Civic 2.0 e:HEV RS",
+      "years": "2023-2024",
+      "priceRangeRm": "RM 98,800 - RM 110,800",
+      "comparison": "Active warranty and hybrid economy, but offers less prestige and luxury than the Mercedes."
+    },
+    {
+      "name": "Toyota Camry 2.5V",
+      "years": "2021-2022",
+      "priceRangeRm": "RM 98,800 - RM 121,888",
+      "comparison": "Superior rear space and Toyota durability, but higher road tax and FWD dynamics."
+    }
+  ],
+  "ppiChecklist": [
+    {
+      "area": "Documentation",
+      "item": "Registration Card (VOC) & VIN",
+      "redFlag": "Mismatch in specs, grey-import recond history, or undocumented maintenance records."
+    },
+    {
+      "area": "Engine & Diagnostics",
+      "item": "Xentry Quick Test",
+      "redFlag": "Presence of P0300-P0304 or P1CEF85 codes indicating valve seat wear."
+    },
+    {
+      "area": "Suspension",
+      "item": "Airmatic System Test",
+      "redFlag": "Compressor overworking, slow pressure build-up, or overnight ride-height drop."
+    },
+    {
+      "area": "Body & Undercarriage",
+      "item": "Cold-Start & Hoist Check",
+      "redFlag": "Rough idle, torn control arm bushes, sagging engine mounts, or coolant crust under the intake manifold."
+    }
+  ],
+  "slug": "know-your-car-2019-mercedes-benz-c300-amg-line",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases/download/guides-archive/know-your-car-2019-mercedes-benz-c300-amg-line.pdf",
+  "driveFileId": "1_gwmKV76BxohKWDqGHc6-tQX3eUzlZHH",
+  "safeFilename": "know-your-car-2019-mercedes-benz-c300-amg-line.pdf",
+  "pdfFileSizeBytes": 5258905,
+  "publishedAt": "2026-12-19",
+  "sampleGuide": false
+}
