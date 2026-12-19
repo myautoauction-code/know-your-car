@@ -1,0 +1,229 @@
+{
+  "make": "BMW",
+  "model": "220i Gran Tourer",
+  "chassisCode": "F46",
+  "year": "2015-2017",
+  "segment": "Euro Compact MPV",
+  "verdict": "INSPECT",
+  "verdictSummary": "At over a decade old, the 2015 BMW 220i Gran Tourer offers strong 192 PS performance and 7-seat practicality for the price of a used national car. However, buyers must budget immediately for aging cooling plastics, worn mounts, and high-mileage German maintenance costs.",
+  "targetMileageKm": "110,000 - 115,000 km",
+  "marketPriceRangeRm": "RM 28,800 - RM 39,000",
+  "tenYearCostRm": "RM 3,500 - RM 5,000/year",
+  "summary": "Munich's first front-wheel-drive seven-seat MPV pairs a smooth 2.0L B48 engine and 8-speed Aisin automatic transmission. It suits buyers seeking CBU European highway stability and space on a budget, provided they maintain disciplined preventive reserves.",
+  "topFaults": [
+    "Plastic Oil Filter Housing (OFH) cracking or warping leading to leaks",
+    "Heat management module and brittle expansion pipe failure",
+    "Valve cover and integrated PCV diaphragm degradation",
+    "Worn hydraulic engine mounts and torque strut mounts causing idle vibration",
+    "Aisin 8-speed ATF degradation and small heat exchanger clogging"
+  ],
+  "tags": [
+    "budget tier",
+    "RON95",
+    "B48A20M0",
+    "UKL2 FWD",
+    "Aisin 8-speed"
+  ],
+  "variants": [
+    {
+      "name": "220i Luxury Line",
+      "engine": "1,998 cc I4 TwinPower Turbo (B48A20M0)",
+      "transmission": "8-speed Aisin Steptronic (GA8F22AW / AWF8F35)",
+      "years": "2015-2017",
+      "recommendation": "RECOMMENDED",
+      "notes": "Official CBU Malaysia spec pairing the durable B48 engine with a conventional torque-converter automatic."
+    },
+    {
+      "name": "218i (SE / Sport / M Sport)",
+      "engine": "1,499 cc I3 Turbo (B38A15M0)",
+      "transmission": "6-sp manual or 6-sp Aisin TF-60SN (later 7-sp DCT)",
+      "years": "2015-2017",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Recond / Grey Import only for F46 7-seat; 3-cylinder engine variant."
+    },
+    {
+      "name": "214d / 216d / 218d / 220d",
+      "engine": "1.5L I3 B37 / 2.0L I4 B47 Diesel",
+      "transmission": "6-sp manual or 8-sp Aisin",
+      "years": "2015-2017",
+      "recommendation": "AVOID",
+      "notes": "Grey-import / EU only; diesel EGR recalls apply."
+    }
+  ],
+  "diagnosticThresholds": [
+    {
+      "mileageKm": "60,000 - 120,000 km",
+      "system": "Cooling / Engine",
+      "fault": "Plastic Oil Filter Housing (OFH) & Gaskets",
+      "obdCodes": "Coolant pressure test 1.4 bar",
+      "symptoms": "Polycarbonate housing warps or cracks; oil/coolant external leaks onto belt or internal intermix (milky cap).",
+      "repairCostRm": "RM 3,000 - RM 4,500",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "80,000 - 150,000 km",
+      "system": "Cooling System",
+      "fault": "Heat Management Module & Expansion Pipe",
+      "obdCodes": "2E81, P0128",
+      "symptoms": "Module seals weep; rotary valve sheds debris; brittle head-to-tank expansion pipe snaps under vibration (>110°C triggers protection mode).",
+      "repairCostRm": "RM 3,000 - RM 4,500",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "80,000 - 110,000+ km",
+      "system": "Engine / Emissions",
+      "fault": "Valve Cover & Integrated PCV",
+      "obdCodes": "Fuel trims outside ±5% or lean codes",
+      "symptoms": "Molded PCV diaphragm tears or PA66 cover warps; oil drips onto exhaust (burning smell), idle whistle.",
+      "repairCostRm": "RM 1,000 - RM 1,800+",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "70,000 - 100,000 km",
+      "system": "Drivetrain / Mounts",
+      "fault": "Hydraulic Engine & Torque Strut Mounts",
+      "obdCodes": "Visual fluid stain + brake-load test",
+      "symptoms": "Upper-right hydraulic mount leaks fluid; rear torque rod tears. Causes cabin idle shudder and D/R clunk.",
+      "repairCostRm": "RM 1,500 - RM 2,500",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "60,000 - 100,000+ km",
+      "system": "Transmission",
+      "fault": "Aisin 8-Speed ATF & Heat Exchanger",
+      "obdCodes": "ISTA adaptation reset",
+      "symptoms": "BMW lifetime fill fluid shears; small ATF cooler clogs, causing overheating and harsh 1-2 shifts.",
+      "repairCostRm": "From RM 1,375",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "90,000 - 120,000 km",
+      "system": "Suspension",
+      "fault": "Front Lower Arm Bushings & Absorbers",
+      "obdCodes": "Visual lift inspection with pry bar",
+      "symptoms": "Torn hydro-bushings and worn top mounts cause front knocking over speed bumps and inner tyre wear.",
+      "repairCostRm": "RM 3,500 - RM 4,500",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "100,000 - 160,000 km",
+      "system": "Engine / Timing",
+      "fault": "VANOS, Timing Chain & Intake Carbon",
+      "obdCodes": "P0016, P0017, 2A82, 2A87, 30FF, P0300-P0304",
+      "symptoms": "Stretched oil intervals wear early chain guides/VANOS; direct injection causes intake port carbon buildup.",
+      "repairCostRm": "Variable",
+      "severity": "HIGH"
+    }
+  ],
+  "ownerConsensus": {
+    "summary": "Owners praise the B48 short block and Aisin transmission's reliability compared to older N20 and DCT setups, alongside excellent highway stability. However, they warn against tropical heat degradation on cooling peripherals and higher running costs.",
+    "strengths": [
+      "B48 mechanical integrity avoids major N20 timing-chain failures when serviced every 10k km",
+      "Torque-converter smoothness in stop-start traffic compared to dual-clutch alternatives",
+      "Solid CBU cabin build, sliding 2nd-row bench, and stable highway composure"
+    ],
+    "weaknesses": [
+      "Tropical heat accelerates cooling system and valve cover gasket failures",
+      "No 3rd-row air-con vents cause rear cooling issues if compressor efficiency drops",
+      "Run-flat tyres increase ride stiffness and replacement costs"
+    ],
+    "mechanicQuote": "Treat 110,000–115,000 km as a baseline reset point: if invoices do not prove recent OFH, cooling pipe, mount, and ATF replacement, the second owner should budget to do them immediately."
+  },
+  "ownershipCosts": [
+    {
+      "category": "Fuel (15,000 km/yr @ 8.1 L/100km)",
+      "annualRm": "RM 2,418 - RM 4,496",
+      "tenYearRm": "Variable",
+      "notes": "Varies by RON95 subsidy eligibility (BUDI95) or RON97 pricing."
+    },
+    {
+      "category": "Peninsular JPJ Road Tax (1,998 cc MPV)",
+      "annualRm": "RM 439.20",
+      "tenYearRm": "RM 4,392",
+      "notes": "Non-saloon MPV flat rate schedule applies."
+    },
+    {
+      "category": "Insurance & Protection",
+      "annualRm": "RM 650 - RM 1,800",
+      "tenYearRm": "Variable",
+      "notes": "Includes 10+ year 40% betterment charge rules and optional flood/windscreen coverage."
+    },
+    {
+      "category": "Maintenance Reserve",
+      "annualRm": "RM 3,500 - RM 5,000",
+      "tenYearRm": "Variable",
+      "notes": "Ongoing annual upkeep fund for wear-and-tear items."
+    }
+  ],
+  "rivals": [
+    {
+      "name": "Mercedes-Benz B 200 (W246)",
+      "years": "2015-2016",
+      "priceRangeRm": "RM 32,800 - 42,000",
+      "comparison": "RM 90/yr road tax and lower mileage, but 5 seats only and comparable Euro cooling/DCT repair risks."
+    },
+    {
+      "name": "Nissan Serena 2.0 S-Hybrid (C26)",
+      "years": "2016-2017",
+      "priceRangeRm": "RM 31,888 - 41,800",
+      "comparison": "True 7/8-seat cabin, sliding doors, and lower parts bills, but slower acceleration and CVT fluid sensitivity."
+    },
+    {
+      "name": "Perodua Alza 1.5 (1st-Gen FL)",
+      "years": "2019-2020",
+      "priceRangeRm": "RM 30,800 - 41,900",
+      "comparison": "4-5 years newer with ultra-cheap upkeep, but vastly inferior NVH, power, and safety equipment."
+    },
+    {
+      "name": "Honda BR-V 1.5 (E / V)",
+      "years": "2017-2019",
+      "priceRangeRm": "RM 30,800 - 42,800",
+      "comparison": "Higher ground clearance and rear A/C vents, but tinny platform, noisy CVT, and only 2 airbags."
+    },
+    {
+      "name": "Proton X70 1.8 TGDI (CBU)",
+      "years": "2018-2019",
+      "priceRangeRm": "RM 29,888 - 39,900",
+      "comparison": "3-4 years newer with turbo torque and ADAS, but 5 seats only and occasional CBU parts lag."
+    }
+  ],
+  "ppiChecklist": [
+    {
+      "area": "Documentation & Identity",
+      "item": "VOC / Geran Spec & Mileage",
+      "redFlag": "Verify official 2015 CBU 220i Gran Tourer spec (1,998 cc B48, 8-speed Aisin, 7 seats) instead of grey-import 218i or diesel variants."
+    },
+    {
+      "area": "Recalls & Electronics",
+      "item": "VIN Campaign Check",
+      "redFlag": "Unchecked Takata airbag and 2025-2026 starter motor fire-risk recall campaigns."
+    },
+    {
+      "area": "Engine & Diagnostics",
+      "item": "ISTA Scan & Fuel Trims",
+      "redFlag": "Fuel trims outside ±5%, coolant temp >110°C, oil pressure outside 1.5–4.5 bar, or fault codes stored (P0016/P0017, 2A82/2A87, 30FF, 2E81, P0128, P0300–P0304)."
+    },
+    {
+      "area": "Cooling & Fluids",
+      "item": "Oil Filler Cap & Coolant Housing",
+      "redFlag": "Milky coolant intermix on oil cap, or dried coolant crust on plastic OFH and head expansion pipe."
+    },
+    {
+      "area": "Drivetrain & Cabin",
+      "item": "Engine Mounts & Air Conditioning",
+      "redFlag": "Shuddering engine mounts during D/R shifts, or weak 2nd-row air-con performance (no 3rd-row vents)."
+    },
+    {
+      "area": "Body & Chassis",
+      "item": "Flood Silt & Rust Check",
+      "redFlag": "Silt or rust found upon peeling back boot and 3rd-row floor carpets."
+    }
+  ],
+  "slug": "2015-bmw-220i-gran-tourer-know-your-car-guide",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases/download/guides-archive/2015-bmw-220i-gran-tourer-know-your-car-guide.pdf",
+  "driveFileId": "1hcPMGA6K3taZiaLt4K6a7Mr3aAflwP-Y",
+  "safeFilename": "2015-bmw-220i-gran-tourer-know-your-car-guide.pdf",
+  "pdfFileSizeBytes": 3156779,
+  "publishedAt": "2026-12-19",
+  "sampleGuide": false
+}
