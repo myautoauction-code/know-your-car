@@ -1,0 +1,193 @@
+{
+  "make": "Mercedes-Benz",
+  "model": "CLS 350 & CLS 400",
+  "chassisCode": "C218",
+  "year": "2011-2018",
+  "segment": "Euro Executive Four-Door Coupé",
+  "verdict": "INSPECT",
+  "verdictSummary": "The C218 CLS pairs stunning pillarless design with a robust M276 V6 engine and conventional hydraulic brakes, avoiding the notorious balance-shaft and SBC faults of its predecessor. However, high-mileage wear on camshaft sensors, Airmatic suspension, and potential grey-import road tax traps demand a thorough independent XENTRY inspection before purchase.",
+  "targetMileageKm": "180,000-240,000 km",
+  "marketPriceRangeRm": "RM 42,000 - RM 89,800",
+  "tenYearCostRm": "RM 6,000 - RM 12,000 / yr",
+  "summary": "The second-generation Mercedes-Benz CLS offers flagship grand-tourer presence at compact-sedan used prices. It is best suited for buyers who can budget for upfront catch-up maintenance and independent specialist servicing.",
+  "topFaults": [
+    "Camshaft sensor and magnet oil wicking into wiring harness and ECU",
+    "Cold-start rattle from worn cam adjusters and chain tensioners",
+    "Airmatic suspension air bag leaks and compressor burnout",
+    "7G-Tronic Plus (722.9) conductor plate and clutch wear from missed ATF changes",
+    "Brittle plastic cooling components, thermostat housings, and oil filter/cooler gaskets"
+  ],
+  "tags": [
+    "luxury coupe",
+    "V6",
+    "M276",
+    "recond",
+    "CBU",
+    "Malaysian used car",
+    "Airmatic",
+    "7G-Tronic"
+  ],
+  "variants": [
+    {
+      "name": "CLS 350 BlueEFFICIENCY",
+      "engine": "3,498 cc NA V6 (M276 DE35)",
+      "transmission": "7G-Tronic Plus (722.9), RWD",
+      "years": "2012-2014",
+      "recommendation": "RECOMMENDED",
+      "notes": "Simpler naturally aspirated V6 with lower heat stress, but incurs higher Peninsular road tax (RM 4,371/yr) due to 3,498 cc displacement."
+    },
+    {
+      "name": "CLS 400 (Facelift)",
+      "engine": "2,996 cc Biturbo V6 (M276 DE30 LA)",
+      "transmission": "7G-Tronic Plus (722.9), RWD",
+      "years": "2015-2018",
+      "recommendation": "RECOMMENDED",
+      "notes": "Stronger 480 Nm low-end torque, modern Multibeam LED lights, and lower road tax (RM 2,120/yr), but introduces turbocharger and charge-pipe wear."
+    },
+    {
+      "name": "CLS 400 (Overseas / Grey-Import)",
+      "engine": "3,498 cc Biturbo V6 (M276.850)",
+      "transmission": "7G-Tronic Plus or 9G-Tronic",
+      "years": "2015-2017",
+      "recommendation": "AVOID",
+      "notes": "Fitted with the 3,498 cc biturbo engine which doubles Peninsular road tax to RM 4,371/yr, wiping out operating cost advantages."
+    }
+  ],
+  "diagnosticThresholds": [
+    {
+      "mileageKm": "80,000-150,000 km",
+      "system": "Engine / Electrical",
+      "fault": "Camshaft sensors and magnets oil wicking",
+      "obdCodes": "P0340, P0341",
+      "symptoms": "Oil weeping internally into harness, capillary action reaching ECU and O2 sensors",
+      "repairCostRm": "RM 150 (pigtail fix) / High ECU cost if ignored",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "100,000-160,000 km",
+      "system": "Engine Timing",
+      "fault": "Cam adjusters and chain tensioners wear",
+      "obdCodes": "P001177, P002177, P001685, P001885",
+      "symptoms": "Metallic rattle on cold start (TSB LI05.10-P-056435)",
+      "repairCostRm": "RM 2,750 / ea (parts only)",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "120,000-240,000 km",
+      "system": "Turbocharger / Intake",
+      "fault": "Biturbo wastegate rattle and charge pipe cracks",
+      "obdCodes": "Boost pressure deviation codes",
+      "symptoms": "Metallic buzz near turbos on cold start or deceleration, boost leaks",
+      "repairCostRm": "Variable",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "160,000-200,000 km",
+      "system": "Suspension",
+      "fault": "Airmatic air strut and compressor failure",
+      "obdCodes": "Airmatic chassis codes",
+      "symptoms": "Leaking rubber folds dropping corner overnight, overworking compressor",
+      "repairCostRm": "RM 800 - RM 10,186 (parts only)",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "100,000+ km",
+      "system": "Transmission",
+      "fault": "7G-Tronic Plus conductor plate and torque converter wear",
+      "obdCodes": "Speed sensor codes, turbine/output speed sensor faults",
+      "symptoms": "Cold 1-2 or 2-3 shift flare, delayed engagement",
+      "repairCostRm": "RM 5,000 - RM 10,000 (Installed)",
+      "severity": "HIGH"
+    }
+  ],
+  "ownerConsensus": {
+    "summary": "Independent specialists and owners widely praise the M276 V6 as one of the most reliable modern Mercedes-Benz engines, provided routine maintenance is observed.",
+    "strengths": [
+      "Generational durability leap over the older M272 engine",
+      "No balance-shaft sprocket failure risk",
+      "Conventional hydraulic brakes with ESP (no SBC pump)",
+      "Stunning pillarless coupé styling and high-speed stability"
+    ],
+    "weaknesses": [
+      "Cam sensor oil wicking hazard requiring preventative pigtails",
+      "Airmatic suspension component wear and replacement costs",
+      "High road tax for 3.5L variants in Peninsular Malaysia",
+      "Strict four-seat packaging and limited rear headroom"
+    ],
+    "mechanicQuote": "Most reliable modern Mercedes V6: checking all four camshaft sensor connectors for oil wicking on every service prevents a five-figure ECU and harness replacement."
+  },
+  "ownershipCosts": [
+    {
+      "category": "Upfront Catch-Up Buffer",
+      "annualRm": "N/A",
+      "tenYearRm": "RM 10,000 - RM 15,000",
+      "notes": "Day-one reserve for deferred fluids, mounts, sensors, and tyres."
+    },
+    {
+      "category": "Rolling Maintenance & Repairs",
+      "annualRm": "RM 6,000 - RM 12,000",
+      "tenYearRm": "RM 60,000 - RM 120,000",
+      "notes": "Excludes fuel, road tax, and insurance."
+    },
+    {
+      "category": "Road Tax (Peninsular Malaysia)",
+      "annualRm": "RM 2,120 - RM 4,371",
+      "tenYearRm": "RM 21,200 - RM 43,710",
+      "notes": "Lower for 3.0L CLS 400 (RM 2,120), higher for 3.5L CLS 350 / imported CLS 400 (RM 4,371)."
+    }
+  ],
+  "rivals": [
+    {
+      "name": "BMW 640i Gran Coupé (F06)",
+      "years": "2012-2015",
+      "priceRangeRm": "RM 780,800 (New)",
+      "comparison": "Sharper handling and lower road tax than CLS 350 with 4+1 seats, but smaller boot and N55 gasket/cooling ageing."
+    },
+    {
+      "name": "Audi A7 3.0 TFSI (4G/C7)",
+      "years": "2012-2014",
+      "priceRangeRm": "RM 42,900 - RM 65,800",
+      "comparison": "5-door hatchback practicality and quattro AWD, but 7-speed S tronic mechatronic wear carries higher risk."
+    },
+    {
+      "name": "Lexus GS 350 (L10)",
+      "years": "2012-2013",
+      "priceRangeRm": "RM 54,999 - RM 85,000",
+      "comparison": "Benchmark reliability and V6 smoothness, but higher road tax, thirstier fuel consumption, and conservative styling."
+    }
+  ],
+  "ppiChecklist": [
+    {
+      "area": "Engine Bay",
+      "item": "Camshaft position sensors and magnets",
+      "redFlag": "Oil residue inside sensor plugs or ECU harness connector"
+    },
+    {
+      "area": "Engine Bay",
+      "item": "Cold-start timing and valve train",
+      "redFlag": "Metallic rattle lasting more than 2-4 seconds on cold start"
+    },
+    {
+      "area": "Suspension",
+      "item": "Airmatic air springs and compressor",
+      "redFlag": "Vehicle corner dropping >10-15 mm overnight"
+    },
+    {
+      "area": "Transmission",
+      "item": "7G-Tronic Plus (722.9)",
+      "redFlag": "Cold shift flare or stored turbine/output speed sensor fault codes"
+    },
+    {
+      "area": "Undercarriage",
+      "item": "Rear subframe and engine mounts",
+      "redFlag": "Corrosion on UK/Japan recond imports or torn rubber mounts"
+    }
+  ],
+  "slug": "mercedes-benz-cls350-cls400-c218-know-your-car-guide",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases/download/guides-archive/mercedes-benz-cls350-cls400-c218-know-your-car-guide.pdf",
+  "driveFileId": "1VAJd24u4LOp9fSmIJwBNZpiZAVO7hqFQ",
+  "safeFilename": "mercedes-benz-cls350-cls400-c218-know-your-car-guide.pdf",
+  "pdfFileSizeBytes": 2199799,
+  "publishedAt": "2026-12-19",
+  "sampleGuide": false
+}
