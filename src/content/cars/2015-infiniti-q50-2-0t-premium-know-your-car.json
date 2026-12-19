@@ -1,0 +1,253 @@
+{
+  "make": "Infiniti",
+  "model": "Q50",
+  "chassisCode": "V37",
+  "year": "2015",
+  "segment": "Euro-Japanese Luxury Executive Sedan",
+  "verdict": "INSPECT",
+  "verdictSummary": "The 2015 Infiniti Q50 2.0T Premium offers steep depreciation value and Mercedes-Benz powertrain commonality at roughly half the price of a W205 C200. However, its low market price does not reduce its luxury maintenance tier, and major failures involving the M274 engine, 7G-Tronic gearbox, or Direct Adaptive Steering can cost up to 45% of the car's market value. Thorough pre-purchase diagnosis and a robust maintenance reserve are mandatory before buying.",
+  "targetMileageKm": "110,000 - 119,000 km",
+  "marketPriceRangeRm": "RM 26,666 - RM 33,800",
+  "tenYearCostRm": "RM 3,500 - RM 5,500/year",
+  "summary": "This guide provides a comprehensive evaluation of the 2015 Infiniti Q50 2.0T Premium in Malaysia, analyzing its Daimler-Nissan hybrid powertrain, common mechanical failure points past 110,000 km, workshop costs, and buying strategies. It is designed for used-car buyers seeking executive luxury performance on a strict budget.",
+  "topFaults": [
+    "Early 2014-15 M274 piston wrist-pin wear and cylinder cracking risk",
+    "PCV regulator membrane hardening leading to oil consumption and lean faults",
+    "Thermostat sticking and plastic coolant hose/housing leaks in tropical heat",
+    "Cam adjuster and timing chain cold-start rattle due to hydraulic tensioner drain-back",
+    "Direct Adaptive Steering (DAS) steer-by-wire module or sensor failure requiring expensive replacement",
+    "7G-Tronic torque-converter shudder or delayed shifts if ATF servicing is neglected"
+  ],
+  "tags": [
+    "budget luxury sedan",
+    "petrol turbo",
+    "M274",
+    "7G-Tronic",
+    "RWD",
+    "CBU Japan"
+  ],
+  "variants": [
+    {
+      "name": "Q50 2.0t GT (Malaysia Official)",
+      "engine": "2.0L M274 DE20AL Turbo I4 (211 PS / 350 Nm)",
+      "transmission": "7-sp Mercedes 7G-Tronic (722.9), RWD",
+      "years": "2014-2015",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Base official spec featuring conventional Electric Power Steering (EPS), 17-inch wheels, and passive cruise control, but omits blind-spot monitoring and active ADAS features."
+    },
+    {
+      "name": "Q50 2.0t GT Premium (Target Model)",
+      "engine": "2.0L M274 DE20AL Turbo I4 (211 PS / 350 Nm)",
+      "transmission": "7-sp Mercedes 7G-Tronic (722.9), RWD",
+      "years": "2014-2015",
+      "recommendation": "RECOMMENDED",
+      "notes": "Features Direct Adaptive Steering (DAS) steer-by-wire, 18-inch Enkei wheels, 14-speaker Bose audio, AFS LED headlamps, full ADAS suite, and 360-degree Around View Monitor."
+    },
+    {
+      "name": "Q50 2.0t GT Premium Sport",
+      "engine": "2.0L M274 DE20AL Turbo I4 (211 PS / 350 Nm)",
+      "transmission": "7-sp Mercedes 7G-Tronic (722.9), RWD",
+      "years": "2015+",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Added an RM 10,000 option pack featuring an S-type front sport bumper, 19-inch alloys, and run-flat tyres."
+    },
+    {
+      "name": "Q50S 3.5 Hybrid (Malaysia Official)",
+      "engine": "3.5L VQ35HR V6 + 50 kW Motor (364 PS / 546 Nm)",
+      "transmission": "7-sp Jatco 7R01 Hybrid Auto, RWD",
+      "years": "2014-2015",
+      "recommendation": "AVOID",
+      "notes": "Complex hybrid powertrain with higher battery replacement liability and specialized maintenance requirements."
+    },
+    {
+      "name": "JDM Skyline 200GT-t / 350GT (Recond)",
+      "engine": "M274 or VQ35HR + HM34",
+      "transmission": "7G-Tronic / Jatco 7R01, RWD/AWD",
+      "years": "2014-2015",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Recond Japanese domestic market twin featuring JDM badging and Japanese infotainment systems unless converted."
+    }
+  ],
+  "diagnosticThresholds": [
+    {
+      "mileageKm": "80,000 - 150,000 km",
+      "system": "M274 Piston / Wrist Pin",
+      "fault": "Wrist-pin tolerance wear and cylinder cracking",
+      "obdCodes": "None (Mechanical noise)",
+      "symptoms": "Cold-start metallic knock, piston damage in cylinders 1 and 4",
+      "repairCostRm": "High (Engine rebuild/replacement)",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "80,000 - 120,000 km",
+      "system": "PCV / Crankcase Vent Valve",
+      "fault": "Split regulator membrane",
+      "obdCodes": "P052E",
+      "symptoms": "Rough idle, oil consumption, fuel smell in oil, LTFT lean signals",
+      "repairCostRm": "RM 300 - RM 800",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "90,000 - 130,000 km",
+      "system": "Thermostat & Water Pump",
+      "fault": "Sticking electronic thermostat and brittle coolant couplers",
+      "obdCodes": "P0128 / P0597",
+      "symptoms": "Coolant leaks, slow warm-up times, overheating risk",
+      "repairCostRm": "RM 2,500 - RM 4,000",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "120,000 - 160,000 km",
+      "system": "Cam Adjusters & Timing Chain",
+      "fault": "Hydraulic tensioner drain-back and cam-magnet oil seepage",
+      "obdCodes": "P0016 / P0017",
+      "symptoms": "5 to 30 second metallic rattle on cold start, cam-crank correlation error",
+      "repairCostRm": "RM 3,500 - RM 6,000",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "100,000 - 150,000 km",
+      "system": "Turbo Wastegate & HPFP",
+      "fault": "Cracked wastegate actuator diaphragm and carbon buildup",
+      "obdCodes": "P0299",
+      "symptoms": "Turbo underboost, power loss, low rail pressure under load",
+      "repairCostRm": "RM 2,000 - RM 4,500",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "150,000 - 220,000 km",
+      "system": "7G-Tronic (722.9) Gearbox",
+      "fault": "Torque converter shudder or TCM failure from neglected ATF",
+      "obdCodes": "P0730",
+      "symptoms": "Shudder at 40-80 km/h under light throttle, delayed gear shifts",
+      "repairCostRm": "RM 1,800 (service) to RM 6,000+ (overhaul)",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "Past 100,000 km",
+      "system": "Direct Adaptive Steering (DAS)",
+      "fault": "Steer-by-wire ECU or steering-angle sensor failure",
+      "obdCodes": "DAS specific codes via Nissan Consult",
+      "symptoms": "Dashboard warning lights, fallback to mechanical clutch backup",
+      "repairCostRm": "RM 7,000 - RM 14,000",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "8 - 11 years",
+      "system": "InTouch Dual-Screen (DCU)",
+      "fault": "Upper display boot lag or failure from heat and SD card wear",
+      "obdCodes": "None",
+      "symptoms": ">30-45s boot lag, black screens, Bluetooth dropouts",
+      "repairCostRm": "RM 1,500 - RM 3,500",
+      "severity": "LOW"
+    }
+  ],
+  "ownerConsensus": {
+    "summary": "Owners praise the Q50 2.0T Premium for its exceptional deprecation value, CBU Japanese build quality, quiet cabin insulation, 14-speaker Bose audio, and strong low-end torque. However, mechanics and long-term owners warn against stretched oil intervals, low resale liquidity, and the high-cost failure risk of Direct Adaptive Steering and cooling system components.",
+    "strengths": [
+      "Solid CBU Japanese assembly and quiet cabin insulation",
+      "Powerful 350 Nm low-end torque from the M274 turbo engine",
+      "Accessible mechanical servicing via Klang Valley Mercedes specialists",
+      "Exceptional depreciation value offering executive performance for RM 30,000"
+    ],
+    "weaknesses": [
+      "Zero tolerance for extended oil change intervals beyond 8,000-10,000 km",
+      "Slow resale liquidity and low demand ('cold door' model)",
+      "Costly and prolonged parts import times for V37-specific exterior and DAS components",
+      "Synthetic steering feel and high repair risk associated with Direct Adaptive Steering"
+    ],
+    "mechanicQuote": "The Q50 2.0T is neither a money-pit nor a Toyota-style appliance—its longevity hinges entirely on preventive maintenance discipline and timely fluid changes."
+  },
+  "ownershipCosts": [
+    {
+      "category": "Fuel",
+      "annualRm": "RM 5,380 - RM 5,900",
+      "tenYearRm": "RM 53,800 - RM 59,000",
+      "notes": "Based on 15,000 km/year at 10.5 L/100km using RON95 or RON97 fuel tiers."
+    },
+    {
+      "category": "Maintenance Reserve",
+      "annualRm": "RM 4,500",
+      "tenYearRm": "RM 45,000",
+      "notes": "Covers routine servicing, wear-and-tear items, and preventative mechanical upkeep."
+    },
+    {
+      "category": "Insurance & Add-ons",
+      "annualRm": "RM 1,400",
+      "tenYearRm": "RM 14,000",
+      "notes": "Comprehensive insurance including betterment waiver and special perils cover."
+    },
+    {
+      "category": "Road Tax",
+      "annualRm": "RM 375.50",
+      "tenYearRm": "RM 3,755",
+      "notes": "Peninsular Malaysia private individual registration for 1,991 cc displacement."
+    }
+  ],
+  "rivals": [
+    {
+      "name": "BMW 320i / 328i (F30, CKD)",
+      "years": "2012-2013",
+      "priceRangeRm": "RM 28,300 - RM 36,900",
+      "comparison": "Offers abundant parts and sharper handling, but comes with older chassis age and N20 timing chain/gasket liabilities."
+    },
+    {
+      "name": "Mercedes C200 CGI (W204 FL)",
+      "years": "2013",
+      "priceRangeRm": "RM 23,800 - RM 35,000",
+      "comparison": "Provides easier badge prestige and tighter footprint, but features a tighter rear cabin and M271 cam-gear wear issues."
+    },
+    {
+      "name": "Audi A4 1.8 TFSI (B8.5)",
+      "years": "2014-2015",
+      "priceRangeRm": "RM 25,800 - RM 33,800",
+      "comparison": "Lower road tax tier, but sacrifices RWD dynamics and power for CVT upkeep risks."
+    },
+    {
+      "name": "Mazda 6 2.0 / 2.5 Skyactiv-G",
+      "years": "2015",
+      "priceRangeRm": "RM 29,800 - RM 36,800",
+      "comparison": "Significantly lower running costs with a simple naturally aspirated engine, but slower acceleration on the 2.0L variant."
+    },
+    {
+      "name": "Honda Accord 2.0 / 2.4 VTi-L",
+      "years": "2015",
+      "priceRangeRm": "RM 25,800 - RM 34,800",
+      "comparison": "Lowest-stress daily ownership and spacious cabin, but base 2.0L has only 2 airbags and no ADAS features."
+    }
+  ],
+  "ppiChecklist": [
+    {
+      "area": "Documentation & Identity",
+      "item": "Variant & VIN Recall Verification",
+      "redFlag": "Fake GT Premium badges, missing 14-speaker Bose/360 cameras, or unresolved open recalls."
+    },
+    {
+      "area": "Engine & Diagnostics",
+      "item": "Dual-System OBD-II Scan",
+      "redFlag": "Stored fault codes P052E, P0016, P0017, P0128, P0299, P0730, or steering error codes."
+    },
+    {
+      "area": "Powertrain Mechanical",
+      "item": "Cold Start & Gearbox Test",
+      "redFlag": "Metallic wrist-pin knock, 5-30s timing chain rattle on cold start, or 7G-Tronic torque converter shudder."
+    },
+    {
+      "area": "Chassis & Electronics",
+      "item": "Hoist Inspection & DAS Check",
+      "redFlag": "Undercarriage flood silt, worn suspension bushings, missing spare run-flat tyre, or unresponsive DAS steering."
+    },
+    {
+      "area": "Insurance & Reserve",
+      "item": "Insurance Coverage & Day-1 Funds",
+      "redFlag": "Inability to secure waiver of betterment or lack of a RM 5,000-RM 8,000 immediate maintenance reserve."
+    }
+  ],
+  "slug": "2015-infiniti-q50-2-0t-premium-know-your-car",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases/download/guides-archive/2015-infiniti-q50-2-0t-premium-know-your-car.pdf",
+  "driveFileId": "1QZ6rtuAy5xNLFcjrzbFeQbTTWnQ4XHmn",
+  "safeFilename": "2015-infiniti-q50-2-0t-premium-know-your-car.pdf",
+  "pdfFileSizeBytes": 4637639,
+  "publishedAt": "2026-12-19",
+  "sampleGuide": false
+}
