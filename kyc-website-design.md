@@ -23,7 +23,7 @@
 
 ## 2. Official `MY.Auto.Auction` (`MAA`) Inline Vector SVG Logo (Zero Deviation)
 
-This logo is our brand mark and **must never be altered or redrawn**. Always embed the **exact verbatim inline vector `<svg>`** below (never an external `<img>` path), loading **`Montserrat:wght@900`** so the bold `MAA` monogram renders identically across every device. When rendering multiple copies on the same page (header + footer), suffix only the two `<linearGradient>` `id` attributes so DOM IDs stay unique while visuals remain 100% identical:
+This logo is our brand mark and **must never be altered or redrawn**. On the website, it is served as a crisp high-resolution **transparent PNG** (`public/images/maa-shield-logo.png`, `664×840` RGBA, exact `332:420` aspect ratio) rendered directly from the verbatim official `maa_shield.svg` below with `Montserrat:wght@900` loaded so every browser and mobile device displays the identical mark with zero font-fallback deviation:
 
 ```html
 <svg xmlns="http://www.w3.org/2000/svg" width="36" height="44" viewBox="34 10 332 420" fill="none" aria-label="MY.Auto.Auction MAA Shield Logo">
@@ -74,7 +74,7 @@ Always use the **`Slate Emerald`** palette from `kyc-tiktok` / `auction-tiktok` 
 | Role | Font Family | Usage Rules |
 | :--- | :--- | :--- |
 | **Headings, UI & Body** | `Inter` (Weights 400, 500, 600, 700, 800, 900) | Primary site typeface matching `kyc-tiktok`, with `font-feature-settings: "tnum" 1, "cv05" 1, "cv08" 1`. |
-| **Logo Monogram Only** | `Montserrat` (Weight 900) | Loaded strictly so the exact `MAA` inline SVG logo monogram renders identically to `kyc-tiktok`. |
+| **Logo Monogram Only** | `Montserrat` (Weight 900) | Baked directly into `public/images/maa-shield-logo.png` from `maa_shield.svg` so the `MAA` mark renders identically everywhere without needing an extra runtime font download. |
 | **Prices, Mileage & Codes** | `JetBrains Mono` (Weights 400, 500, 600) | Mandatory `tabular-nums` for RM costs, mileage thresholds, production years, and OBD-II fault codes. |
 
 ### WCAG 2.1 High-Contrast Dark Brochure Rules
