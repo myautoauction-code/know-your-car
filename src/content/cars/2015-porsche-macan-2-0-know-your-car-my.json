@@ -1,0 +1,202 @@
+{
+  "make": "Porsche",
+  "model": "Macan 2.0",
+  "chassisCode": "95B",
+  "year": "2015",
+  "segment": "Compact Luxury SUV",
+  "verdict": "INSPECT",
+  "verdictSummary": "The 2015 Porsche Macan 2.0 offers authentic Porsche steering and balanced AWD handling at a fraction of its original price, but buyers must budget for luxury-tier maintenance and wear items. Past 90,000 km, critical components like the transfer case, PDK dual-clutch transmission, and EA888 cooling system require thorough specialist inspection to avoid financially crippling repair bills.",
+  "targetMileageKm": "90,000 km+",
+  "marketPriceRangeRm": "RM 80,000 - RM 129,000",
+  "tenYearCostRm": "RM 10,000 - RM 15,000 / yr",
+  "summary": "This 2015 Porsche Macan 2.0 pairs a high-volume VW EA888 Gen 3 turbo engine with a Porsche-calibrated 7-speed PDK transmission and AWD chassis. It delivers sports-SUV dynamics for the price of a newer Japanese crossover, provided buyers can absorb European-tier upkeep costs.",
+  "topFaults": [
+    "Transfer case failure and low-speed judder due to fluid wear and moisture ingress",
+    "DL501 PDK dual-clutch mechatronic and clutch wear issues",
+    "Plastic water pump and thermostat housing coolant leaks",
+    "Clogged panoramic sunroof drains causing water ingress into rear-quarter electronics",
+    "EA888 Gen 3 timing chain stretch past 100k km"
+  ],
+  "tags": [
+    "Luxury SUV",
+    "Turbo",
+    "EA888",
+    "PDK",
+    "AWD",
+    "Recon & Local"
+  ],
+  "variants": [
+    {
+      "name": "Macan 2.0 (Base)",
+      "engine": "1,984 cc I4 turbo (EA888 Gen 3, CNCC)",
+      "transmission": "7-speed PDK wet dual-clutch (DL501)",
+      "years": "2014-2015",
+      "recommendation": "RECOMMENDED",
+      "notes": "Produces 237 PS and 350 Nm; avoids V6 bore scoring and timing-cover bolt issues while offering lower road tax."
+    },
+    {
+      "name": "Macan S Diesel",
+      "engine": "2,967 cc V6 turbodiesel",
+      "transmission": "7-speed PDK",
+      "years": "2014-2015",
+      "recommendation": "ACCEPTABLE",
+      "notes": "High torque (580 Nm) but features higher diesel maintenance and steeper road tax."
+    },
+    {
+      "name": "Macan S",
+      "engine": "2,997 cc V6 biturbo petrol",
+      "transmission": "7-speed PDK",
+      "years": "2014-2015",
+      "recommendation": "AVOID",
+      "notes": "V6 suffers from potential bore scoring, sheared timing-cover bolts, and much higher repair and tax costs."
+    },
+    {
+      "name": "Macan Turbo",
+      "engine": "3.6 L V6 biturbo petrol",
+      "transmission": "7-speed PDK",
+      "years": "2014-2015",
+      "recommendation": "AVOID",
+      "notes": "Offers 400 hp but carries severe V6 defect risks and steep luxury tax and fuel burdens."
+    }
+  ],
+  "diagnosticThresholds": [
+    {
+      "mileageKm": "90,000 km+",
+      "system": "Engine (EA888 Timing Chain)",
+      "fault": "Timing Chain Stretch Phase Adaptation",
+      "obdCodes": "P0016",
+      "symptoms": "0° to -2.0° (Healthy); -2.1° to -4.0° (Moderate wear); -4.1° to -5.0° (Danger zone); <= -5.1° (Imminent jump risk)",
+      "repairCostRm": "RM 1,200 - RM 3,500",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "90,000 km+",
+      "system": "Transmission (PDK DL501)",
+      "fault": "Clutch kiss-points and hydraulic pressure deviation",
+      "obdCodes": "Generic OBD misses faults; PIWIS required",
+      "symptoms": "Clutch slip or harsh engagement at operating temperature",
+      "repairCostRm": "RM 2,500 - RM 4,500 (Fluid/Filter) / RM 10,000+ (Overhaul)",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "40,000 km intervals",
+      "system": "Drivetrain (Transfer Case)",
+      "fault": "Moisture ingress and fluid breakdown",
+      "obdCodes": "N/A",
+      "symptoms": "Rumble-strip judder during tight uphill or low-speed turns at 1,100-1,300 RPM",
+      "repairCostRm": "RM 600 - RM 1,200 (Fluid change) / RM 6,000 - RM 18,000+ (Rebuild)",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "50,000 - 120,000 km",
+      "system": "Cooling System",
+      "fault": "Water pump and thermostat housing leaks",
+      "obdCodes": "N/A",
+      "symptoms": "Coolant loss, plastic housing cracks",
+      "repairCostRm": "RM 1,800 - RM 2,800 installed",
+      "severity": "MEDIUM"
+    }
+  ],
+  "ownerConsensus": {
+    "summary": "Owners agree that maintenance history and fluid change frequency matter far more than odometer readings, and that independent specialists are essential to keep running costs manageable.",
+    "strengths": [
+      "Exceptional steering feel and agile chassis handling for an SUV",
+      "Reliable core EA888 Gen 3 engine block compared to V6 variants",
+      "Low Peninsular Malaysia road tax (RM 433.60/year for the 2.0L)",
+      "Strong used market presence and prestige badge appeal"
+    ],
+    "weaknesses": [
+      "High costs for routine wear items, tyres, and brakes despite sub-RM 100k purchase prices",
+      "Fragile transfer case and PDK mechatronic units if fluid changes are neglected",
+      "KL traffic heat accelerates plastic coolant component degradation and fluid aging",
+      "Clogged sunroof drains can flood rear electronics"
+    ],
+    "mechanicQuote": "2nd hand Macan is cheap, but 11-year-old wear items cost more than BMW/Mercedes equivalents—even at independent workshops."
+  },
+  "ownershipCosts": [
+    {
+      "category": "Road Tax",
+      "annualRm": "RM 433.60",
+      "tenYearRm": "RM 4,336.00",
+      "notes": "Private Non-Saloon SUV rate for 1,984 cc."
+    },
+    {
+      "category": "Insurance",
+      "annualRm": "RM 1,363 - RM 3,869",
+      "tenYearRm": "RM 13,630 - RM 38,690",
+      "notes": "Varies by NCD (0% to 55%) and inclusion of Special Perils and windscreen cover."
+    },
+    {
+      "category": "Routine Maintenance",
+      "annualRm": "RM 6,000 - RM 8,000",
+      "tenYearRm": "RM 60,000 - RM 80,000",
+      "notes": "Covers regular servicing, prorated tyres, brakes, and fluid changes at independent specialists."
+    },
+    {
+      "category": "Repair Reserve Buffer",
+      "annualRm": "RM 10,000 - RM 15,000",
+      "tenYearRm": "RM 100,000 - RM 150,000",
+      "notes": "Recommended monthly buffer (~RM 830-1,250) for unexpected cooling, suspension, or transfer case repairs."
+    }
+  ],
+  "rivals": [
+    {
+      "name": "BMW X3 xDrive20i (F25 LCI)",
+      "years": "2012-2015",
+      "priceRangeRm": "RM 325,800 - RM 328,800 (New)",
+      "comparison": "Roughly RM 91k cheaper when new, smoother ZF 8HP transmission, but carries N20 timing-chain wear risk."
+    },
+    {
+      "name": "Audi Q5 2.0 TFSI (8R FL)",
+      "years": "2014-2015",
+      "priceRangeRm": "RM 328,000 (New)",
+      "comparison": "Shares EA888 engine family and common water pump/PCV issues; uses an 8-speed ZF Tiptronic instead of DSG."
+    },
+    {
+      "name": "Lexus NX 200t (AZ10)",
+      "years": "2015-2016",
+      "priceRangeRm": "RM 75,800 - RM 88,000 (Used)",
+      "comparison": "Significantly lower repair risk and Toyota-level dependability, but features a softer driving feel and dated infotainment."
+    },
+    {
+      "name": "BMW X3 G01 xDrive30i",
+      "years": "2018",
+      "priceRangeRm": "RM 57,800 - RM 89,000 (Used)",
+      "comparison": "3 years newer, faster acceleration (6.3s), reliable B48 engine and larger boot, but lacks the Porsche crest."
+    }
+  ],
+  "ppiChecklist": [
+    {
+      "area": "Engine & Drivetrain",
+      "item": "EA888 Timing Chain Phase Adaptation",
+      "redFlag": "Readings at or below -4.1° or active DTC P0016 indicating imminent timing chain stretch."
+    },
+    {
+      "area": "Transmission & Transfer Case",
+      "item": "PDK Clutch & Transfer Case Test",
+      "redFlag": "Rumble-strip judder during tight low-speed or uphill turns at 1,100-1,300 RPM."
+    },
+    {
+      "area": "Cooling System",
+      "item": "Water Pump & Thermostat Housing",
+      "redFlag": "Visible coolant seepage, crusty residue, or cracked plastic housings."
+    },
+    {
+      "area": "Body & Interior",
+      "item": "Panoramic Sunroof Drains",
+      "redFlag": "Blocked duckbill drains causing water pooling and moisture damage in rear-quarter electronics."
+    },
+    {
+      "area": "Recalls",
+      "item": "Campaign ALA2 (Fuel Filter Flange)",
+      "redFlag": "Unresolved fuel filter flange hairline cracks leading to fuel smell or leak risk."
+    }
+  ],
+  "slug": "2015-porsche-macan-2-0-know-your-car-my",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases/download/guides-archive/2015-porsche-macan-2-0-know-your-car-my.pdf",
+  "driveFileId": "1Qdsz11oUlDWy0L92f-lL6BfaxEZTglqB",
+  "safeFilename": "2015-porsche-macan-2-0-know-your-car-my.pdf",
+  "pdfFileSizeBytes": 2647456,
+  "publishedAt": "2026-12-19",
+  "sampleGuide": false
+}
