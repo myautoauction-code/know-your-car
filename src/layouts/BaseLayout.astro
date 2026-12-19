@@ -1,5 +1,6 @@
 ---
 import "../styles/global.css";
+import MaaShieldLogo from "../components/MaaShieldLogo.astro";
 import adsConfig from "../config/ads.config.json";
 
 interface Props {
@@ -20,20 +21,10 @@ const fullTitle =
     : `${title} | Know Your Car`;
 const canonicalUrl = new URL(canonicalPath, Astro.site || "https://know-your-car.my-auto-action.workers.dev").toString();
 const adsEnabled = Boolean(adsConfig.adsEnabled);
-
-const themes = [
-  { id: "electric-cobalt", label: "Electric Cobalt" },
-  { id: "royal-teal", label: "Royal Teal" },
-  { id: "slate-emerald", label: "Slate Emerald" },
-  { id: "emerald-green", label: "Emerald Green" },
-  { id: "crimson-rose", label: "Crimson Rose" },
-  { id: "burnt-orange", label: "Burnt Orange" },
-  { id: "royal-violet", label: "Royal Violet" },
-];
 ---
 
 <!doctype html>
-<html lang="en" data-theme="electric-cobalt">
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -43,7 +34,7 @@ const themes = [
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&family=Montserrat:wght@900&display=swap"
       rel="stylesheet"
     />
   </head>
@@ -54,33 +45,7 @@ const themes = [
           href="/"
           class="flex items-center gap-2.5 sm:gap-3 min-w-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#ffffff] rounded"
         >
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            width="36"
-            height="44"
-            viewBox="34 10 332 420"
-            fill="none"
-            class="shrink-0 w-8 h-10 sm:w-9 sm:h-11"
-            aria-label="MY.Auto.Auction MAA Shield Logo"
-          >
-            <defs>
-              <linearGradient id="maaShieldFillHeader" x1="200" y1="20" x2="200" y2="418" gradientUnits="userSpaceOnUse">
-                <stop offset="0%" stop-color="#1E293B" />
-                <stop offset="100%" stop-color="#090F1E" />
-              </linearGradient>
-              <linearGradient id="maaShieldStrokeHeader" x1="50" y1="20" x2="350" y2="410" gradientUnits="userSpaceOnUse">
-                <stop offset="0%" stop-color="#F8FAFC" />
-                <stop offset="50%" stop-color="#94A3B8" />
-                <stop offset="100%" stop-color="#E2E8F0" />
-              </linearGradient>
-            </defs>
-            <path d="M200 22 L348 74 V212 C348 312 284 378 200 416 C116 378 52 312 52 212 V74 L200 22 Z" fill="url(#maaShieldFillHeader)" stroke="url(#maaShieldStrokeHeader)" stroke-width="14" stroke-linejoin="round" />
-            <path d="M200 44 L326 88 V210 C326 296 271 354 200 388 C129 354 74 296 74 210 V88 L200 44 Z" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="4" stroke-linejoin="round" />
-            <path d="M138 118 L200 84 L262 118 L244 134 L200 109 L156 134 Z" fill="#F8FAFC" />
-            <text x="200" y="252" text-anchor="middle" font-family="Inter, Arial Black, sans-serif" font-weight="900" font-size="96" letter-spacing="-2" fill="#FFFFFF">MAA</text>
-            <rect x="128" y="286" width="144" height="10" rx="5" fill="#F8FAFC" opacity="0.9" />
-            <path d="M168 326 L200 344 L232 326" stroke="#CBD5E1" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
-          </svg>
+          <MaaShieldLogo class="shrink-0 w-9 h-11" />
           <div class="leading-tight min-w-0">
             <span class="font-extrabold text-lg sm:text-xl tracking-tight text-[#FFFFFF] block truncate">
               Know Your Car
@@ -91,22 +56,10 @@ const themes = [
           </div>
         </a>
 
-        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-5 text-sm font-semibold">
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-6 text-sm font-semibold">
           <a href="/directory" class="text-[#E2E8F0] hover:text-[#FFFFFF] transition-colors">All Guides</a>
           <a href="/about" class="text-[#E2E8F0] hover:text-[#FFFFFF] transition-colors">About</a>
           <a href="/contact" class="text-[#E2E8F0] hover:text-[#FFFFFF] transition-colors">Contact</a>
-
-          <label class="sr-only" for="kyc-theme-select">Color Theme</label>
-          <select
-            id="kyc-theme-select"
-            aria-label="Color Theme"
-            class="brochure-input text-xs font-mono rounded px-2.5 py-2 min-h-[38px] cursor-pointer"
-          >
-            {themes.map((t) => (
-              <option value={t.id}>{t.label}</option>
-            ))}
-          </select>
-
           <a
             href="https://www.tiktok.com/@my.auto.auction"
             target="_blank"
@@ -140,25 +93,12 @@ const themes = [
           <a href="/about" class="px-3 py-2.5 rounded text-[#FFFFFF] hover:bg-white/10 min-h-[44px] flex items-center">About</a>
           <a href="/contact" class="px-3 py-2.5 rounded text-[#FFFFFF] hover:bg-white/10 min-h-[44px] flex items-center">Contact</a>
         </div>
-        <div class="pt-2 border-t border-white/15 flex flex-col gap-3">
-          <div>
-            <label for="kyc-theme-select-mobile" class="block text-[11px] font-mono uppercase tracking-wider text-[#CBD5E1] mb-1.5">
-              Color Theme (kyc-tiktok)
-            </label>
-            <select
-              id="kyc-theme-select-mobile"
-              class="brochure-input w-full text-sm font-mono rounded px-3 py-2.5 min-h-[44px]"
-            >
-              {themes.map((t) => (
-                <option value={t.id}>{t.label}</option>
-              ))}
-            </select>
-          </div>
+        <div class="pt-2 border-t border-white/15">
           <a
             href="https://www.tiktok.com/@my.auto.auction"
             target="_blank"
             rel="noopener noreferrer"
-            class="accent-btn inline-flex items-center justify-center gap-2 px-4 py-3 rounded text-xs font-mono uppercase tracking-wider min-h-[44px]"
+            class="accent-btn inline-flex items-center justify-center gap-2 px-4 py-3 rounded text-xs font-mono uppercase tracking-wider min-h-[44px] w-full"
           >
             <span>Follow @my.auto.auction</span>
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
@@ -178,32 +118,7 @@ const themes = [
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-white/12">
           <div>
             <div class="flex items-center gap-2.5 mb-3">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                width="32"
-                height="40"
-                viewBox="34 10 332 420"
-                fill="none"
-                aria-label="MY.Auto.Auction MAA Shield Logo"
-              >
-                <defs>
-                  <linearGradient id="maaShieldFillFooter" x1="200" y1="20" x2="200" y2="418" gradientUnits="userSpaceOnUse">
-                    <stop offset="0%" stop-color="#1E293B" />
-                    <stop offset="100%" stop-color="#090F1E" />
-                  </linearGradient>
-                  <linearGradient id="maaShieldStrokeFooter" x1="50" y1="20" x2="350" y2="410" gradientUnits="userSpaceOnUse">
-                    <stop offset="0%" stop-color="#F8FAFC" />
-                    <stop offset="50%" stop-color="#94A3B8" />
-                    <stop offset="100%" stop-color="#E2E8F0" />
-                  </linearGradient>
-                </defs>
-                <path d="M200 22 L348 74 V212 C348 312 284 378 200 416 C116 378 52 312 52 212 V74 L200 22 Z" fill="url(#maaShieldFillFooter)" stroke="url(#maaShieldStrokeFooter)" stroke-width="14" stroke-linejoin="round" />
-                <path d="M200 44 L326 88 V210 C326 296 271 354 200 388 C129 354 74 296 74 210 V88 L200 44 Z" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="4" stroke-linejoin="round" />
-                <path d="M138 118 L200 84 L262 118 L244 134 L200 109 L156 134 Z" fill="#F8FAFC" />
-                <text x="200" y="252" text-anchor="middle" font-family="Inter, Arial Black, sans-serif" font-weight="900" font-size="96" letter-spacing="-2" fill="#FFFFFF">MAA</text>
-                <rect x="128" y="286" width="144" height="10" rx="5" fill="#F8FAFC" opacity="0.9" />
-                <path d="M168 326 L200 344 L232 326" stroke="#CBD5E1" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
-              </svg>
+              <MaaShieldLogo idSuffix="Footer" class="shrink-0 w-9 h-11" />
               <div>
                 <p class="font-extrabold text-lg text-[#FFFFFF] leading-tight">Know Your Car</p>
                 <p class="text-xs text-[#CBD5E1]">MY.Auto.Auction &bull; Car Enthusiast Hub</p>
@@ -289,76 +204,6 @@ const themes = [
       </div>
     )}
 
-    <script>
-      const THEME_KEY = "kyc_theme_v1";
-      const ALLOWED_THEMES = new Set([
-        "electric-cobalt",
-        "royal-teal",
-        "slate-emerald",
-        "emerald-green",
-        "crimson-rose",
-        "burnt-orange",
-        "royal-violet",
-      ]);
-
-      const desktopSelect = document.getElementById("kyc-theme-select") as HTMLSelectElement | null;
-      const mobileSelect = document.getElementById("kyc-theme-select-mobile") as HTMLSelectElement | null;
-      const menuBtn = document.getElementById("kyc-mobile-menu-btn");
-      const mobileMenu = document.getElementById("kyc-mobile-menu");
-
-      function applyTheme(themeId: string) {
-        const safeTheme = ALLOWED_THEMES.has(themeId) ? themeId : "electric-cobalt";
-        document.documentElement.setAttribute("data-theme", safeTheme);
-        if (desktopSelect) desktopSelect.value = safeTheme;
-        if (mobileSelect) mobileSelect.value = safeTheme;
-        try {
-          localStorage.setItem(THEME_KEY, safeTheme);
-        } catch {
-          // Ignore storage restrictions
-        }
-      }
-
-      try {
-        const saved = localStorage.getItem(THEME_KEY);
-        applyTheme(saved || "electric-cobalt");
-      } catch {
-        applyTheme("electric-cobalt");
-      }
-
-      desktopSelect?.addEventListener("change", () => applyTheme(desktopSelect.value));
-      mobileSelect?.addEventListener("change", () => applyTheme(mobileSelect.value));
-
-      menuBtn?.addEventListener("click", () => {
-        if (!mobileMenu) return;
-        const willOpen = mobileMenu.classList.contains("hidden");
-        mobileMenu.classList.toggle("hidden", !willOpen);
-        menuBtn.setAttribute("aria-expanded", String(willOpen));
-      });
-    </script>
-
-    {adsEnabled && (
-      <script>
-        const STORAGE_KEY = "kyc_cookie_consent_v1";
-        const banner = document.getElementById("kyc-cookie-banner");
-        const openBtn = document.getElementById("kyc-cookie-preferences-btn");
-        const acceptBtn = document.getElementById("kyc-cookie-accept");
-        const rejectBtn = document.getElementById("kyc-cookie-reject");
-
-        if (banner && !localStorage.getItem(STORAGE_KEY)) {
-          banner.classList.remove("hidden");
-        }
-        openBtn?.addEventListener("click", () => {
-          banner?.classList.remove("hidden");
-        });
-        acceptBtn?.addEventListener("click", () => {
-          localStorage.setItem(STORAGE_KEY, "accepted");
-          banner?.classList.add("hidden");
-        });
-        rejectBtn?.addEventListener("click", () => {
-          localStorage.setItem(STORAGE_KEY, "essential");
-          banner?.classList.add("hidden");
-        });
-      </script>
-    )}
+    <script defer src="/scripts/site-ui.js"></script>
   </body>
 </html>

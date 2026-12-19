@@ -5,29 +5,8 @@
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 }
 
-/* Default theme: Electric Cobalt (kyc-tiktok master palette) */
-:root,
-[data-theme="electric-cobalt"] {
-  --accent: #2563eb;
-  --accent-hover: #1d4ed8;
-  --accent-soft: #93c5fd;
-  --accent-rgb: 37, 99, 235;
-  --bg-top: #071326;
-  --bg-mid: #0e2242;
-  --bg-deep: #040a14;
-}
-
-[data-theme="royal-teal"] {
-  --accent: #0f766e;
-  --accent-hover: #0d625c;
-  --accent-soft: #5eead4;
-  --accent-rgb: 15, 118, 110;
-  --bg-top: #041b1d;
-  --bg-mid: #0b3438;
-  --bg-deep: #020c0d;
-}
-
-[data-theme="slate-emerald"] {
+/* Locked kyc-tiktok theme: Slate Emerald */
+:root {
   --accent: #059669;
   --accent-hover: #047857;
   --accent-soft: #6ee7b7;
@@ -35,46 +14,6 @@
   --bg-top: #182232;
   --bg-mid: #273549;
   --bg-deep: #0e1522;
-}
-
-[data-theme="emerald-green"] {
-  --accent: #059669;
-  --accent-hover: #047857;
-  --accent-soft: #6ee7b7;
-  --accent-rgb: 5, 150, 105;
-  --bg-top: #041a14;
-  --bg-mid: #083428;
-  --bg-deep: #020c09;
-}
-
-[data-theme="crimson-rose"] {
-  --accent: #e11d48;
-  --accent-hover: #be123c;
-  --accent-soft: #fda4af;
-  --accent-rgb: 225, 29, 72;
-  --bg-top: #1c0810;
-  --bg-mid: #380f1f;
-  --bg-deep: #0b0408;
-}
-
-[data-theme="burnt-orange"] {
-  --accent: #c2410c;
-  --accent-hover: #9a3412;
-  --accent-soft: #fdba74;
-  --accent-rgb: 194, 65, 12;
-  --bg-top: #1b0b05;
-  --bg-mid: #36180a;
-  --bg-deep: #0b0502;
-}
-
-[data-theme="royal-violet"] {
-  --accent: #7c3aed;
-  --accent-hover: #6d28d9;
-  --accent-soft: #c4b5fd;
-  --accent-rgb: 124, 58, 237;
-  --bg-top: #110824;
-  --bg-mid: #221247;
-  --bg-deep: #070410;
 }
 
 @layer base {

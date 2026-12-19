@@ -1,0 +1,35 @@
+---
+interface Props {
+  idSuffix?: string;
+  class?: string;
+}
+
+const { idSuffix = "", class: className = "" } = Astro.props;
+const fillId = `maaShieldFill${idSuffix}`;
+const strokeId = `maaShieldStroke${idSuffix}`;
+---
+
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="44" viewBox="34 10 332 420" fill="none" class={className} aria-label="MY.Auto.Auction MAA Shield Logo">
+  <defs>
+    <linearGradient id={fillId} x1="200" y1="20" x2="200" y2="418" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#090F1E"/>
+    </linearGradient>
+    <linearGradient id={strokeId} x1="50" y1="20" x2="350" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="50%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer Shield Contour -->
+  <path d="M200 22 L348 74 V212 C348 312 284 378 200 416 C116 378 52 312 52 212 V74 L200 22 Z" fill={`url(#${fillId})`} stroke={`url(#${strokeId})`} stroke-width="14" stroke-linejoin="round"/>
+  <!-- Inner Trim Shield -->
+  <path d="M200 44 L326 88 V210 C326 296 271 354 200 388 C129 354 74 296 74 210 V88 L200 44 Z" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Top Automotive Chevron Crest -->
+  <path d="M138 118 L200 84 L262 118 L244 134 L200 109 L156 134 Z" fill="#F8FAFC"/>
+  <!-- Bold MAA Monogram -->
+  <text x="200" y="252" text-anchor="middle" font-family="Montserrat, Arial Black, sans-serif" font-weight="900" font-size="96" letter-spacing="-2" fill="#FFFFFF">MAA</text>
+  <!-- Lower Accent Bar -->
+  <rect x="128" y="286" width="144" height="10" rx="5" fill="#F8FAFC" opacity="0.9"/>
+  <path d="M168 326 L200 344 L232 326" stroke="#CBD5E1" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
