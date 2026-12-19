@@ -1,0 +1,215 @@
+{
+  "make": "Mercedes-Benz",
+  "model": "E200",
+  "chassisCode": "W212",
+  "year": "2013-2016",
+  "segment": "Euro Executive Sedan",
+  "verdict": "BUY",
+  "verdictSummary": "The 2013 Mercedes-Benz E200 Avantgarde offers solid W212 chassis durability and avoids the timing-chain issues of its predecessor, making it a strong used buy. However, buyers must budget for preventive cooling replacements, engine mount refreshes, and proper 7G-Tronic transmission servicing.",
+  "targetMileageKm": "120,000-129,000 km",
+  "marketPriceRangeRm": "RM32,800 - RM40,999",
+  "tenYearCostRm": "RM4,000 - RM6,000 annual maintenance reserve",
+  "summary": "This guide covers the facelifted 2013 Mercedes-Benz E200 2.0 Avantgarde equipped with the M274 turbo engine and 7G-Tronic Plus transmission, aimed at buyers seeking executive refinement with manageable upkeep.",
+  "topFaults": [
+    "Camshaft timing adjuster stretch and oil wicking in wiring harness",
+    "Cracked plastic thermostat housing and coolant leaks",
+    "Collapsed hydraulic engine and gearbox mounts",
+    "7G-Tronic Plus transmission conductor plate speed sensor failure if fluid neglected",
+    "Auxiliary AGM battery failure causing start-stop issues"
+  ],
+  "tags": [
+    "Budget Tier: RM30k-RM45k",
+    "Fuel: Petrol (RON95 min)",
+    "Engine Code: M274.920",
+    "Drivetrain: RWD"
+  ],
+  "variants": [
+    {
+      "name": "E 200 CGI (Pre-Facelift)",
+      "engine": "1.8L M271 DE18 LA turbo I4 (1,796 cc, 184 PS / 270 Nm)",
+      "transmission": "5AT (early) / 7G-Tronic Plus (2011-13)",
+      "years": "2009-mid-2013",
+      "recommendation": "AVOID",
+      "notes": "Elegance trim with hood star and quad headlamps; suffers from notorious single-row timing-chain sprocket wear."
+    },
+    {
+      "name": "E 200 Avantgarde (Target Facelift)",
+      "engine": "2.0L M274 DE20 AL turbo I4 (1,991 cc, 184 PS / 300 Nm)",
+      "transmission": "7G-Tronic Plus (722.9 A89)",
+      "years": "Aug 2013-2016",
+      "recommendation": "RECOMMENDED",
+      "notes": "Avantgarde trim with sports star grille, full-LED lamps, 17-inch wheels, and steel coils."
+    },
+    {
+      "name": "E 250 Avantgarde",
+      "engine": "2.0L M274 DE20 AL high-output (1,991 cc, 211 PS / 350 Nm)",
+      "transmission": "7G-Tronic Plus (722.9 A89)",
+      "years": "Aug 2013-2016",
+      "recommendation": "RECOMMENDED",
+      "notes": "Adds 18-inch staggered wheels, perforated front discs, panoramic roof, and Keyless-Go."
+    },
+    {
+      "name": "E 400 AMG Sport",
+      "engine": "3.0L M276 DE30 AL twin-turbo V6 (2,996 cc, 333 hp / 480 Nm)",
+      "transmission": "7G-Tronic Plus (722.9)",
+      "years": "Nov 2013-2016",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Replaced NA E 300; adds AMG bodykit, 360-degree camera, and rear-seat entertainment."
+    }
+  ],
+  "diagnosticThresholds": [
+    {
+      "mileageKm": "120,000-180,000 km",
+      "system": "Camshaft Timing & Adjusters",
+      "fault": "Cam timing deviation and adjuster wear",
+      "obdCodes": "P0016 / P0011 / P0014 / P001685",
+      "symptoms": "1-5 second metallic rattle on cold start or >6-12 degree stretch",
+      "repairCostRm": "RM480/pc adjuster + labour",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "150,000+ km",
+      "system": "Fuel Rail & Mixture",
+      "fault": "Lean mixture or PCV valve crack",
+      "obdCodes": "P0171, P052E71, P0299",
+      "symptoms": "High fuel trim, rough idle, or turbo boost leak",
+      "repairCostRm": "Variable",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "90,000-130,000 km",
+      "system": "Cooling System",
+      "fault": "Cracked plastic thermostat housing or water pump leak",
+      "obdCodes": "N/A",
+      "symptoms": "Slow warm-up or overheating, coolant crust around housing",
+      "repairCostRm": "RM2,500 complete job",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "400,000 km rating",
+      "system": "7G-Tronic Plus (722.9 A89)",
+      "fault": "Conductor plate speed sensor failure or dirty fluid",
+      "obdCodes": "N/A",
+      "symptoms": "Limp mode, harsh 1-2 shifts, or speed-sensor faults",
+      "repairCostRm": "RM1,000 fluid/filter service (RM5,000-RM10,000 overhaul)",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "100,000-140,000 km",
+      "system": "Mounts & Suspension",
+      "fault": "Collapsed hydraulic engine/gearbox mounts",
+      "obdCodes": "N/A",
+      "symptoms": "Cabin vibration in D that vanishes in N, clunks over bumps",
+      "repairCostRm": "RM1,500 installed",
+      "severity": "MEDIUM"
+    }
+  ],
+  "ownerConsensus": {
+    "summary": "The W212 facelift is structurally robust and appreciated for its comfort and steel-coil suspension, but requires proactive maintenance on cooling systems, mounts, and transmission fluid.",
+    "strengths": [
+      "Durable W212 chassis structure and reliable body build",
+      "Passive steel-coil Agility Control suspension avoids expensive Airmatic failures",
+      "M274 engine avoids the single-row timing chain wear of the older M271",
+      "Spacious 540-litre boot and executive cabin comfort"
+    ],
+    "weaknesses": [
+      "Plastic cooling components prone to cracking under tropical heat-soak",
+      "Hydraulic engine and gearbox mounts collapse around 100k-140k km",
+      "Risk of oil wicking into wiring harness through camshaft adjusters",
+      "Higher fuel consumption in heavy urban traffic"
+    ],
+    "mechanicQuote": "A well-maintained E200 avoids older engine pitfalls, but owners must budget realistically for 10-to-13-year peripheral upkeep rather than expecting low running costs."
+  },
+  "ownershipCosts": [
+    {
+      "category": "Routine Oil & Filter (10k km)",
+      "annualRm": "RM500 - RM600",
+      "tenYearRm": "N/A",
+      "notes": "Independent workshop quote using Bosch or MANN filters."
+    },
+    {
+      "category": "7G-Tronic Plus ATF Service",
+      "annualRm": "N/A",
+      "tenYearRm": "N/A",
+      "notes": "Required every 40,000-60,000 km using blue MB 236.15 ATF (~RM1,000)."
+    },
+    {
+      "category": "Road Tax",
+      "annualRm": "RM375.50",
+      "tenYearRm": "RM3,755.00",
+      "notes": "1,991 cc private saloon registration."
+    },
+    {
+      "category": "Comprehensive Insurance",
+      "annualRm": "RM604.43 - RM1,471.35",
+      "tenYearRm": "N/A",
+      "notes": "Depends on NCD (0% to 55%) for RM35,000-RM40,000 sum insured."
+    }
+  ],
+  "rivals": [
+    {
+      "name": "BMW 520i (F10 LCI)",
+      "years": "2013-2015",
+      "priceRangeRm": "RM31,900 - RM41,868",
+      "comparison": "Sharper ZF 8-speed automatic and newer cabin feel, but carries higher N20 engine chain and oil filter housing gasket risks."
+    },
+    {
+      "name": "Audi A6 2.0 TFSI (C7)",
+      "years": "2013",
+      "priceRangeRm": "RM336,900 (New)",
+      "comparison": "Cheaper when new with a 530 L boot, but carries oil usage and CVT judder risks."
+    },
+    {
+      "name": "Lexus GS 250 (L10)",
+      "years": "2013",
+      "priceRangeRm": "RM366,200 - RM401,600 (New)",
+      "comparison": "Bulletproof naturally aspirated V6 engine, but higher fuel consumption and ~RM879 annual road tax."
+    },
+    {
+      "name": "Volvo S80 2.0 T5",
+      "years": "2013",
+      "priceRangeRm": "RM296,900 - RM320,000 (New)",
+      "comparison": "Strong power output and value, but wet dual-clutch transmission shudder risk."
+    },
+    {
+      "name": "Jaguar XF 2.0 Ti",
+      "years": "2013",
+      "priceRangeRm": "RM388,900 - RM398,900 (New)",
+      "comparison": "Quick and agile handling with a ZF 8AT, but features a thinner local parts network."
+    }
+  ],
+  "ppiChecklist": [
+    {
+      "area": "Documentation & Hardware",
+      "item": "Registration Card (Geran)",
+      "redFlag": "Displacement shows 1,796 cc (M271 pre-facelift) instead of 1,991 cc (M274)."
+    },
+    {
+      "area": "Engine Bay",
+      "item": "Camshaft Adjuster Magnets",
+      "redFlag": "Oil present in electrical connectors/harness plugs."
+    },
+    {
+      "area": "Engine Bay",
+      "item": "Thermostat & Water Pump",
+      "redFlag": "Crust or coolant weeping around plastic housing."
+    },
+    {
+      "area": "Undercarriage",
+      "item": "Engine & Gearbox Mounts",
+      "redFlag": "Vibration in drive that clears in neutral, or visible fluid leaks."
+    },
+    {
+      "area": "Body & Frame",
+      "item": "Rear Subframe",
+      "redFlag": "Inside-out road-salt rust perforation (common on UK reimport models)."
+    }
+  ],
+  "slug": "2013-mercedes-benz-e200-avantgarde-know-your-car-guide",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases/download/guides-archive/2013-mercedes-benz-e200-avantgarde-know-your-car-guide.pdf",
+  "driveFileId": "1nGMnPF3Cg-fZy1qWPMMkmPdHyYd5HP2V",
+  "safeFilename": "2013-mercedes-benz-e200-avantgarde-know-your-car-guide.pdf",
+  "pdfFileSizeBytes": 2938849,
+  "publishedAt": "2026-12-19",
+  "sampleGuide": false
+}
