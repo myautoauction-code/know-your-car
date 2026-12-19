@@ -1,0 +1,191 @@
+{
+  "make": "Kia",
+  "model": "Cerato K3",
+  "chassisCode": "YD",
+  "year": "2013-2018",
+  "segment": "C-Segment Executive Sedan",
+  "verdict": "INSPECT",
+  "verdictSummary": "The Cerato K3 2.0 offers exceptional feature-per-ringgit value and a stout 6-speed automatic transmission, but its G4NA engine demands a strict cold-start borescope inspection to rule out cylinder wall scoring. Budget for Day-1 refreshes and C-segment maintenance tiers despite its Myvi-like used purchase price.",
+  "targetMileageKm": ">150,000 km",
+  "marketPriceRangeRm": "RM 12,000 - RM 35,800",
+  "tenYearCostRm": "RM 1,200 - RM 2,000 / year",
+  "summary": "Between 2013 and 2018, the locally assembled Kia Cerato 2.0 provided C-segment buyers with generous luxury and safety kit at a heavy depreciation discount. It suits informed commuters willing to trade B-segment purchase pricing for C-segment upkeep and engine screening.",
+  "topFaults": [
+    "Cylinder wall scoring and piston slap on pre-2017 G4NA blocks",
+    "MDPS steering column star coupler clunk",
+    "Steering clock spring failure causing horn/SRS faults",
+    "AC compressor control valve sticking warm at idle",
+    "Yellowing LED DRL light-pipes and peel-prone headlamp clearcoat"
+  ],
+  "tags": [
+    "Budget C-Segment",
+    "Petrol",
+    "G4NA MPI",
+    "A6MF1 6AT",
+    "FWD",
+    "CKD Gurun"
+  ],
+  "variants": [
+    {
+      "name": "1.6 (Full-Spec) CKD Gurun",
+      "engine": "G4FG 1.6L MPI",
+      "transmission": "A6GF1 6-Speed AT",
+      "years": "2013-2016",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Full safety kit with 6 airbags and ESC, but lacks the 2.0L engine's power and luxury features."
+    },
+    {
+      "name": "2.0 SX CKD Gurun",
+      "engine": "G4NA 2.0L MPI",
+      "transmission": "A6MF1 6-Speed AT",
+      "years": "2013-2018",
+      "recommendation": "RECOMMENDED",
+      "notes": "Flagship variant offering HID headlamps, sunroof, ventilated seats, and 6 airbags; target 2017-2018 builds for factory oil-jet revisions."
+    },
+    {
+      "name": "1.6 KX CKD Gurun",
+      "engine": "G4FG 1.6L MPI",
+      "transmission": "A6GF1 6-Speed AT",
+      "years": "2014-2018",
+      "recommendation": "AVOID",
+      "notes": "Stripped safety specification with only 2 airbags and no electronic stability control (ESC)."
+    },
+    {
+      "name": "Cerato Koup 1.6 T-GDi",
+      "engine": "G4FJ 1.6L T-GDI",
+      "transmission": "6-Speed AT",
+      "years": "2015-2018",
+      "recommendation": "ACCEPTABLE",
+      "notes": "CBU 2-door coupe with 204 PS and 265 Nm; carries higher GDI carbon and turbo upkeep risks."
+    }
+  ],
+  "diagnosticThresholds": [
+    {
+      "mileageKm": ">150,000 km",
+      "system": "Engine G4NA",
+      "fault": "Cylinder Wall Scoring & Piston Slap",
+      "obdCodes": "P0301-P0304, P0011, P0014, P1326",
+      "symptoms": "Rhythmic hollow diesel-like knock on cold start persisting 30+ seconds, oil consumption >1L per 3,000 km",
+      "repairCostRm": "RM 3,500 - RM 8,500",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": ">150,000 km",
+      "system": "Transmission A6MF1",
+      "fault": "Inhibitor Switch / Range Switch Failure",
+      "obdCodes": "P0705",
+      "symptoms": "Missing P/R/N/D display, dead reverse camera, or no-crank condition in Park",
+      "repairCostRm": "RM 200 - RM 350",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": ">150,000 km",
+      "system": "Steering / Electrical",
+      "fault": "MDPS Star Coupler & Clock Spring",
+      "obdCodes": "None / SRS Light",
+      "symptoms": "Metallic tik-tik steering clunk, dead horn or steering buttons, SRS airbag light illuminated",
+      "repairCostRm": "RM 150 - RM 360",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": ">150,000 km",
+      "system": "Air Conditioning",
+      "fault": "AC Compressor Control Valve (ECV)",
+      "obdCodes": "None",
+      "symptoms": "AC turns warm during standstill idle in traffic jams",
+      "repairCostRm": "RM 250 - RM 500",
+      "severity": "MEDIUM"
+    }
+  ],
+  "ownerConsensus": {
+    "summary": "Owners praise the Cerato 2.0 for its quiet highway cruising, comfortable ventilated seating, and reliable conventional 6-speed automatic transmission. Common complaints focus on heavier urban fuel consumption, steering column rattles, and the necessity of verifying oil service history to avoid pre-2017 block issues.",
+    "strengths": [
+      "Exceptional feature-per-ringgit value (sunroof, ventilated seats, 6 airbags)",
+      "Stout A6MF1 hydraulic 6-speed automatic transmission",
+      "Plush C-segment highway ride and low NVH levels",
+      "Improved parts availability backed by Kia Sales Malaysia and local Korean specialists"
+    ],
+    "weaknesses": [
+      "Risk of G4NA cylinder wall scoring on pre-2017 units without oil squirt jets",
+      "Heavier urban fuel consumption in Klang Valley traffic jams",
+      "Aged rubber components including engine mounts and MDPS star couplers",
+      "Steep 4.2x higher road tax in Peninsular Malaysia compared to 1.5L alternatives"
+    ],
+    "mechanicQuote": "The A6MF1 gearbox easily outlasts CVTs if serviced with genuine ATF SP-IV, but a cold-start borescope check on the G4NA engine is non-negotiable before handing over cash."
+  },
+  "ownershipCosts": [
+    {
+      "category": "Routine Servicing",
+      "annualRm": "RM 1,200 - RM 2,000",
+      "tenYearRm": "Not specified",
+      "notes": "Includes 10k km oil services using full-synthetic oil and genuine Mobis filters."
+    },
+    {
+      "category": "Road Tax",
+      "annualRm": "RM 379.50",
+      "tenYearRm": "Not specified",
+      "notes": "Peninsular Malaysia private saloon rate for 1,999 cc displacement."
+    },
+    {
+      "category": "Tyres (Set of 4)",
+      "annualRm": "Amortized",
+      "tenYearRm": "RM 1,320 - RM 1,960",
+      "notes": "215/45 R17 mid-tier tyres."
+    }
+  ],
+  "rivals": [
+    {
+      "name": "Honda Civic 2.0S / Navi",
+      "years": "2012-2015",
+      "priceRangeRm": "RM 23,800 - RM 35,000",
+      "comparison": "Bulletproof R20 engine and 5AT with multi-link rear suspension, but pricier upfront and lacks luxury features like ventilated seats."
+    },
+    {
+      "name": "Toyota Corolla Altis 2.0V",
+      "years": "2014-2016",
+      "priceRangeRm": "RM 26,000 - RM 45,000",
+      "comparison": "Gold-standard engine durability and strong resale value, but commands a steep used price premium and features a CVT."
+    },
+    {
+      "name": "Mazda 3 2.0 SkyActiv-G",
+      "years": "2014-2016",
+      "priceRangeRm": "RM 20,000 - RM 38,000",
+      "comparison": "Sharper handling and higher torque output, but tighter rear legroom, smaller boot, and potential direct-injection carbon buildup."
+    },
+    {
+      "name": "Perodua Myvi 1.5 H / AV",
+      "years": "2018-2020",
+      "priceRangeRm": "RM 23,000 - RM 50,000",
+      "comparison": "4-6 years newer with unbeatable resale and fuel economy, but significantly pricier upfront, smaller, and noisier on the highway."
+    }
+  ],
+  "ppiChecklist": [
+    {
+      "area": "Engine Bay",
+      "item": "Cold-Start Borescope Inspection",
+      "redFlag": "Vertical scoring or scuffing tracks on cylinder liners or oil-soaked piston tops."
+    },
+    {
+      "area": "Acoustic Test",
+      "item": "Cold-Start Engine Sound",
+      "redFlag": "Rhythmic hollow diesel-like piston slap persisting past 30 seconds or metallic chain rattle."
+    },
+    {
+      "area": "Transmission",
+      "item": "ATF Fluid & Shift Quality",
+      "redFlag": "Burnt dark-brown/black ATF, metallic glitter, or RPM flare between 2-3 and 3-4 gears."
+    },
+    {
+      "area": "Steering & Interior",
+      "item": "MDPS & Clock Spring Operation",
+      "redFlag": "Metallic tik-tik column clunk, dead steering wheel buttons, or active SRS warning light."
+    }
+  ],
+  "slug": "2026-12-17-kia-cerato-k3-2013-2018",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases/download/guides-archive/2026-12-17-kia-cerato-k3-2013-2018.pdf",
+  "driveFileId": "1GpzBA0pszk6BtFGMUWZRxYN__J859cMI",
+  "safeFilename": "2026-12-17-kia-cerato-k3-2013-2018.pdf",
+  "pdfFileSizeBytes": 2668581,
+  "publishedAt": "2026-12-19",
+  "sampleGuide": false
+}
