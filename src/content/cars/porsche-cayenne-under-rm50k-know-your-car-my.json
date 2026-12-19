@@ -1,0 +1,245 @@
+{
+  "make": "Porsche",
+  "model": "Cayenne",
+  "chassisCode": "955, 957, 958",
+  "year": "2003-2013",
+  "segment": "Luxury SUV",
+  "verdict": "INSPECT",
+  "verdictSummary": "Buying a sub-RM 50,000 Porsche Cayenne gives you supercar-shredding performance and solid body stiffness for the price of a local B-segment sedan, but you are inheriting the heavy maintenance liabilities of a vehicle that cost over RM 500,000 new. Choosing the right variant—such as the iron-block 3.6 VR6 or well-documented 4.8 V8 with proof of recall work—is critical to avoiding catastrophic repair bills that easily exceed the car's resale value.",
+  "targetMileageKm": ">120,000 km",
+  "marketPriceRangeRm": "RM 18,800 - RM 49,800",
+  "tenYearCostRm": "RM 12,000 - RM 25,593 / yr",
+  "summary": "This buyer guide covers all Porsche Cayenne generations (955, 957, and 958 pre-facelift) trading below RM 50,000 in Malaysia, highlighting key variants, failure modes, workshop costs, and inspection steps.",
+  "topFaults": [
+    "Bore Scoring on 4.5 and 4.8 V8 engines",
+    "3.0 TDI HPFP failure and oil cooler valley leaks",
+    "PTM Transfer Case clutch failure on 958 S, GTS, and Turbo models",
+    "Coolant pipe and glued barb leaks across V8 engines",
+    "Aisin 6AT/8AT valve body wear causing harsh shifts"
+  ],
+  "tags": [
+    "Luxury SUV",
+    "German",
+    "V8",
+    "VR6",
+    "Diesel",
+    "Sub-RM 50k",
+    "Used Buyer Guide"
+  ],
+  "variants": [
+    {
+      "name": "955 3.2",
+      "engine": "3,189 cc NA VR6",
+      "transmission": "6AT TR-60SN with Low-range",
+      "years": "2003-2006",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Rare under RM 50k; iron-block avoids V8 bore scoring but has modest acceleration and higher road tax."
+    },
+    {
+      "name": "955 S 4.5",
+      "engine": "4,511 cc NA V8",
+      "transmission": "6AT TR-60SN with Low-range",
+      "years": "2003-2006",
+      "recommendation": "AVOID",
+      "notes": "High financial risk due to plastic coolant pipes, bore scoring, cardan shaft, and air suspension issues."
+    },
+    {
+      "name": "955 Turbo 4.5",
+      "engine": "4,511 cc Twin-turbo V8",
+      "transmission": "6AT TR-60SN with Low-range",
+      "years": "2003-2006",
+      "recommendation": "AVOID",
+      "notes": "Entusiast project requiring RM 15k-25k+ in day-one sorting and high coolant-pipe risk."
+    },
+    {
+      "name": "957 3.6",
+      "engine": "3,598 cc NA VR6 DFI",
+      "transmission": "6AT TR-60SN with Low-range",
+      "years": "2007-2010",
+      "recommendation": "RECOMMENDED",
+      "notes": "Lower mechanical risk with iron block, though rare under RM 50k."
+    },
+    {
+      "name": "957 S 4.8",
+      "engine": "4,806 cc NA V8 DFI",
+      "transmission": "6AT TR-60SN with Low-range",
+      "years": "2007-2010",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Stronger than 955 V8, requires borescope, pinned barbs, and verified maintenance."
+    },
+    {
+      "name": "958 3.6",
+      "engine": "3,598 cc NA VR6 DFI",
+      "transmission": "8AT TR-80SD with Torsen AWD",
+      "years": "2010-2014",
+      "recommendation": "RECOMMENDED",
+      "notes": "Lowest mechanical risk, mechanical Torsen diff, and avoids PTM clutch-pack failure."
+    },
+    {
+      "name": "958 Diesel 3.0",
+      "engine": "2,967 cc Turbo V6 TDI",
+      "transmission": "8AT TR-80SD with Torsen AWD",
+      "years": "2010-2014",
+      "recommendation": "RECOMMENDED",
+      "notes": "Lowest road tax, high torque, but check for DPF, EGR, and HPFP status."
+    },
+    {
+      "name": "958 S 4.8",
+      "engine": "4,806 cc NA V8 DFI",
+      "transmission": "8AT TR-80SD with PTM",
+      "years": "2010-2014",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Solid performance, but ensure campaign AH08 (camshaft adjuster bolts) is completed."
+    }
+  ],
+  "diagnosticThresholds": [
+    {
+      "mileageKm": ">120,000 km",
+      "system": "Engine (V8)",
+      "fault": "Cylinder Wall Bore Scoring",
+      "obdCodes": "Misfire codes",
+      "symptoms": "Heavy oil use, tailpipe soot, rhythmic idle tick",
+      "repairCostRm": "RM 25,000 - RM 55,000+",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": ">120,000 km",
+      "system": "Fuel System (Diesel)",
+      "fault": "3.0 TDI HPFP & Valley Leaks",
+      "obdCodes": "Fuel pressure codes",
+      "symptoms": "Metallic debris in fuel system, valley leaks",
+      "repairCostRm": "Engine-out reseal cost",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": ">120,000 km",
+      "system": "Transmission / AWD",
+      "fault": "PTM Transfer Case Clutch",
+      "obdCodes": "Transfer case codes",
+      "symptoms": "Shudder/binding on slow full-lock turns",
+      "repairCostRm": "RM 3,500 - RM 7,500",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": ">120,000 km",
+      "system": "Cooling System",
+      "fault": "Coolant Pipes & Glued Barbs",
+      "obdCodes": "Overheating / Coolant level",
+      "symptoms": "Burst valley pipes or barbs popping loose",
+      "repairCostRm": "RM 2,800 - RM 5,000",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": ">120,000 km",
+      "system": "Transmission",
+      "fault": "Aisin 6AT/8AT Valve Body Wear",
+      "obdCodes": "Shift solenoid errors",
+      "symptoms": "Flare/bang shifts (1-2, 2-3, 3-4) and delayed reverse engagement",
+      "repairCostRm": "RM 1,200 - RM 2,200",
+      "severity": "HIGH"
+    }
+  ],
+  "ownerConsensus": {
+    "summary": "Owners praise the Cayenne for its solid body stiffness, highway stability, towing capability, and timeless interior cabin, but complain about high V8 fuel consumption, tropical heat damaging engine-bay plastics, and expensive large tyres.",
+    "strengths": [
+      "Solid body stiffness",
+      "Engaging chassis dynamics for a heavy SUV",
+      "High-speed highway stability",
+      "Timeless cabin layout and switchgear",
+      "Genuine towing and all-weather capability"
+    ],
+    "weaknesses": [
+      "High fuel consumption on V8 models (15-19 L/100 km)",
+      "Sagging headliners and brittle plastics in tropical weather",
+      "Costly staggered 20 to 21-inch tyres",
+      "High maintenance costs proportional to an original RM 500k+ price tag"
+    ],
+    "mechanicQuote": "Buyers prioritizing long-term cost predictability consistently favor steel-spring 3.6 VR6 and base Diesel cars over air-suspension Turbos and GTS models."
+  },
+  "ownershipCosts": [
+    {
+      "category": "Road Tax (SUV Tier)",
+      "annualRm": "RM 1,587 - RM 4,530",
+      "tenYearRm": "RM 15,870 - RM 45,300",
+      "notes": "Based on Peninsular Malaysia private non-saloon SUV rates."
+    },
+    {
+      "category": "Fuel (Subsidised/Unsubsidised)",
+      "annualRm": "RM 2,678 - RM 9,435",
+      "tenYearRm": "RM 26,780 - RM 94,350",
+      "notes": "Estimated at 15,000 km per year depending on engine size."
+    },
+    {
+      "category": "Maintenance Reserve",
+      "annualRm": "RM 5,000 - RM 15,000",
+      "tenYearRm": "RM 50,000 - RM 150,000",
+      "notes": "Recommended annual buffer for unexpected repairs and servicing."
+    }
+  ],
+  "rivals": [
+    {
+      "name": "BMW X5 (E53, 00-06)",
+      "years": "2000-2006",
+      "priceRangeRm": "RM 13,500 - RM 25,000",
+      "comparison": "Sharper rear-bias AWD, no low-range transfer case, N62 V8 oil leaks rival the 955."
+    },
+    {
+      "name": "BMW X5 (E70, 07-13)",
+      "years": "2007-2013",
+      "priceRangeRm": "RM 30,000 - RM 50,000",
+      "comparison": "Stronger local parts network, harsher ride, and N55 cooling/oil leaks."
+    },
+    {
+      "name": "Mercedes-Benz ML (W164, 05-11)",
+      "years": "2005-2011",
+      "priceRangeRm": "RM 30,000 - RM 50,000",
+      "comparison": "Plusher cruiser with M272 balance shaft, 7G conductor plate, and Airmatic suspension risks."
+    },
+    {
+      "name": "Audi Q7 (4L, 06-15)",
+      "years": "2006-2015",
+      "priceRangeRm": "RM 30,000 - RM 50,000",
+      "comparison": "Bulkier 7-seater, softer dynamics, air suspension, and timing chain upkeep."
+    },
+    {
+      "name": "VW Touareg (7L / 7P)",
+      "years": "2003-2013",
+      "priceRangeRm": "RM 11,800 - RM 39,888",
+      "comparison": "Direct platform sibling with lower badge cost and identical chassis bones."
+    }
+  ],
+  "ppiChecklist": [
+    {
+      "area": "Engine",
+      "item": "8-cylinder Borescope",
+      "redFlag": "Score marks or heavy soot on cylinder walls (V8 models)."
+    },
+    {
+      "area": "Cooling System",
+      "item": "Valley Pipes & Barbs",
+      "redFlag": "Plastic valley pipes on 955 or unpinned/glued rear barbs with pink residue."
+    },
+    {
+      "area": "Drivetrain",
+      "item": "Transfer Case & Cardan Shaft",
+      "redFlag": "Shudder/binding on full-lock turns or torn rubber support bearing."
+    },
+    {
+      "area": "Electronics / Diagnostics",
+      "item": "Full-Module Scan",
+      "redFlag": "Active fault codes in DME, Tiptronic, PTM, or air suspension modules."
+    },
+    {
+      "area": "Body & Interior",
+      "item": "Sunroof Drains & Footwells",
+      "redFlag": "Damp carpets or water damage in footwell control modules."
+    }
+  ],
+  "slug": "porsche-cayenne-under-rm50k-know-your-car-my",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases/download/guides-archive/porsche-cayenne-under-rm50k-know-your-car-my.pdf",
+  "driveFileId": "1YexPshdHauk5jkFNc-3u3hcR9ndGB1PN",
+  "safeFilename": "porsche-cayenne-under-rm50k-know-your-car-my.pdf",
+  "pdfFileSizeBytes": 2103326,
+  "publishedAt": "2026-12-19",
+  "sampleGuide": false
+}
