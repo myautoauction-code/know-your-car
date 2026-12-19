@@ -294,6 +294,23 @@ function resetProcessedFile(fileId) {
 }
 
 /**
+ * Clears ALL processed_* markers so every PDF in the watch folder will be
+ * re-dispatched on the next run. Never touches your folder ID, repo, or PAT.
+ */
+function resetAllProcessedFiles() {
+  const props = PropertiesService.getScriptProperties();
+  const all = props.getProperties();
+  let removed = 0;
+  for (const key in all) {
+    if (key.indexOf(PROP_KEY_PREFIX) === 0) {
+      props.deleteProperty(key);
+      removed++;
+    }
+  }
+  Logger.log('Cleared ' + removed + ' processed PDF marker(s). Your folder, repo, and GITHUB_PAT were left untouched.');
+}
+
+/**
  * Loads and validates Script Properties.
  * @private
  */

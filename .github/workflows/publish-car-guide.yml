@@ -58,7 +58,7 @@ on:
 permissions: {}
 
 concurrency:
-  group: publish-car-guide
+  group: publish-car-guide-${{ github.event.client_payload.file_id || inputs.file_id || github.run_id }}
   cancel-in-progress: false
 
 jobs:
@@ -190,57 +190,14 @@ jobs:
 
           echo "Validated inputs -> file_id=${DRIVE_FILE_ID}, file=${SAFE_FILENAME}, slug=${SLUG}, storage=${STORAGE_MODE}, skip=${SKIP_PUBLISH}"
 
-      - name: Authenticate to Google Drive (read-only)
-        id: google_auth
-        if: env.SKIP_PUBLISH != 'true'
-        uses: google-github-actions/auth@c200f3691d83b41bf9bbd8638997a462592937ed # v2
-        with:
-          credentials_json: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
-          token_format: 'access_token'
-          access_token_scopes: 'https://www.googleapis.com/auth/drive.readonly'
-
-      - name: Download and verify PDF from Google Drive
-        if: env.SKIP_PUBLISH != 'true'
-        env:
-          ACCESS_TOKEN: ${{ steps.google_auth.outputs.access_token }}
-        run: |
-          set -euo pipefail
-          [ -n "${ACCESS_TOKEN}" ] || { echo "::error::Empty Google Drive access token."; exit 1; }
-          echo "::add-mask::${ACCESS_TOKEN}"
-
-          DRIVE_URL="https://www.googleapis.com/drive/v3/files/${DRIVE_FILE_ID}?alt=media&supportsAllDrives=true"
-
-          curl --fail --silent --show-error --location \
-            --max-redirs 5 \
-            --max-filesize 52428800 \
-            --proto '=https' --tlsv1.2 \
-            -H "Authorization: Bearer ${ACCESS_TOKEN}" \
-            -o "${PDF_PATH}" \
-            "${DRIVE_URL}"
-
-          if [ ! -s "${PDF_PATH}" ]; then
-            echo "::error::Downloaded PDF is empty."
-            exit 1
-          fi
-
-          FILE_BYTES="$(wc -c < "${PDF_PATH}" | tr -d '[:space:]')"
-          if ! [ "${FILE_BYTES}" -le 52428800 ]; then
-            echo "::error::Downloaded PDF exceeds 50 MB limit (${FILE_BYTES} bytes)."
-            exit 1
-          fi
-
-          MAGIC_HEADER="$(head -c 5 "${PDF_PATH}")"
-          if [ "${MAGIC_HEADER}" != "%PDF-" ]; then
-            echo "::error::Downloaded file does not begin with valid %PDF- magic header."
-            exit 1
-          fi
-
-          echo "Verified PDF download at ${PDF_PATH} (${FILE_BYTES} bytes)."
-
-      - name: Check extractor script and lockfile readiness
+      - name: Check scripts and lockfile readiness
         if: env.SKIP_PUBLISH != 'true'
         run: |
           set -euo pipefail
+          if [ ! -f "scripts/download-drive-pdf.mjs" ]; then
+            echo "::error::Missing scripts/download-drive-pdf.mjs."
+            exit 1
+          fi
           if [ ! -f "scripts/extract-car-guide.mjs" ]; then
             echo "::error::Missing scripts/extract-car-guide.mjs. Please scaffold the Astro website repository before running this workflow."
             exit 1
@@ -256,6 +213,14 @@ jobs:
         with:
           node-version: '20'
           cache: 'npm'
+
+      - name: Download and verify PDF from Google Drive
+        if: env.SKIP_PUBLISH != 'true'
+        env:
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+        run: |
+          set -euo pipefail
+          node scripts/download-drive-pdf.mjs
 
       - name: Install dependencies
         if: env.SKIP_PUBLISH != 'true'
@@ -409,9 +374,21 @@ jobs:
           if ! gh release view guides-archive >/dev/null 2>&1; then
             gh release create guides-archive \
               --title "Know Your Car PDF Guides Archive" \
-              --notes "Automated archive of printable Know Your Car PDF guides."
+              --notes "Automated archive of printable Know Your Car PDF guides." || true
           fi
-          gh release upload guides-archive "${PDF_PATH}#${SAFE_FILENAME}" --clobber
+          UPLOAD_OK=false
+          for ATTEMPT in 1 2 3 4; do
+            if gh release upload guides-archive "${PDF_PATH}#${SAFE_FILENAME}" --clobber; then
+              UPLOAD_OK=true
+              break
+            fi
+            echo "Release upload attempt ${ATTEMPT}/4 failed; retrying..."
+            sleep $((ATTEMPT * 2))
+          done
+          if [ "${UPLOAD_OK}" != "true" ]; then
+            echo "::error::Failed to upload ${SAFE_FILENAME} to GitHub Releases after 4 attempts."
+            exit 1
+          fi
 
       - name: Commit and push updated car guide JSON
         if: env.SKIP_PUBLISH != 'true'
@@ -453,7 +430,7 @@ jobs:
           export GIT_TERMINAL_PROMPT=0
 
           REMOTE_URL="https://github.com/${GITHUB_REPOSITORY}.git"
-          MAX_RETRIES=3
+          MAX_RETRIES=8
           COUNT=0
           until git push "${REMOTE_URL}" "HEAD:${BRANCH}"; do
             COUNT=$((COUNT + 1))
@@ -467,7 +444,7 @@ jobs:
               echo "::error::Git rebase conflict while pushing ${SLUG}. Please check src/content/cars/${SLUG}.json on ${BRANCH}."
               exit 1
             }
-            sleep 2
+            sleep $((2 + COUNT))
           done
 
       - name: Clean up temporary PDF
