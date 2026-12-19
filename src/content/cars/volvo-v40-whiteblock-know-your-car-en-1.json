@@ -1,0 +1,205 @@
+{
+  "make": "Volvo",
+  "model": "V40 T5",
+  "chassisCode": "V40",
+  "year": "2013-2016",
+  "segment": "Euro Executive Hatchback",
+  "verdict": "INSPECT",
+  "verdictSummary": "The 2013-2016 Volvo V40 T5 offers exceptional safety, power, and handling for a fraction of its original price, but neglected maintenance can lead to costly repairs. Buyers must set aside a significant Day-1 mechanical reserve for ancillaries, cooling plastics, and fluids to ensure reliable ownership.",
+  "targetMileageKm": "150,000 km+",
+  "marketPriceRangeRm": "RM 17,500 – RM 29,800",
+  "tenYearCostRm": "RM 5,000/yr upkeep reserve",
+  "summary": "The V40 T5 pairs Volvo's robust 5-cylinder Whiteblock engine with a conventional Aisin 6-speed automatic, delivering 213 PS and class-leading safety. It represents high performance value for used buyers willing to handle higher running costs and ageing ancillaries.",
+  "topFaults": [
+    "Timing belt / serpentine belt shredding damage",
+    "PCV oil trap diaphragm failure causing oil leaks",
+    "Aisin TF-80SD valve body wear and unserviced ATF",
+    "Cooling system plastic degradation and expansion tank leaks",
+    "Electric Power Assisted Steering (EPAS) rack failure"
+  ],
+  "tags": [
+    "Budget Tier: Sub-RM30k",
+    "Fuel Type: Petrol Turbo",
+    "Engine Code: B5204T9",
+    "Drivetrain: FWD",
+    "Transmission: 6-speed Aisin Automatic"
+  ],
+  "variants": [
+    {
+      "name": "MY CKD: V40 T5 & CC T5",
+      "engine": "1,984 cc I5 Turbo (B5204T9)",
+      "transmission": "6-spd Aisin TF-80SD Torque Converter",
+      "years": "2013–early 2016",
+      "recommendation": "RECOMMENDED",
+      "notes": "Target enthusiast model with 5-cylinder Whiteblock engine and tax-friendly 2.0L displacement."
+    },
+    {
+      "name": "MY CKD: V40 T4",
+      "engine": "1,596 cc I4 Turbo (B4164T)",
+      "transmission": "6-spd Wet DCT (Getrag 6DCT450 / MPS6)",
+      "years": "2013–2015",
+      "recommendation": "AVOID",
+      "notes": "Uses Ford EcoBoost engine paired with higher-risk wet dual-clutch transmission."
+    },
+    {
+      "name": "MY CKD: V40 T4 Drive-E",
+      "engine": "1,969 cc I4 Turbo (B4204T19)",
+      "transmission": "6-spd Torque Converter Auto",
+      "years": "Feb 2016",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Early Drive-E replacement engine; subject to early oil consumption sensibilities."
+    },
+    {
+      "name": "MY CKD: V40 T5 Drive-E",
+      "engine": "1,969 cc I4 Turbo (B4204T11)",
+      "transmission": "8-spd Aisin TG-81SC Auto",
+      "years": "Jun 2016+",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Facelift model with higher output (245 hp) and 8-speed transmission."
+    },
+    {
+      "name": "Global CBU: T5 / CC T5 (2.5L)",
+      "engine": "2,497 cc I5 Turbo (B5254T12/T14)",
+      "transmission": "6-spd Aisin TF-80SD",
+      "years": "2013–2015",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Global import version with full 2.5L displacement; higher Malaysian road tax bracket."
+    }
+  ],
+  "diagnosticThresholds": [
+    {
+      "mileageKm": "80,000–180,000 km",
+      "system": "Engine / Timing",
+      "fault": "Serpentine belt shredding into timing belt",
+      "obdCodes": "P0016",
+      "symptoms": "Snapped serpentine belt, engine misfire, bent valves",
+      "repairCostRm": "RM 3,000 (Full 90k km overhaul)",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "80,000–150,000 km",
+      "system": "PCV / Emissions",
+      "fault": "Torn PCV oil trap diaphragm",
+      "obdCodes": "P0171",
+      "symptoms": "Idle whistle, positive pressure blowing cam and rear main seals",
+      "repairCostRm": "RM 800+ (Parts and labour)",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "145,000–225,000 km",
+      "system": "Transmission",
+      "fault": "Aisin TF-80SD valve body wear",
+      "obdCodes": "N/A",
+      "symptoms": "2-3 shift flare, harsh 5-4 downshift, torque converter shudder",
+      "repairCostRm": "RM 3,400 – RM 3,500 (Parts only)",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "100,000–150,000 km",
+      "system": "Cooling System",
+      "fault": "Brittle expansion tank and coolant lines",
+      "obdCodes": "N/A",
+      "symptoms": "Coolant leaks, crazed expansion tank, risk of head gasket failure on overheat",
+      "repairCostRm": "Variable",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "100,000–160,000 km",
+      "system": "Steering",
+      "fault": "Electric Power Assisted Steering (EPAS) failure",
+      "obdCodes": "EPS module codes",
+      "symptoms": "Power Steering Service Urgent warning, heavy steering feel",
+      "repairCostRm": "RM 1,500 – RM 3,500 (Installed recon/used)",
+      "severity": "HIGH"
+    }
+  ],
+  "ownerConsensus": {
+    "summary": "Owners praise the V40 T5 as a unique enthusiast hatch offering a distinct 5-cylinder soundtrack and high-speed stability, but stress the necessity of strict preventative fluid maintenance.",
+    "strengths": [
+      "Distinctive 5-cylinder Whiteblock exhaust note and acceleration power",
+      "Class-leading Euro NCAP safety ratings and solid body structure",
+      "Conventional torque-converter automatic avoids dual-clutch transmission judder"
+    ],
+    "weaknesses": [
+      "Tight rear cabin and modest 335-litre boot space",
+      "Outdated, button-heavy pre-facelift Sensus infotainment system",
+      "High susceptibility to rubber mounting and cooling hose fatigue due to local climate"
+    ],
+    "mechanicQuote": "The 5-cylinder Whiteblock bottom end is bulletproof if serviced, but neglected ancillary rubbers, plastics, and transmission fluid will catch up simultaneously past 150k km."
+  },
+  "ownershipCosts": [
+    {
+      "category": "Minor Service (Oil + Filter)",
+      "annualRm": "RM 350 - RM 800",
+      "tenYearRm": "Variable",
+      "notes": "Performed every 7,500 km or 6 months at independent specialists."
+    },
+    {
+      "category": "Road Tax",
+      "annualRm": "RM 372",
+      "tenYearRm": "RM 3,720",
+      "notes": "Standard private hatchback rate for 1,984 cc displacement."
+    },
+    {
+      "category": "Upkeep Reserve",
+      "annualRm": "RM 5,000",
+      "tenYearRm": "RM 50,000",
+      "notes": "Recommended annual budget for wear-and-tear items and unexpected component failures."
+    }
+  ],
+  "rivals": [
+    {
+      "name": "Mercedes-Benz A 250 (W176)",
+      "years": "2013–2015",
+      "priceRangeRm": "Higher tier",
+      "comparison": "Offers stronger resale and stiffer ride, but brings potential 7G-DCT dual-clutch wear risks."
+    },
+    {
+      "name": "BMW 125i (F20)",
+      "years": "2013–2015",
+      "priceRangeRm": "Higher tier",
+      "comparison": "Delivers superior RWD driving dynamics, but comes with N20 engine timing chain vulnerabilities."
+    },
+    {
+      "name": "Volkswagen Golf Mk7 GTI",
+      "years": "2013–2015",
+      "priceRangeRm": "Comparable",
+      "comparison": "Features a larger boot and sharper gear changes, but carries DSG mechatronic reliability concerns."
+    },
+    {
+      "name": "Mazda 3 2.0 SkyActiv",
+      "years": "2014–2015",
+      "priceRangeRm": "RM 26,888 – RM 31,800",
+      "comparison": "Slower and naturally aspirated, but significantly lower maintenance overhead past 150,000 km."
+    }
+  ],
+  "ppiChecklist": [
+    {
+      "area": "Engine / Documents",
+      "item": "JPJ Geran & Engine Code",
+      "redFlag": "Dealer advertising a 1.6L T4 or 2016 Drive-E model as a 5-cylinder Whiteblock."
+    },
+    {
+      "area": "Engine Diagnostics",
+      "item": "VIDA-DiCE Scan & Glove Test",
+      "redFlag": "Oil filler nitrile glove blows outward instead of pulling inward; presence of P0171 or P0016 fault codes."
+    },
+    {
+      "area": "Transmission",
+      "item": "Aisin TF-80SD Shift Quality",
+      "redFlag": "Shift flare between gears, delayed engagement, or severe vibration at operating temperature."
+    },
+    {
+      "area": "Body / Interior",
+      "item": "Windscreen Seal & Footwells",
+      "redFlag": "Damp front footwell carpets indicating water ingress leaking onto the Central Electronic Module (CEM)."
+    }
+  ],
+  "slug": "volvo-v40-whiteblock-know-your-car-en-1",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases/download/guides-archive/volvo-v40-whiteblock-know-your-car-en-1.pdf",
+  "driveFileId": "1_eAgkHvlhvWUExDSgfxNDQgJchSBIykH",
+  "safeFilename": "volvo-v40-whiteblock-know-your-car-en-1.pdf",
+  "pdfFileSizeBytes": 5098225,
+  "publishedAt": "2026-12-19",
+  "sampleGuide": false
+}
