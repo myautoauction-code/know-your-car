@@ -1,0 +1,215 @@
+{
+  "make": "BMW",
+  "model": "325i",
+  "chassisCode": "E90 LCI",
+  "year": "2009",
+  "segment": "Euro Executive Sedan",
+  "verdict": "INSPECT",
+  "verdictSummary": "The 2009 BMW 325i offers brilliant naturally aspirated inline-six balance and hydraulic steering, but a low used purchase price does not eliminate seventeen-year-old maintenance bills. Buyers must reserve RM 6,000 to RM 10,000 upfront for critical cooling and gasket replacements.",
+  "targetMileageKm": "≥150,000 km",
+  "marketPriceRangeRm": "RM 16,000 – RM 26,800",
+  "tenYearCostRm": "RM 4,000 – RM 7,000 / year",
+  "summary": "An engaging rear-wheel-drive executive sedan powered by the naturally aspirated N52B25 engine. Recommended for enthusiasts willing to handle upfront preventive maintenance.",
+  "topFaults": [
+    "Electric Water Pump and Thermostat failure",
+    "Mickey Mouse coolant flange and expansion tank cracks",
+    "Oil filter housing gasket (OFHG) leaking onto serpentine belt",
+    "Valve cover gasket (VCG) and oil pan gasket leaks",
+    "VANOS solenoids and Valvetronic eccentric shaft sensor oil fouling"
+  ],
+  "tags": [
+    "BMW",
+    "325i",
+    "E90 LCI",
+    "N52B25",
+    "Inline-6",
+    "RM 16k-28k",
+    "Rear-Wheel Drive"
+  ],
+  "variants": [
+    {
+      "name": "CKD Malaysia: 325i Sports",
+      "engine": "2.5L N52B25 I6, port-injected, 218 PS / 250 Nm",
+      "transmission": "6-speed GM 6L45 (GA6L45R), RWD",
+      "years": "Nov 2008+",
+      "recommendation": "RECOMMENDED",
+      "notes": "Sole official 325i E90 LCI trim in Malaysia; M Sport kit, 18\" staggered wheels, CIC HDD iDrive, paddles."
+    },
+    {
+      "name": "CKD Malaysia: 323i",
+      "engine": "2.5L N52B25 I6 (detuned), 190 PS / 230 Nm",
+      "transmission": "6-speed GM 6L45 (GA6L45R), RWD",
+      "years": "Nov 2008+",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Same 2,497 cc block (identical RM 877 road tax) with milder output and non-M Sport equipment."
+    },
+    {
+      "name": "2008-Built / 2009-Reg Pre-LCI",
+      "engine": "2.5L N52B25 I6, port-injected, 218 PS / 250 Nm",
+      "transmission": "6-speed ZF 6HP19 (GA6HP19Z), RWD",
+      "years": "2005–Aug 2008",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Smooth bonnet, split chrome grille moustache, laggy DVD-based CCC iDrive, plastic gearbox pan-filter."
+    },
+    {
+      "name": "Japan Recond / CBU",
+      "engine": "2.5L N52B25 I6, port-injected, 218 PS / 250 Nm",
+      "transmission": "6-speed Steptronic (GM or ZF), RWD",
+      "years": "E90 LCI / E92 / E93",
+      "recommendation": "ACCEPTABLE",
+      "notes": "E92/E93 retained pre-LCI styling until 2010 MY; E93 adds heavy folding metal hardtop."
+    },
+    {
+      "name": "UK / European Recond",
+      "engine": "3.0L N53B30 I6, direct-injected, 218 PS / 270 Nm",
+      "transmission": "6-speed Auto or 6-speed Manual, RWD",
+      "years": "E90 / E91 / E92 / E93",
+      "recommendation": "AVOID",
+      "notes": "No Valvetronic bulge; uses lean-burn piezo injectors & HPFP sensitive to fuel sulfur; higher 3.0L road tax."
+    }
+  ],
+  "diagnosticThresholds": [
+    {
+      "mileageKm": "90,000–140,000 km",
+      "system": "Electric Water Pump & Thermostat",
+      "fault": "Sudden yellow/red overheat warning; cooling fan stuck on high speed.",
+      "obdCodes": "DME codes 2E81 (>±50 RPM dev.), 2E82 (>10 A cutoff), 2E84, 2E85",
+      "symptoms": "Cooling fan max speed, coolant temperature warning light.",
+      "repairCostRm": "RM 1,900 – RM 3,500+",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "80,000–120,000 km",
+      "system": "Mickey Mouse Flange & Expansion Tank",
+      "fault": "Brittle plastic neck crumbles; slow coolant loss or sudden hose blowout.",
+      "obdCodes": "Pressure test cooling circuit to 1.4 bar",
+      "symptoms": "White/blue dried coolant crust around flange and tank neck.",
+      "repairCostRm": "RM 400 – RM 1,000",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "80,000–130,000 km",
+      "system": "Oil Gaskets (VCG, OFHG, OPG)",
+      "fault": "Burnt oil smell on exhaust (VCG); oil dripping onto serpentine belt (OFHG).",
+      "obdCodes": "Healthy LTFT within ±10% (STFT ±8%); >±12% indicates PCV/vacuum leak; ±25% sets P0171/P0174.",
+      "symptoms": "Visible oil leaks, burning smell, belt slip hazard.",
+      "repairCostRm": "RM 400 – RM 2,500",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "120,000–160,000 km",
+      "system": "VANOS Solenoids & Valvetronic ESS",
+      "fault": "Rough cold idle, low-RPM hesitation, limp mode if oil wicks into ESS plug.",
+      "obdCodes": "P0012 / P1554",
+      "symptoms": "Cold start hesitation, engine codes, erratic idle.",
+      "repairCostRm": "RM 500 – RM 1,100",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "180,000–250,000+ km",
+      "system": "GM 6L45 / ZF 6HP19 Transmission",
+      "fault": "Harsh 2–1 downshifts, 3–4 flare when hot, delayed Reverse engagement.",
+      "obdCodes": "ZF ISTA fill times <30–40 ms & pressures within ±300 mbar",
+      "symptoms": "Delayed engagement, slipping gears when hot.",
+      "repairCostRm": "RM 700 – RM 2,100",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "Any",
+      "system": "FRM3 Module & Battery / IBS",
+      "fault": "Dead windows, stuck headlights, no indicator chimes after battery disconnect.",
+      "obdCodes": "Rested battery ~12.6 V; spikes >15 V indicate alternator/IBS fault",
+      "symptoms": "Electrical component failure, communication loss on K-CAN.",
+      "repairCostRm": "RM 500 – RM 1,500",
+      "severity": "MEDIUM"
+    }
+  ],
+  "ownerConsensus": {
+    "summary": "Owners and mechanics view the N52-powered E90 past 150,000 km as a durable inline-six setup that avoids the complex high-pressure fuel pumps and turbos of newer units, provided external peripherals are regularly refreshed.",
+    "strengths": [
+      "Naturally aspirated inline-six linear power delivery and smoothness",
+      "Hydraulic power steering offers superior feedback compared to electric setups",
+      "Solid highway stability and reassuring build quality"
+    ],
+    "weaknesses": [
+      "High ambient heat in Malaysia accelerates wear on plastic coolant fittings and rubber gaskets",
+      "Pre-2010 N52B25 units are prone to carbon-clogged piston oil rings and valve stem oil consumption",
+      "High age-related risks including leaking A/C cooling coils and failing ABS/DSC hydro-control modules"
+    ],
+    "mechanicQuote": "The N52's weak points are external accessories rather than internal bearings, but buying a cheap example without service receipts guarantees an immediate four-figure baseline bill."
+  },
+  "ownershipCosts": [
+    {
+      "category": "Fuel (14,400 km/yr @ 11 L/100 km)",
+      "annualRm": "RM 3,152 (BUDI95) / RM 5,417 (Unsubsidised RON95) / RM 5,940 (RON97)",
+      "tenYearRm": "RM 31,520 - RM 59,400",
+      "notes": "Based on Dec 2026 Malaysian fuel rates."
+    },
+    {
+      "category": "Road Tax",
+      "annualRm": "RM 877.00",
+      "tenYearRm": "RM 8,770",
+      "notes": "Peninsular Malaysia 2,497 cc tax bracket."
+    },
+    {
+      "category": "Insurance & Maintenance Reserve",
+      "annualRm": "RM 4,400 – RM 7,700",
+      "tenYearRm": "RM 44,000 – RM 77,000",
+      "notes": "Includes comprehensive insurance, special perils, windscreen, and annual maintenance reserve."
+    }
+  ],
+  "rivals": [
+    {
+      "name": "Mercedes-Benz C200K / C230 (W204)",
+      "years": "2009",
+      "priceRangeRm": "RM 15,000 – RM 20,000",
+      "comparison": "Roomier rear cabin and softer ride; C200K 5-speed AT felt slower and 4-cylinder lacks I6 refinement."
+    },
+    {
+      "name": "Audi A4 1.8 TFSI (B8)",
+      "years": "2009",
+      "priceRangeRm": "RM 16,888 – RM 23,800",
+      "comparison": "RM 50k+ cheaper when new, strong low-end torque; FWD & CVT transmission less engaging."
+    },
+    {
+      "name": "Lexus IS250 (GSE20)",
+      "years": "2009",
+      "priceRangeRm": "RM 32,800 – RM 35,000",
+      "comparison": "Superior cabin quietness and reliability; smaller boot, slower 0-100 km/h, and commands a RM 10k-15k reliability premium."
+    }
+  ],
+  "ppiChecklist": [
+    {
+      "area": "Identity & Engine",
+      "item": "True LCI Verification",
+      "redFlag": "Pre-LCI bumpers, bonnet, or CCC iDrive indicating a 2008-built pre-LCI stock disguised as an LCI model."
+    },
+    {
+      "area": "Engine Bay",
+      "item": "Cooling System & Flange",
+      "redFlag": "Brittle or crumbling plastic Mickey Mouse flange, crusty coolant residue, or undocumented electric water pump."
+    },
+    {
+      "area": "Engine Bay",
+      "item": "Oil Filter Housing Gasket",
+      "redFlag": "Active oil leaks pooling near the belt drive system, risking belt shredding into the front crank seal."
+    },
+    {
+      "area": "Exhaust / Cold Start",
+      "item": "Valve Stem Seals & Oil Rings",
+      "redFlag": "Blue smoke puffing on cold startup, indicating carbon-clogged piston rings or hardened valve stem seals."
+    },
+    {
+      "area": "Chassis & Interior",
+      "item": "Flood & Electrical Check",
+      "redFlag": "Silt under carpets, rusted seat rails, or non-functional FRM module windows and door locks."
+    }
+  ],
+  "slug": "bmw-325i-2009-150000km-guide",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases/download/guides-archive/bmw-325i-2009-150000km-guide.pdf",
+  "driveFileId": "1Oh-oM1Nh9WP5c1t8yej6kW2wzV6j0o_6",
+  "safeFilename": "bmw-325i-2009-150000km-guide.pdf",
+  "pdfFileSizeBytes": 2811451,
+  "publishedAt": "2026-12-19",
+  "sampleGuide": false
+}
