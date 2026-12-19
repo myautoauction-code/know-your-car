@@ -1,0 +1,226 @@
+{
+  "make": "Mazda",
+  "model": "3 2.0 SkyActiv-G",
+  "chassisCode": "BM / BN",
+  "year": "2014-2018",
+  "segment": "C-Segment Executive Sedan & Hatchback",
+  "verdict": "BUY",
+  "verdictSummary": "The third-generation Mazda 3 offers sharp C-segment dynamics and mechanical durability well past 250,000 km. Success depends on inspecting for deferred rubber and fluid maintenance rather than relying purely on Japanese reliability tropes.",
+  "targetMileageKm": "150,000 km+",
+  "marketPriceRangeRm": "RM 24,800 - RM 49,800",
+  "tenYearCostRm": "RM 5,541 - RM 8,059 annual baseline running cost",
+  "summary": "Between 2014 and 2018, the Mazda 3 BM/BN paired a high-compression 2.0L naturally aspirated engine with a conventional 6-speed automatic transmission. It is an exceptional value buy for drivers prioritizing handling and powertrain simplicity over interior space.",
+  "topFaults": [
+    "Direct-injection intake valve carbon buildup causing rough idle or hesitation",
+    "Worn hydraulic belt tensioner causing cold-start metallic rattle or low-speed knocking with A/C on",
+    "Collapsed right-hand hydraulic engine mount causing idle cabin vibration in D",
+    "Q85 EFB battery failure every 1.5 to 2.5 years in tropical heat",
+    "MZD Connect screen delamination (spider-web haze) or ghost touch"
+  ],
+  "tags": [
+    "PE-VPS",
+    "BM",
+    "BN",
+    "SkyActiv-G",
+    "FW6A-EL",
+    "CBU Japan",
+    "CKD Kulim",
+    "Naturally Aspirated"
+  ],
+  "variants": [
+    {
+      "name": "2.0 SkyActiv-G (CBU Sedan)",
+      "engine": "2.0L PE-VPS NA",
+      "transmission": "6-speed SkyActiv-Drive AT",
+      "years": "2014",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Features i-ELOOP supercapacitor and sunroof, but lacks reverse cam, cruise control, and i-Activsense. Watch for expensive supercapacitor replacement age."
+    },
+    {
+      "name": "2.0 GL Sedan (CKD)",
+      "engine": "2.0L PE-VPS NA",
+      "transmission": "6-speed SkyActiv-Drive AT",
+      "years": "2015-2016",
+      "recommendation": "RECOMMENDED",
+      "notes": "Removes i-ELOOP for a standard Q85 EFB battery setup. 16-inch alloys, manual A/C, and fabric seats. Great budget entry point."
+    },
+    {
+      "name": "2.0 High Sedan (CKD)",
+      "engine": "2.0L PE-VPS NA",
+      "transmission": "6-speed SkyActiv-Drive AT",
+      "years": "2015-2016",
+      "recommendation": "RECOMMENDED",
+      "notes": "Adds 18-inch alloys, bi-xenon AFS, leather, powered driver seat, HUD, cruise control, and i-Activsense. Best safety-to-price balance."
+    },
+    {
+      "name": "2.0 Hatchback (CKD)",
+      "engine": "2.0L PE-VPS NA",
+      "transmission": "6-speed SkyActiv-Drive AT",
+      "years": "2015-2016",
+      "recommendation": "RECOMMENDED",
+      "notes": "Adds paddle shifters, keyless entry, LED tails, and auto A/C. Commands a RM 3,000-6,000 premium over equivalent sedans."
+    },
+    {
+      "name": "2.0 GL / High / Hatch (BN Facelift)",
+      "engine": "2.0L PE-VPS NA",
+      "transmission": "6-speed SkyActiv-Drive AT",
+      "years": "2017-2018",
+      "recommendation": "RECOMMENDED",
+      "notes": "Introduces G-Vectoring Control (GVC), electronic parking brake (EPB), colour HUD, and updated steering wheel. Trades higher at RM 39k-49.8k."
+    }
+  ],
+  "diagnosticThresholds": [
+    {
+      "mileageKm": "150,000 km+",
+      "system": "Engine & Intake Valves",
+      "fault": "Carbon buildup on direct-injection intake valves",
+      "obdCodes": "P0011 / P0012, misfire counters",
+      "symptoms": "Rough cold idle, low-rpm hesitation, weeping valve cover gasket",
+      "repairCostRm": "388 - 750",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "120,000 - 160,000 km",
+      "system": "Timing Chain & Drive Belt Tensioner",
+      "fault": "Worn hydraulic belt tensioner",
+      "obdCodes": "N/A",
+      "symptoms": "Cold-start 3-5s metallic chain rattle, low-speed knocking with A/C on",
+      "repairCostRm": "600 - 1,050",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "100,000 - 160,000 km",
+      "system": "Suspension & Engine Mounts",
+      "fault": "Collapsed RH hydraulic engine mount or worn lower-arm bushings",
+      "obdCodes": "N/A",
+      "symptoms": "Idle cabin vibration in D, front clunks, 'nyek-nyek' creaks over speed bumps",
+      "repairCostRm": "950 - 2,200",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "250,000 - 300,000 km",
+      "system": "SkyActiv-Drive 6AT",
+      "fault": "Degraded ATF-FZ fluid or solenoid wear",
+      "obdCodes": "Stored shift/solenoid codes",
+      "symptoms": "Harsh 2-3 upshift, shift flare, or delayed Reverse engagement",
+      "repairCostRm": "350 - 550 (drain-fill)",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "50,000 km intervals",
+      "system": "Battery & BMS",
+      "fault": "Q85 EFB battery degradation",
+      "obdCodes": "P0A8D:00",
+      "symptoms": "Flashing amber i-Stop light, BMS inspection required warning, erratic electronics",
+      "repairCostRm": "368 - 510",
+      "severity": "LOW"
+    }
+  ],
+  "ownerConsensus": {
+    "summary": "Owners praise the Mazda 3 for its sharp handling, solid 6-speed automatic transmission, and upscale interior relative to its price bracket, while noting complaints regarding firm ride quality on 18-inch wheels, tight rear legroom, and road noise.",
+    "strengths": [
+      "Mechanical durability of the naturally aspirated 2.0L engine past 250,000 km",
+      "Hydraulic-like electric steering and multi-link rear suspension dynamics",
+      "Ward's 10 Best Interiors design and layout that ages well",
+      "Strong safety suite with 6 airbags and DSC standard on CKD models"
+    ],
+    "weaknesses": [
+      "Tight rear legroom and smaller 408L boot volume",
+      "Firm ride over potholes on 18-inch wheels and higher replacement tyre cost",
+      "Infotainment screen sun aging, resulting in ghost touches and delamination",
+      "Frequent Q85 EFB battery replacement intervals due to tropical heat"
+    ],
+    "mechanicQuote": "The naturally aspirated PE-VPS engine and 6AT pairing avoids turbo heat and CVT/DSG anxieties, provided you inspect rubber mountings, belt tensioners, and maintain fluid intervals."
+  },
+  "ownershipCosts": [
+    {
+      "category": "Fuel (Mixed KL + Highway)",
+      "annualRm": "2,537 - 4,297",
+      "tenYearRm": "25,370 - 42,970",
+      "notes": "Calculated at 15,000 km/year based on BUDI95 (RM 1.99/L) versus Unsubsidised RON95 (RM 3.37/L)"
+    },
+    {
+      "category": "Road Tax",
+      "annualRm": "379",
+      "tenYearRm": "3,790",
+      "notes": "1,998 cc Private Saloon rate in Peninsular Malaysia"
+    },
+    {
+      "category": "Insurance & Betterment",
+      "annualRm": "550 - 700",
+      "tenYearRm": "5,500 - 7,000",
+      "notes": "Base comprehensive NCD 55% before Special Perils (flood) and windscreen coverage"
+    },
+    {
+      "category": "Maintenance Reserve",
+      "annualRm": "2,000",
+      "tenYearRm": "20,000",
+      "notes": "Recommended annual buffer for wear-and-tear items and fluid refreshes"
+    }
+  ],
+  "rivals": [
+    {
+      "name": "Honda Civic FC",
+      "years": "2016-2018",
+      "priceRangeRm": "49,000 - 69,000",
+      "comparison": "Costs RM 18k-35k more today; offers a bigger 519L boot, more rear space, and turbo punch, but introduces CVT sensitivity and short-trip oil dilution risks."
+    },
+    {
+      "name": "Toyota Corolla Altis (E170)",
+      "years": "2014-2018",
+      "priceRangeRm": "28,700 - 35,800",
+      "comparison": "Provides a quieter ride, bulletproof durability, and a larger 470L boot, but features a duller driving experience and fewer airbags on early 1.8G specs."
+    },
+    {
+      "name": "Kia Cerato YD",
+      "years": "2013-2017",
+      "priceRangeRm": "21,880 - 35,800",
+      "comparison": "Delivers high feature counts when new with a soft chassis, but suffers from a heavier resale value drop compared to Japanese rivals."
+    },
+    {
+      "name": "Volkswagen Jetta / Golf Mk7",
+      "years": "2014",
+      "priceRangeRm": "30,000 - 45,000",
+      "comparison": "Offers strong low-end torque and lower road tax tier, but carries significant DQ200 dry-clutch DSG mechatronic and clutch wear risks."
+    }
+  ],
+  "ppiChecklist": [
+    {
+      "area": "Documentation",
+      "item": "Build Origin & i-ELOOP Check",
+      "redFlag": "Mismatch between stated trim and grant details; check if 2014 CBU has working i-ELOOP systems."
+    },
+    {
+      "area": "Engine Bay",
+      "item": "Cold-Start Timing Chain & Belts",
+      "redFlag": "Metallic rattle lasting longer than 3-5 seconds on cold start; micro-cracks on drive belt or leaking tensioner."
+    },
+    {
+      "area": "Powertrain / OBD",
+      "item": "FORScan Diagnostic Scan",
+      "redFlag": "Stored VLT/VVT codes (P0011/P0012), active DTC P0A8D:00 for battery management, or erratic shift telemetry."
+    },
+    {
+      "area": "Transmission",
+      "item": "6AT Road Test",
+      "redFlag": "Harsh 1-2-3 upshifts, shift flare, delayed Reverse engagement, or burnt ATF smell from the dipstick."
+    },
+    {
+      "area": "Chassis & Steering",
+      "item": "Engine Mounts & Suspension Bushings",
+      "redFlag": "Severe D-range vibration at idle indicating a collapsed RH hydraulic mount; clunks over speed bumps."
+    },
+    {
+      "area": "Cabin & Electronics",
+      "item": "MZD Screen & Side Mirrors",
+      "redFlag": "Spider-web delamination or ghost touches on the infotainment screen; jammed auto-folding side mirror gears."
+    }
+  ],
+  "slug": "mazda-3-bm-bn-2014-2018-know-your-car-guide",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases/download/guides-archive/mazda-3-bm-bn-2014-2018-know-your-car-guide.pdf",
+  "driveFileId": "1xBnE0Tsu6gpZBDn4wCAEIFwo1kVUMQLL",
+  "safeFilename": "mazda-3-bm-bn-2014-2018-know-your-car-guide.pdf",
+  "pdfFileSizeBytes": 3378673,
+  "publishedAt": "2026-12-19",
+  "sampleGuide": false
+}
