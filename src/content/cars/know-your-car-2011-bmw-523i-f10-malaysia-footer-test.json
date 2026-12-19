@@ -1,0 +1,187 @@
+{
+  "make": "BMW",
+  "model": "523i",
+  "chassisCode": "F10",
+  "year": "2010-2011",
+  "segment": "Euro Executive Sedan",
+  "verdict": "INSPECT",
+  "verdictSummary": "At RM 37,000, the 2011 BMW 523i offers solid executive comfort and a reliable naturally aspirated inline-six paired with a great ZF 8-speed automatic. However, you must budget an immediate RM 6,000 to 8,500 for a preventive cooling system and gasket refresh to avoid steep repair bills.",
+  "targetMileageKm": "105,000-110,000 km",
+  "marketPriceRangeRm": "RM 22,800 - RM 45,800",
+  "tenYearCostRm": "RM 4,000 - RM 6,000 ongoing annual maintenance",
+  "summary": "This guide covers the pre-LCI 2011 BMW 523i F10 powered by the N52B25 naturally aspirated inline-six and ZF 8-speed automatic transmission in Malaysia. It is tailored for used car buyers looking for executive ride quality on a budget who are prepared for continental maintenance costs.",
+  "topFaults": [
+    "Electric water pump and thermostat failure around 80,000 to 130,000 km",
+    "Gasket triad leaks (valve cover, oil filter housing, and oil pan)",
+    "VANOS solenoid and Valvetronic wear",
+    "Sticky or melting soft-touch interior door pull handles",
+    "Degraded suspension bushings and thrust arms from KL potholes"
+  ],
+  "tags": [
+    "budget tier",
+    "petrol",
+    "N52B25",
+    "ZF 8HP45",
+    "rear-wheel drive",
+    "executive sedan"
+  ],
+  "variants": [
+    {
+      "name": "523i (CBU)",
+      "engine": "2,497 cc N52B25 NA I6",
+      "transmission": "ZF 8HP45 8-speed automatic",
+      "years": "2010",
+      "recommendation": "RECOMMENDED",
+      "notes": "Imported from Germany; features port injection, smaller iDrive screen, and no built-in GPS."
+    },
+    {
+      "name": "523i (CKD/SKD)",
+      "engine": "2,497 cc N52B25 NA I6",
+      "transmission": "ZF 8HP45 8-speed automatic",
+      "years": "2010-2011",
+      "recommendation": "RECOMMENDED",
+      "notes": "Assembled in Kulim, Malaysia; adds BMW Navigation and 4-zone climate control."
+    },
+    {
+      "name": "523i (UK Recond)",
+      "engine": "2,996 cc N53B30 NA I6",
+      "transmission": "ZF 8-speed automatic",
+      "years": "2010-2011",
+      "recommendation": "AVOID",
+      "notes": "Grey-import direct-injection N53 engine; sensitive to local high-sulfur fuel and incurs a RM 2,120 annual road tax."
+    }
+  ],
+  "diagnosticThresholds": [
+    {
+      "mileageKm": "80,000-130,000 km",
+      "system": "Cooling System",
+      "fault": "Electric Water Pump & Thermostat",
+      "obdCodes": "2E81-2E85 or 2E7C",
+      "symptoms": "Shadow DME codes, overheating warning",
+      "repairCostRm": "RM 1,800 - RM 2,800",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "70,000-110,000 km",
+      "system": "Engine Gaskets",
+      "fault": "Oil Filter Housing Gasket (OFHG) & Valve Cover Gasket",
+      "obdCodes": "STFT > ±10-12%",
+      "symptoms": "Oil on alternator belt, visible smoke or burning smell",
+      "repairCostRm": "RM 350 - RM 850",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "100,000-150,000 km",
+      "system": "Valvetrain",
+      "fault": "VANOS Solenoids & Valvetronic",
+      "obdCodes": "Deviation > ±5°",
+      "symptoms": "Sluggish throttle response, DME codes at ±10°",
+      "repairCostRm": "RM 1,100 - RM 1,700",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "250,000+ km",
+      "system": "Transmission",
+      "fault": "ZF 8HP45 Clutch Wear",
+      "obdCodes": "Clutch fill time > 30-50 ms",
+      "symptoms": "Jerky shifts, delayed engagement",
+      "repairCostRm": "RM 1,100 - RM 1,500 (Fluid service)",
+      "severity": "HIGH"
+    }
+  ],
+  "ownerConsensus": {
+    "summary": "Owners praise the vehicle's incredible NVH levels, highway stability, and solid cabin insulation compared to Japanese rivals, but note that it feels heavy off the line in heavy city traffic until revved past 4,000 rpm.",
+    "strengths": [
+      "Smooth naturally aspirated inline-six power delivery",
+      "Refined and fast-shifting ZF 8-speed automatic transmission",
+      "Exceptional highway stability and cabin quietness",
+      "More reliable bottom end compared to later N20 turbo four-cylinders"
+    ],
+    "weaknesses": [
+      "Prone to rubber gasket leaks and plastic cooling system degradation in tropical heat",
+      "Sticky door pull handles and minor electrical actuator failures",
+      "High ongoing maintenance and replacement parts costs relative to current market value"
+    ],
+    "mechanicQuote": "An N52 only earns its bulletproof reputation once the electric water pump, thermostat, valve cover gasket, oil filter housing gasket, and brittle plastic coolant hoses are proactively replaced."
+  },
+  "ownershipCosts": [
+    {
+      "category": "Engine Oil & Filter Service",
+      "annualRm": "RM 450 - RM 600",
+      "tenYearRm": "RM 4,500 - RM 6,000",
+      "notes": "Based on 8,000-10,000 km synthetic oil change intervals."
+    },
+    {
+      "category": "Road Tax",
+      "annualRm": "RM 877",
+      "tenYearRm": "RM 8,770",
+      "notes": "Under JPJ 2,001-2,500 cc bracket for N52B25."
+    },
+    {
+      "category": "Insurance & Cover",
+      "annualRm": "RM 950 - RM 2,200",
+      "tenYearRm": "RM 9,500 - RM 22,000",
+      "notes": "Varies by NCD tier and inclusion of Special Perils flood cover."
+    },
+    {
+      "category": "Preventive Maintenance Reserve",
+      "annualRm": "RM 4,000 - RM 6,000",
+      "tenYearRm": "RM 40,000 - RM 60,000",
+      "notes": "Covers aging suspension, gaskets, cooling components, and fluid refreshes."
+    }
+  ],
+  "rivals": [
+    {
+      "name": "Mercedes-Benz E200 / E250 CGI (W212)",
+      "years": "2010-2012",
+      "priceRangeRm": "RM 20,799 - RM 38,388",
+      "comparison": "Saves RM 599 per year in road tax with a softer ride, but features a dated 5-speed automatic and M271 cam-gear wear risks."
+    },
+    {
+      "name": "Audi A6 C7 2.0T",
+      "years": "2012-2015",
+      "priceRangeRm": "RM 22,800 - RM 41,800",
+      "comparison": "Offers a newer C7 look and lower road tax, but carries CVT transmission and EA888 oil-consumption risks."
+    },
+    {
+      "name": "Lexus IS250",
+      "years": "2008-2011",
+      "priceRangeRm": "RM 28,800 - RM 42,000",
+      "comparison": "Provides much higher reliability, but has a tighter rear legroom and older cabin layout."
+    }
+  ],
+  "ppiChecklist": [
+    {
+      "area": "Documentation & Registration",
+      "item": "Engine Code & Registration Card",
+      "redFlag": "Registration card lists 2,996 cc (UK N53) instead of 2,497 cc (N52B25)."
+    },
+    {
+      "area": "Bodykit & Exterior",
+      "item": "Aftermarket Bodykit Conversions",
+      "redFlag": "G30 or M Sport conversions masking prior front-end collision damage on crash beams or radiator supports."
+    },
+    {
+      "area": "Diagnostics",
+      "item": "ISTA / OBD-II Scan",
+      "redFlag": "Hidden water pump shadow codes (2E81-2E85), high fuel trims, or delayed ZF clutch fill times."
+    },
+    {
+      "area": "Engine Bay",
+      "item": "Cold-Start & Gasket Inspection",
+      "redFlag": "Lifter or VANOS rattles on cold start, oil leaks around the oil filter housing or valve cover."
+    },
+    {
+      "area": "Interior & Cabin",
+      "item": "Footwells & Electronics",
+      "redFlag": "Damp carpets indicating sunroof or vapor-barrier water leaks, or failing door-lock actuators."
+    }
+  ],
+  "slug": "know-your-car-2011-bmw-523i-f10-malaysia-footer-test",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases/download/guides-archive/know-your-car-2011-bmw-523i-f10-malaysia-footer-test.pdf",
+  "driveFileId": "1BwNhm6oWpxbMmVHNjjXMHNBLWmguTyof",
+  "safeFilename": "know-your-car-2011-bmw-523i-f10-malaysia-footer-test.pdf",
+  "pdfFileSizeBytes": 3435910,
+  "publishedAt": "2026-12-19",
+  "sampleGuide": false
+}
