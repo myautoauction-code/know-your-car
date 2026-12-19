@@ -201,6 +201,12 @@ const quickChips = ["W212", "Euro Executive", "M271 Evo", "2010-2013"];
       const link = document.createElement("a");
       link.href = `/cars/${encodeURIComponent(item.slug)}`;
       link.className = "flex items-center justify-between gap-3 py-3 px-2 hover:bg-white/10 rounded transition-colors min-h-[44px]";
+      link.setAttribute("data-track-event", "car_click");
+      link.setAttribute("data-track-slug", item.slug);
+      link.setAttribute("data-track-car", `${item.make} ${item.model} (${item.chassisCode})`);
+      link.setAttribute("data-track-make", item.make);
+      link.setAttribute("data-track-model", item.model);
+      link.setAttribute("data-track-chassis", item.chassisCode);
 
       const left = document.createElement("div");
       left.className = "flex flex-wrap items-center gap-2";

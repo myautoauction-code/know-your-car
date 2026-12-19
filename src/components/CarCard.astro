@@ -27,7 +27,16 @@ const verdictStyle =
     </div>
 
     <h3 class="text-xl sm:text-2xl font-extrabold tracking-tight text-[#FFFFFF] leading-snug mb-1">
-      <a href={`/cars/${guide.slug}`} class="hover:underline underline-offset-4">
+      <a
+        href={`/cars/${guide.slug}`}
+        class="hover:underline underline-offset-4"
+        data-track-event="car_click"
+        data-track-slug={guide.slug}
+        data-track-car={`${guide.make} ${guide.model} (${guide.chassisCode})`}
+        data-track-make={guide.make}
+        data-track-model={guide.model}
+        data-track-chassis={guide.chassisCode}
+      >
         {guide.make} {guide.model}
       </a>
     </h3>
@@ -67,6 +76,12 @@ const verdictStyle =
     <a
       href={`/cars/${guide.slug}`}
       class="accent-link inline-flex items-center gap-1.5 text-sm font-bold min-h-[40px]"
+      data-track-event="car_click"
+      data-track-slug={guide.slug}
+      data-track-car={`${guide.make} ${guide.model} (${guide.chassisCode})`}
+      data-track-make={guide.make}
+      data-track-model={guide.model}
+      data-track-chassis={guide.chassisCode}
     >
       <span>Read Guide</span>
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">

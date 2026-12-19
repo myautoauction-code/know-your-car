@@ -5,11 +5,13 @@ interface Props {
   make: string;
   model: string;
   chassisCode: string;
+  slug?: string;
   tiktokUrl?: string;
   tiktokSlides?: string[];
 }
 
-const { make, model, chassisCode, tiktokUrl, tiktokSlides } = Astro.props;
+const { make, model, chassisCode, slug = "", tiktokUrl, tiktokSlides } = Astro.props;
+const carLabel = `${make} ${model} (${chassisCode})`;
 
 const safeUrl = sanitizeTikTokUrl(tiktokUrl);
 const safeSlides = (tiktokSlides || [])
@@ -36,6 +38,12 @@ const ctaUrl = safeUrl || fallbackChannelUrl;
       target="_blank"
       rel="noopener noreferrer"
       class="accent-btn inline-flex items-center justify-center gap-2 px-4 py-2.5 text-xs font-mono uppercase tracking-wider rounded min-h-[44px] shrink-0"
+      data-track-event="tiktok_click"
+      data-track-slug={slug || "tiktok-general"}
+      data-track-car={carLabel}
+      data-track-make={make}
+      data-track-model={model}
+      data-track-chassis={chassisCode}
     >
       <span>View on TikTok</span>
       <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
@@ -93,6 +101,12 @@ const ctaUrl = safeUrl || fallbackChannelUrl;
         target="_blank"
         rel="noopener noreferrer"
         class="accent-link text-sm font-bold shrink-0"
+        data-track-event="tiktok_click"
+        data-track-slug={slug || "tiktok-general"}
+        data-track-car={carLabel}
+        data-track-make={make}
+        data-track-model={model}
+        data-track-chassis={chassisCode}
       >
         Open @my.auto.auction &rarr;
       </a>

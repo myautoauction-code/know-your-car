@@ -49,7 +49,15 @@ const schemaOrg = {
 >
   <script type="application/ld+json" set:html={safeJsonLd(schemaOrg)} />
 
-  <section class="brochure-hero accent-border-bottom">
+  <section
+    class="brochure-hero accent-border-bottom"
+    data-track-page-view="car_view"
+    data-track-slug={guide.slug}
+    data-track-car={`${guide.make} ${guide.model} (${guide.chassisCode})`}
+    data-track-make={guide.make}
+    data-track-model={guide.model}
+    data-track-chassis={guide.chassisCode}
+  >
     <div class="max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
       <div class="flex flex-wrap items-center gap-2 mb-4 text-xs font-mono text-[#CBD5E1]">
         <a href="/" class="accent-link">Home</a>
@@ -90,6 +98,12 @@ const schemaOrg = {
               target="_blank"
               rel="noopener noreferrer"
               class="accent-btn inline-flex items-center justify-center gap-2 px-5 py-3 font-bold uppercase tracking-wider text-sm rounded min-h-[46px] w-full lg:w-auto"
+              data-track-event="pdf_download"
+              data-track-slug={guide.slug}
+              data-track-car={`${guide.make} ${guide.model} (${guide.chassisCode})`}
+              data-track-make={guide.make}
+              data-track-model={guide.model}
+              data-track-chassis={guide.chassisCode}
             >
               <span>Download Full PDF Guide</span>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
@@ -387,6 +401,12 @@ const schemaOrg = {
               target="_blank"
               rel="noopener noreferrer"
               class="accent-btn inline-flex items-center justify-center gap-2 px-5 py-3 font-bold uppercase tracking-wider text-sm rounded shrink-0 min-h-[46px] w-full sm:w-auto"
+              data-track-event="pdf_download"
+              data-track-slug={guide.slug}
+              data-track-car={`${guide.make} ${guide.model} (${guide.chassisCode})`}
+              data-track-make={guide.make}
+              data-track-model={guide.model}
+              data-track-chassis={guide.chassisCode}
             >
               <span>Download Full PDF Guide</span>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
@@ -400,6 +420,7 @@ const schemaOrg = {
           make={guide.make}
           model={guide.model}
           chassisCode={guide.chassisCode}
+          slug={guide.slug}
           tiktokUrl={guide.tiktokUrl}
           tiktokSlides={guide.tiktokSlides}
         />

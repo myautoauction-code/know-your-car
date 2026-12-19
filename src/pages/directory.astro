@@ -169,6 +169,12 @@ const segments = Array.from(new Set(guides.map((g) => g.segment))).sort();
     const titleLink = document.createElement("a");
     titleLink.href = `/cars/${encodeURIComponent(item.slug)}`;
     titleLink.className = "hover:underline underline-offset-4";
+    titleLink.setAttribute("data-track-event", "car_click");
+    titleLink.setAttribute("data-track-slug", item.slug);
+    titleLink.setAttribute("data-track-car", `${item.make} ${item.model} (${item.chassisCode})`);
+    titleLink.setAttribute("data-track-make", item.make);
+    titleLink.setAttribute("data-track-model", item.model);
+    titleLink.setAttribute("data-track-chassis", item.chassisCode);
     titleLink.textContent = `${item.make} ${item.model}`;
     h3.appendChild(titleLink);
 
@@ -201,6 +207,12 @@ const segments = Array.from(new Set(guides.map((g) => g.segment))).sort();
     const readLink = document.createElement("a");
     readLink.href = `/cars/${encodeURIComponent(item.slug)}`;
     readLink.className = "accent-link text-sm font-bold";
+    readLink.setAttribute("data-track-event", "car_click");
+    readLink.setAttribute("data-track-slug", item.slug);
+    readLink.setAttribute("data-track-car", `${item.make} ${item.model} (${item.chassisCode})`);
+    readLink.setAttribute("data-track-make", item.make);
+    readLink.setAttribute("data-track-model", item.model);
+    readLink.setAttribute("data-track-chassis", item.chassisCode);
     readLink.textContent = "Read Guide →";
 
     bottom.appendChild(costWrap);

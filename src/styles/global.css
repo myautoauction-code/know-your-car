@@ -5,15 +5,15 @@
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 }
 
-/* Locked kyc-tiktok theme: Slate Emerald */
+/* Locked MAA Logo Palette: Cobalt Blue & Deep Navy */
 :root {
-  --accent: #059669;
-  --accent-hover: #047857;
-  --accent-soft: #6ee7b7;
-  --accent-rgb: 5, 150, 105;
-  --bg-top: #182232;
-  --bg-mid: #273549;
-  --bg-deep: #0e1522;
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+  --accent-soft: #60a5fa;
+  --accent-rgb: 59, 130, 246;
+  --bg-top: #1a2642;
+  --bg-mid: #0f172a;
+  --bg-deep: #070b16;
 }
 
 @layer base {

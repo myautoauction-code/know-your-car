@@ -2,6 +2,8 @@
 import "../styles/global.css";
 import MaaShieldLogo from "../components/MaaShieldLogo.astro";
 import adsConfig from "../config/ads.config.json";
+import trackingConfig from "../config/tracking.config.json";
+import { sanitizeHttpsUrl } from "../lib/sanitize";
 
 interface Props {
   title: string;
@@ -21,6 +23,9 @@ const fullTitle =
     : `${title} | Know Your Car`;
 const canonicalUrl = new URL(canonicalPath, Astro.site || "https://know-your-car.my-auto-action.workers.dev").toString();
 const adsEnabled = Boolean(adsConfig.adsEnabled);
+const trackEndpoint = trackingConfig.trackingEnabled
+  ? sanitizeHttpsUrl(trackingConfig.endpointUrl) || ""
+  : "";
 ---
 
 <!doctype html>
@@ -38,7 +43,7 @@ const adsEnabled = Boolean(adsConfig.adsEnabled);
       rel="stylesheet"
     />
   </head>
-  <body class="min-h-screen flex flex-col">
+  <body class="min-h-screen flex flex-col" data-track-endpoint={trackEndpoint}>
     <header class="brochure-header sticky top-0 z-40">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-[72px] flex items-center justify-between gap-3">
         <a
