@@ -1,0 +1,43 @@
+{
+  "adsEnabled": false,
+  "provider": "none",
+  "adsensePublisherId": "",
+  "metaPixelId": "",
+  "labelText": "ADVERTISEMENT",
+  "slots": {
+    "homeLeaderboard": {
+      "enabled": false,
+      "desktop": {
+        "width": 728,
+        "height": 90
+      },
+      "mobile": {
+        "width": 320,
+        "height": 50
+      },
+      "adsenseSlotId": ""
+    },
+    "carInArticle": {
+      "enabled": false,
+      "placement": "between-diagnostic-thresholds-and-consensus",
+      "desktop": {
+        "width": 728,
+        "height": 90
+      },
+      "mobile": {
+        "width": 320,
+        "height": 100
+      },
+      "adsenseSlotId": ""
+    },
+    "carDesktopSidebar": {
+      "enabled": false,
+      "desktopOnly": true,
+      "desktop": {
+        "width": 300,
+        "height": 250
+      },
+      "adsenseSlotId": ""
+    }
+  }
+}

@@ -1,0 +1,101 @@
+---
+import { sanitizeTikTokUrl, sanitizeSlidePath } from "../lib/sanitize";
+
+interface Props {
+  make: string;
+  model: string;
+  chassisCode: string;
+  tiktokUrl?: string;
+  tiktokSlides?: string[];
+}
+
+const { make, model, chassisCode, tiktokUrl, tiktokSlides } = Astro.props;
+
+const safeUrl = sanitizeTikTokUrl(tiktokUrl);
+const safeSlides = (tiktokSlides || [])
+  .map((s) => sanitizeSlidePath(s))
+  .filter((s): s is string => Boolean(s));
+
+const isVideoPost = Boolean(safeUrl && safeUrl.includes("/video/"));
+const fallbackChannelUrl = "https://www.tiktok.com/@my.auto.auction";
+const ctaUrl = safeUrl || fallbackChannelUrl;
+---
+
+<section class="bg-[#FFFFFF] border border-[#E2E8F0] rounded p-6" aria-labelledby="tiktok-companion-heading">
+  <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-[#E2E8F0] mb-5">
+    <div>
+      <p class="font-mono text-xs uppercase tracking-widest text-[#991B1B] font-semibold">
+        @my.auto.auction Companion
+      </p>
+      <h2 id="tiktok-companion-heading" class="font-display text-2xl font-extrabold text-[#161E29]">
+        Visual Breakdown: {make} {model} ({chassisCode})
+      </h2>
+    </div>
+    <a
+      href={ctaUrl}
+      target="_blank"
+      rel="noopener noreferrer"
+      class="inline-flex items-center justify-center gap-2 px-4 py-2 bg-[#161E29] text-[#FFFFFF] text-xs font-mono uppercase tracking-wider rounded hover:bg-[#0F172A] transition-colors shrink-0"
+    >
+      <span>View on TikTok</span>
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+        <path d="M7 17L17 7M17 7H8M17 7V16" />
+      </svg>
+    </a>
+  </div>
+
+  {safeSlides.length > 0 ? (
+    <div>
+      <div class="snap-gallery pb-2" role="region" aria-label="TikTok Photo Mode Slide Gallery">
+        {safeSlides.map((slideSrc, idx) => (
+          <figure class="border border-[#E2E8F0] rounded overflow-hidden bg-[#F4F6F8]">
+            <img
+              src={slideSrc}
+              alt={`${make} ${model} ${chassisCode} slide ${idx + 1}`}
+              loading="lazy"
+              class="w-full aspect-[9/16] object-cover"
+            />
+            <figcaption class="px-3 py-1.5 text-[11px] font-mono text-[#475569] border-t border-[#E2E8F0]">
+              Slide {String(idx + 1).padStart(2, "0")} / {String(safeSlides.length).padStart(2, "0")}
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+      <p class="text-xs text-[#475569] mt-2">
+        Swipe horizontally to inspect Photo Mode summary slides or open the original post on TikTok.
+      </p>
+    </div>
+  ) : isVideoPost && safeUrl ? (
+    <div class="flex flex-col items-center">
+      <div class="w-full max-w-[340px] min-h-[540px] bg-[#F4F6F8] border border-[#E2E8F0] rounded flex items-center justify-center p-2">
+        <blockquote class="tiktok-embed" cite={safeUrl} style="max-width: 325px; min-width: 280px;">
+          <section>
+            <a target="_blank" rel="noopener noreferrer" href={safeUrl}>
+              Watch {make} {model} breakdown on @my.auto.auction
+            </a>
+          </section>
+        </blockquote>
+      </div>
+      <script async src="https://www.tiktok.com/embed.js"></script>
+    </div>
+  ) : (
+    <div class="bg-[#F4F6F8] border border-[#E2E8F0] rounded p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      <div>
+        <p class="font-semibold text-sm text-[#161E29] mb-1">
+          Follow the Photo Mode carousel breakdowns on @my.auto.auction
+        </p>
+        <p class="text-xs text-[#475569]">
+          Short visual walkarounds, auction yard red flags, and repair-cost cheat sheets posted weekly.
+        </p>
+      </div>
+      <a
+        href={ctaUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="text-sm font-bold text-[#991B1B] hover:underline underline-offset-4 shrink-0"
+      >
+        Open @my.auto.auction &rarr;
+      </a>
+    </div>
+  )}
+</section>

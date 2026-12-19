@@ -1,0 +1,479 @@
+# ==============================================================================
+# Know Your Car — Automated Car Guide Publisher (GitHub Actions)
+# ==============================================================================
+#
+# PLAIN-ENGLISH SETUP INSTRUCTIONS (Solo Creator Guide)
+# ------------------------------------------------------------------------------
+# 1. Once your Astro website repository is created, MOVE this file to:
+#       .github/workflows/publish-car-guide.yml
+#
+# 2. In your GitHub repository, open:
+#       Settings -> Secrets and variables -> Actions
+#
+#    REQUIRED SECRETS ("Repository secrets"):
+#    - GEMINI_API_KEY              : Your Google AI Studio Gemini API key.
+#    - GOOGLE_SERVICE_ACCOUNT_JSON : Full JSON key of a Google Cloud Service Account
+#                                    with read-only access shared on your Drive folder.
+#
+#    REQUIRED SECRETS IF USING CLOUDFLARE R2 (STORAGE_MODE = r2, default):
+#    - R2_ACCOUNT_ID               : Your Cloudflare Account ID.
+#    - R2_BUCKET                   : Your Cloudflare R2 bucket name.
+#    - R2_ACCESS_KEY_ID            : Cloudflare R2 API token Access Key ID.
+#    - R2_SECRET_ACCESS_KEY        : Cloudflare R2 API token Secret Access Key.
+#    - R2_PUBLIC_BASE_URL          : Public HTTPS custom domain or r2.dev base URL
+#                                    (must start with https://, e.g. https://pdfs.knowyourcar.my).
+#
+#    OPTIONAL VARIABLES ("Repository variables"):
+#    - GEMINI_MODEL                : Gemini model ID (defaults to gemini-3.5-flash-lite).
+#    - STORAGE_MODE                : "r2" (default) or "github-releases".
+#                                    If set to "github-releases", R2 secrets are not needed.
+#                                    (Note: GitHub Releases download URLs require a Public repo;
+#                                    Cloudflare R2 works with either public or private repos.)
+#
+# 3. Never hardcode keys or tokens in this workflow.
+# ==============================================================================
+
+name: Publish Car Guide
+
+on:
+  repository_dispatch:
+    types:
+      - publish-car-guide
+  workflow_dispatch:
+    inputs:
+      file_id:
+        description: 'Google Drive File ID of the car guide PDF'
+        required: true
+        type: string
+      file_name:
+        description: 'PDF file name (e.g. honda-civic-fd2.pdf)'
+        required: true
+        type: string
+      force_overwrite:
+        description: 'Overwrite existing JSON file if slug already exists'
+        required: false
+        default: false
+        type: boolean
+
+permissions: {}
+
+concurrency:
+  group: publish-car-guide
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    name: Extract & Publish Car Guide
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+
+    env:
+      STORAGE_MODE: ${{ vars.STORAGE_MODE || 'r2' }}
+      GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash-lite' }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+
+      - name: Validate and sanitize dispatch inputs
+        id: validate_inputs
+        env:
+          RAW_EVENT_NAME: ${{ github.event_name }}
+          RAW_DISPATCH_FILE_ID: ${{ github.event.client_payload.file_id }}
+          RAW_DISPATCH_FILE_NAME: ${{ github.event.client_payload.file_name }}
+          RAW_INPUT_FILE_ID: ${{ inputs.file_id }}
+          RAW_INPUT_FILE_NAME: ${{ inputs.file_name }}
+          RAW_FORCE_OVERWRITE: ${{ inputs.force_overwrite }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_PUBLIC_BASE_URL: ${{ secrets.R2_PUBLIC_BASE_URL }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+
+          if [ "${RAW_EVENT_NAME}" = "workflow_dispatch" ]; then
+            DRIVE_FILE_ID="${RAW_INPUT_FILE_ID}"
+            RAW_NAME="${RAW_INPUT_FILE_NAME}"
+            FORCE_OVERWRITE="${RAW_FORCE_OVERWRITE:-false}"
+          else
+            DRIVE_FILE_ID="${RAW_DISPATCH_FILE_ID}"
+            RAW_NAME="${RAW_DISPATCH_FILE_NAME}"
+            FORCE_OVERWRITE="false"
+          fi
+
+          if [[ ! "${DRIVE_FILE_ID}" =~ ^[a-zA-Z0-9_-]{10,128}$ ]]; then
+            echo "::error::Invalid or missing Google Drive file ID."
+            exit 1
+          fi
+
+          if [[ -z "${RAW_NAME}" ]] || [[ "${RAW_NAME}" == *".."* ]]; then
+            echo "::error::Filename must be non-empty and must not contain path traversal segments (..)."
+            exit 1
+          fi
+
+          # Normalize Unicode (e.g. accented letters, en-dashes, spaces, parentheses)
+          # into a clean lowercase slug and matching <slug>.pdf filename.
+          SLUG="$(RAW_NAME="${RAW_NAME}" python3 -c '
+          import os, re, unicodedata
+          raw = os.environ["RAW_NAME"].replace("\\", "/").strip()
+          base = os.path.basename(raw)
+          stem = re.sub(r"\.pdf$", "", base, flags=re.IGNORECASE)
+          stem = re.sub(r"[\u2010-\u2015\u2212]", "-", stem)
+          ascii_stem = unicodedata.normalize("NFKD", stem).encode("ascii", "ignore").decode("ascii").lower()
+          slug = re.sub(r"[^a-z0-9]+", "-", ascii_stem).strip("-")
+          print(slug)
+          ')"
+
+          if [[ ! "${SLUG}" =~ ^[a-z0-9][a-z0-9-]*$ ]]; then
+            echo "::error::Could not derive a valid English slug from filename '${RAW_NAME}'. Rename the PDF using letters/numbers (e.g. 2012-mercedes-e250-w212.pdf)."
+            exit 1
+          fi
+
+          SAFE_FILENAME="${SLUG}.pdf"
+          if [[ ! "${SAFE_FILENAME}" =~ ^[a-z0-9][a-z0-9._-]*\.pdf$ ]]; then
+            echo "::error::Sanitized filename '${SAFE_FILENAME}' is invalid."
+            exit 1
+          fi
+
+          if [ "${STORAGE_MODE}" != "r2" ] && [ "${STORAGE_MODE}" != "github-releases" ]; then
+            echo "::error::Unsupported STORAGE_MODE '${STORAGE_MODE}'. Use 'r2' or 'github-releases'."
+            exit 1
+          fi
+
+          # Fail-fast secret preflight BEFORE downloading PDFs or spending Gemini quota
+          if [ -z "${GEMINI_API_KEY}" ]; then
+            echo "::error::Missing GEMINI_API_KEY secret in GitHub Settings -> Secrets and variables -> Actions."
+            exit 1
+          fi
+
+          if [ "${STORAGE_MODE}" = "r2" ]; then
+            if [ -z "${R2_PUBLIC_BASE_URL}" ]; then
+              echo "::error::R2_PUBLIC_BASE_URL secret is required when STORAGE_MODE is 'r2'."
+              exit 1
+            fi
+            if [[ ! "${R2_PUBLIC_BASE_URL}" =~ ^https://[A-Za-z0-9.-]+(/[A-Za-z0-9._~/-]*)?$ ]]; then
+              echo "::error::R2_PUBLIC_BASE_URL must be a valid https:// base URL with no whitespace, newlines, userinfo, or query strings (e.g. https://pdfs.knowyourcar.my)."
+              exit 1
+            fi
+            if [ -z "${R2_ACCOUNT_ID}" ] || [ -z "${R2_BUCKET}" ] || [ -z "${R2_ACCESS_KEY_ID}" ] || [ -z "${R2_SECRET_ACCESS_KEY}" ]; then
+              echo "::error::Missing Cloudflare R2 secret(s): R2_ACCOUNT_ID, R2_BUCKET, R2_ACCESS_KEY_ID, or R2_SECRET_ACCESS_KEY."
+              exit 1
+            fi
+            CLEAN_BASE="${R2_PUBLIC_BASE_URL%/}"
+            PDF_PUBLIC_URL="${CLEAN_BASE}/guides/${SAFE_FILENAME}"
+          else
+            PDF_PUBLIC_URL="https://github.com/${GITHUB_REPOSITORY}/releases/download/guides-archive/${SAFE_FILENAME}"
+          fi
+
+          SKIP_PUBLISH="false"
+          if [ "${FORCE_OVERWRITE}" != "true" ] && [ -f "src/content/cars/${SLUG}.json" ]; then
+            echo "::notice::Guide src/content/cars/${SLUG}.json already exists and force_overwrite is false. Skipping to save Gemini API quota."
+            SKIP_PUBLISH="true"
+          fi
+
+          {
+            echo "DRIVE_FILE_ID=${DRIVE_FILE_ID}"
+            echo "SAFE_FILENAME=${SAFE_FILENAME}"
+            echo "SLUG=${SLUG}"
+            echo "FORCE_OVERWRITE=${FORCE_OVERWRITE}"
+            echo "PDF_PATH=/tmp/${SAFE_FILENAME}"
+            echo "PDF_PUBLIC_URL=${PDF_PUBLIC_URL}"
+            echo "SKIP_PUBLISH=${SKIP_PUBLISH}"
+          } >> "${GITHUB_ENV}"
+
+          echo "Validated inputs -> file_id=${DRIVE_FILE_ID}, file=${SAFE_FILENAME}, slug=${SLUG}, storage=${STORAGE_MODE}, skip=${SKIP_PUBLISH}"
+
+      - name: Authenticate to Google Drive (read-only)
+        id: google_auth
+        if: env.SKIP_PUBLISH != 'true'
+        uses: google-github-actions/auth@c200f3691d83b41bf9bbd8638997a462592937ed # v2
+        with:
+          credentials_json: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+          token_format: 'access_token'
+          access_token_scopes: 'https://www.googleapis.com/auth/drive.readonly'
+
+      - name: Download and verify PDF from Google Drive
+        if: env.SKIP_PUBLISH != 'true'
+        env:
+          ACCESS_TOKEN: ${{ steps.google_auth.outputs.access_token }}
+        run: |
+          set -euo pipefail
+          [ -n "${ACCESS_TOKEN}" ] || { echo "::error::Empty Google Drive access token."; exit 1; }
+          echo "::add-mask::${ACCESS_TOKEN}"
+
+          DRIVE_URL="https://www.googleapis.com/drive/v3/files/${DRIVE_FILE_ID}?alt=media&supportsAllDrives=true"
+
+          curl --fail --silent --show-error --location \
+            --max-redirs 5 \
+            --max-filesize 52428800 \
+            --proto '=https' --tlsv1.2 \
+            -H "Authorization: Bearer ${ACCESS_TOKEN}" \
+            -o "${PDF_PATH}" \
+            "${DRIVE_URL}"
+
+          if [ ! -s "${PDF_PATH}" ]; then
+            echo "::error::Downloaded PDF is empty."
+            exit 1
+          fi
+
+          FILE_BYTES="$(wc -c < "${PDF_PATH}" | tr -d '[:space:]')"
+          if ! [ "${FILE_BYTES}" -le 52428800 ]; then
+            echo "::error::Downloaded PDF exceeds 50 MB limit (${FILE_BYTES} bytes)."
+            exit 1
+          fi
+
+          MAGIC_HEADER="$(head -c 5 "${PDF_PATH}")"
+          if [ "${MAGIC_HEADER}" != "%PDF-" ]; then
+            echo "::error::Downloaded file does not begin with valid %PDF- magic header."
+            exit 1
+          fi
+
+          echo "Verified PDF download at ${PDF_PATH} (${FILE_BYTES} bytes)."
+
+      - name: Check extractor script and lockfile readiness
+        if: env.SKIP_PUBLISH != 'true'
+        run: |
+          set -euo pipefail
+          if [ ! -f "scripts/extract-car-guide.mjs" ]; then
+            echo "::error::Missing scripts/extract-car-guide.mjs. Please scaffold the Astro website repository before running this workflow."
+            exit 1
+          fi
+          if [ ! -f "package-lock.json" ]; then
+            echo "::error::Missing package-lock.json. Run 'npm install' locally and commit package-lock.json so 'npm ci' can run."
+            exit 1
+          fi
+
+      - name: Setup Node.js 20
+        if: env.SKIP_PUBLISH != 'true'
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        if: env.SKIP_PUBLISH != 'true'
+        run: npm ci
+
+      - name: Extract structured car guide JSON via Gemini
+        if: env.SKIP_PUBLISH != 'true'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          set -euo pipefail
+          node scripts/extract-car-guide.mjs
+
+      - name: Validate generated car guide JSON
+        if: env.SKIP_PUBLISH != 'true'
+        run: |
+          set -euo pipefail
+          node -e '
+            const fs = require("node:fs");
+            const path = require("node:path");
+            const slug = process.env.SLUG;
+            const filePath = path.join("src", "content", "cars", `${slug}.json`);
+            if (!fs.existsSync(filePath)) {
+              console.error(`Missing generated JSON file: ${filePath}`);
+              process.exit(1);
+            }
+            const raw = fs.readFileSync(filePath, "utf8");
+            if (/<\/?script/i.test(raw)) {
+              console.error("Rejected generated JSON: contains forbidden <script or </script tag.");
+              process.exit(1);
+            }
+            const data = JSON.parse(raw);
+            if (/<\/?script/i.test(JSON.stringify(data))) {
+              console.error("Rejected generated JSON: decoded payload contains forbidden <script or </script tag.");
+              process.exit(1);
+            }
+            const required = ["make", "model", "chassisCode", "year", "slug", "pdfUrl"];
+            for (const key of required) {
+              const val = data[key];
+              if (val === undefined || val === null || String(val).trim() === "") {
+                console.error(`Missing or empty required field "${key}" in ${filePath}`);
+                process.exit(1);
+              }
+            }
+            if (data.slug !== slug) {
+              console.error(`Slug mismatch in ${filePath}: expected "${slug}", got "${data.slug}"`);
+              process.exit(1);
+            }
+            if (data.pdfUrl !== process.env.PDF_PUBLIC_URL) {
+              console.error(`pdfUrl mismatch in ${filePath}: expected "${process.env.PDF_PUBLIC_URL}", got "${data.pdfUrl}"`);
+              process.exit(1);
+            }
+            let parsedPdfUrl;
+            try {
+              parsedPdfUrl = new URL(data.pdfUrl);
+            } catch {
+              console.error(`Invalid pdfUrl in ${filePath}: ${data.pdfUrl}`);
+              process.exit(1);
+            }
+            if (parsedPdfUrl.protocol !== "https:" || parsedPdfUrl.username || parsedPdfUrl.password) {
+              console.error(`Rejected pdfUrl in ${filePath}: must be an https:// URL without userinfo.`);
+              process.exit(1);
+            }
+            if (data.tiktokUrl !== undefined && data.tiktokUrl !== null && String(data.tiktokUrl).trim() !== "") {
+              if (typeof data.tiktokUrl !== "string") {
+                console.error(`Rejected tiktokUrl in ${filePath}: must be a string.`);
+                process.exit(1);
+              }
+              let parsedTiktokUrl;
+              try {
+                parsedTiktokUrl = new URL(data.tiktokUrl);
+              } catch {
+                console.error(`Invalid tiktokUrl in ${filePath}: ${data.tiktokUrl}`);
+                process.exit(1);
+              }
+              const allowedTiktokHosts = ["tiktok.com", "www.tiktok.com", "vm.tiktok.com", "vt.tiktok.com"];
+              if (
+                parsedTiktokUrl.protocol !== "https:" ||
+                parsedTiktokUrl.username ||
+                parsedTiktokUrl.password ||
+                !allowedTiktokHosts.includes(parsedTiktokUrl.hostname.toLowerCase())
+              ) {
+                console.error(`Rejected tiktokUrl in ${filePath}: must use https:// on an allowed TikTok host without userinfo.`);
+                process.exit(1);
+              }
+            }
+            if (data.tiktokSlides !== undefined && data.tiktokSlides !== null) {
+              if (!Array.isArray(data.tiktokSlides)) {
+                console.error(`Rejected tiktokSlides in ${filePath}: must be an array.`);
+                process.exit(1);
+              }
+              for (const slide of data.tiktokSlides) {
+                if (typeof slide !== "string" || slide.trim() === "" || /[\u0000-\u001f\u007f]/.test(slide)) {
+                  console.error(`Rejected tiktokSlides entry in ${filePath}: must be a non-empty string without control characters.`);
+                  process.exit(1);
+                }
+                if (slide.startsWith("/assets/")) {
+                  if (
+                    slide.length <= "/assets/".length ||
+                    slide.includes("..") ||
+                    slide.includes("//") ||
+                    slide.includes("\\") ||
+                    /%2e%2e/i.test(slide)
+                  ) {
+                    console.error(`Rejected tiktokSlides local path in ${filePath}: ${slide}`);
+                    process.exit(1);
+                  }
+                } else {
+                  let parsedSlideUrl;
+                  try {
+                    parsedSlideUrl = new URL(slide);
+                  } catch {
+                    console.error(`Invalid tiktokSlides URL in ${filePath}: ${slide}`);
+                    process.exit(1);
+                  }
+                  if (parsedSlideUrl.protocol !== "https:" || parsedSlideUrl.username || parsedSlideUrl.password) {
+                    console.error(`Rejected tiktokSlides URL in ${filePath}: must be https:// without userinfo.`);
+                    process.exit(1);
+                  }
+                }
+              }
+            }
+            console.log(`Validated ${filePath} successfully.`);
+          '
+
+      - name: Upload PDF to Cloudflare R2
+        if: env.SKIP_PUBLISH != 'true' && env.STORAGE_MODE == 'r2'
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+          AWS_RESPONSE_CHECKSUM_VALIDATION: when_required
+        run: |
+          set -euo pipefail
+          export AWS_ENDPOINT_URL="https://${R2_ACCOUNT_ID}.r2.cloudflarestorage.com"
+
+          aws s3 cp "${PDF_PATH}" "s3://${R2_BUCKET}/guides/${SAFE_FILENAME}" \
+            --content-type "application/pdf" \
+            --content-disposition "inline; filename=\"${SAFE_FILENAME}\"" \
+            --cache-control "public, max-age=31536000, immutable"
+
+      - name: Upload PDF to GitHub Releases archive
+        if: env.SKIP_PUBLISH != 'true' && env.STORAGE_MODE == 'github-releases'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if ! gh release view guides-archive >/dev/null 2>&1; then
+            gh release create guides-archive \
+              --title "Know Your Car PDF Guides Archive" \
+              --notes "Automated archive of printable Know Your Car PDF guides."
+          fi
+          gh release upload guides-archive "${PDF_PATH}#${SAFE_FILENAME}" --clobber
+
+      - name: Commit and push updated car guide JSON
+        if: env.SKIP_PUBLISH != 'true'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_REF_NAME: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add -- "src/content/cars/${SLUG}.json"
+
+          if [ -z "$(git status --porcelain -- "src/content/cars/${SLUG}.json")" ]; then
+            echo "No changes to commit for src/content/cars/${SLUG}.json."
+            exit 0
+          fi
+
+          git commit -m "feat(cars): publish ${SLUG}"
+
+          BRANCH="$(git branch --show-current)"
+          if [ -z "${BRANCH}" ]; then
+            BRANCH="${GITHUB_REF_NAME}"
+          fi
+
+          ASKPASS_SCRIPT="$(mktemp)"
+          trap 'rm -f "$ASKPASS_SCRIPT"' EXIT
+          chmod 700 "$ASKPASS_SCRIPT"
+          cat <<'EOF' > "$ASKPASS_SCRIPT"
+          #!/bin/sh
+          case "${1:-}" in
+            Username*) printf '%s\n' "x-access-token" ;;
+            Password*) printf '%s\n' "${GITHUB_TOKEN}" ;;
+            *) exit 1 ;;
+          esac
+          EOF
+          export GIT_ASKPASS="$ASKPASS_SCRIPT"
+          export GIT_TERMINAL_PROMPT=0
+
+          REMOTE_URL="https://github.com/${GITHUB_REPOSITORY}.git"
+          MAX_RETRIES=3
+          COUNT=0
+          until git push "${REMOTE_URL}" "HEAD:${BRANCH}"; do
+            COUNT=$((COUNT + 1))
+            if [ "${COUNT}" -ge "${MAX_RETRIES}" ]; then
+              echo "::error::Failed to push commit after ${MAX_RETRIES} attempts."
+              exit 1
+            fi
+            echo "Push rejected; rebasing onto latest ${BRANCH} (attempt ${COUNT}/${MAX_RETRIES})..."
+            git pull --rebase --autostash "${REMOTE_URL}" "${BRANCH}" || {
+              git rebase --abort >/dev/null 2>&1 || true
+              echo "::error::Git rebase conflict while pushing ${SLUG}. Please check src/content/cars/${SLUG}.json on ${BRANCH}."
+              exit 1
+            }
+            sleep 2
+          done
+
+      - name: Clean up temporary PDF
+        if: always()
+        run: |
+          if [ -n "${PDF_PATH:-}" ] && [ -f "${PDF_PATH}" ]; then
+            rm -f "${PDF_PATH}"
+            echo "Removed temporary file ${PDF_PATH}."
+          fi

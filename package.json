@@ -1,0 +1,19 @@
+{
+  "name": "know-your-car",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "extract": "node scripts/extract-car-guide.mjs"
+  },
+  "dependencies": {
+    "@google/genai": "^3.12.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.5.2",
+    "fuse.js": "^7.5.0",
+    "tailwindcss": "^4.3.5"
+  }
+}

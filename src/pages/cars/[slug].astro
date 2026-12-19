@@ -1,0 +1,377 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import AdSlot from "../../components/AdSlot.astro";
+import TikTokCompanion from "../../components/TikTokCompanion.astro";
+import adsConfig from "../../config/ads.config.json";
+import { getAllCarGuides, formatBytes, type CarGuide } from "../../lib/cars";
+import { sanitizeHttpsUrl, safeJsonLd } from "../../lib/sanitize";
+
+export function getStaticPaths() {
+  const guides = getAllCarGuides();
+  return guides.map((guide) => ({
+    params: { slug: guide.slug },
+    props: { guide },
+  }));
+}
+
+interface Props {
+  guide: CarGuide;
+}
+
+const { guide } = Astro.props;
+const safePdfUrl = sanitizeHttpsUrl(guide.pdfUrl);
+const sidebarEnabled = Boolean(adsConfig.adsEnabled && adsConfig.slots.carDesktopSidebar?.enabled);
+
+const verdictBadgeClass =
+  guide.verdict === "BUY"
+    ? "bg-[#161E29] border border-[#E2E8F0] text-[#FFFFFF]"
+    : guide.verdict === "AVOID"
+      ? "bg-[#991B1B] text-[#FFFFFF]"
+      : "bg-[#DC2626] text-[#FFFFFF]";
+
+const schemaOrg = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: `${guide.year} ${guide.make} ${guide.model} (${guide.chassisCode}) Used Buyer's Guide`,
+  description: guide.summary,
+  datePublished: guide.publishedAt,
+  author: {
+    "@type": "Organization",
+    name: "Know Your Car (@my.auto.auction)",
+  },
+};
+---
+
+<BaseLayout
+  title={`${guide.make} ${guide.model} (${guide.chassisCode})`}
+  description={guide.summary}
+  canonicalPath={`/cars/${guide.slug}`}
+>
+  <script type="application/ld+json" set:html={safeJsonLd(schemaOrg)} />
+
+  <section class="bg-[#161E29] text-[#FFFFFF] border-b-2 border-[#DC2626]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10">
+      <div class="flex flex-wrap items-center gap-2 mb-3 text-xs font-mono text-[#E2E8F0]">
+        <a href="/" class="hover:text-[#FFFFFF] underline underline-offset-4">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="/directory" class="hover:text-[#FFFFFF] underline underline-offset-4">Directory</a>
+        <span aria-hidden="true">/</span>
+        <span class="text-[#FFFFFF]">{guide.chassisCode}</span>
+      </div>
+
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+        <div>
+          <div class="flex flex-wrap items-center gap-2.5 mb-2">
+            <span class="font-mono text-xs uppercase tracking-wider px-2.5 py-0.5 bg-[#E2E8F0] text-[#161E29] font-bold rounded-sm">
+              {guide.chassisCode}
+            </span>
+            <span class={`font-mono text-xs uppercase tracking-wider px-2.5 py-0.5 font-bold rounded-sm ${verdictBadgeClass}`}>
+              VERDICT: {guide.verdict}
+            </span>
+            {guide.sampleGuide && (
+              <span class="font-mono text-xs uppercase tracking-wider px-2.5 py-0.5 bg-[#1E293B] border border-[#E2E8F0] text-[#E2E8F0] rounded-sm">
+                Starter Sample Dossier
+              </span>
+            )}
+          </div>
+
+          <h1 class="font-display text-4xl sm:text-5xl font-extrabold uppercase tracking-tight text-[#FFFFFF]">
+            {guide.year} {guide.make} {guide.model}
+          </h1>
+          <p class="mt-2 text-sm sm:text-base text-[#E2E8F0] max-w-3xl leading-relaxed">
+            {guide.verdictSummary}
+          </p>
+        </div>
+
+        <div class="shrink-0">
+          {safePdfUrl && (
+            <a
+              href={safePdfUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 px-5 py-3 bg-[#991B1B] hover:bg-[#7F1D1D] text-[#FFFFFF] font-display font-bold uppercase tracking-wider text-base rounded transition-colors"
+            >
+              <span>Download Full PDF Guide</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 19h16" />
+              </svg>
+            </a>
+          )}
+        </div>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-7 pt-6 border-t border-[#334155]">
+        <div class="bg-[#1E293B] border border-[#334155] rounded p-3">
+          <span class="block font-mono text-[11px] uppercase text-[#E2E8F0]">Production Span</span>
+          <span class="font-mono tabular-nums text-base font-semibold text-[#FFFFFF]">{guide.year}</span>
+        </div>
+        <div class="bg-[#1E293B] border border-[#334155] rounded p-3">
+          <span class="block font-mono text-[11px] uppercase text-[#E2E8F0]">Audited Mileage</span>
+          <span class="font-mono tabular-nums text-base font-semibold text-[#FFFFFF]">{guide.targetMileageKm}</span>
+        </div>
+        <div class="bg-[#1E293B] border border-[#334155] rounded p-3">
+          <span class="block font-mono text-[11px] uppercase text-[#E2E8F0]">MY Market Price</span>
+          <span class="font-mono tabular-nums text-base font-semibold text-[#FFFFFF]">{guide.marketPriceRangeRm}</span>
+        </div>
+        <div class="bg-[#1E293B] border border-[#334155] rounded p-3">
+          <span class="block font-mono text-[11px] uppercase text-[#E2E8F0]">Est. 10-Yr Upkeep</span>
+          <span class="font-mono tabular-nums text-base font-semibold text-[#FFFFFF]">{guide.tenYearCostRm}</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10">
+    <div class={sidebarEnabled ? "grid grid-cols-1 lg:grid-cols-12 gap-8" : "max-w-4xl mx-auto space-y-10"}>
+      <div class={sidebarEnabled ? "lg:col-span-8 space-y-10" : "space-y-10"}>
+        <section class="bg-[#FFFFFF] border border-[#E2E8F0] rounded p-6" aria-labelledby="variants-heading">
+          <p class="font-mono text-xs uppercase tracking-widest text-[#991B1B] font-semibold mb-1">01 / Variant Breakdown</p>
+          <h2 id="variants-heading" class="font-display text-2xl sm:text-3xl font-extrabold text-[#161E29] mb-4">
+            Which Spec to Buy &amp; Avoid
+          </h2>
+          <div class="overflow-x-auto border border-[#E2E8F0] rounded">
+            <table class="workshop-table">
+              <thead>
+                <tr>
+                  <th>Variant</th>
+                  <th>Powertrain</th>
+                  <th>Years</th>
+                  <th>Rating</th>
+                  <th>Workshop Notes</th>
+                </tr>
+              </thead>
+              <tbody>
+                {guide.variants.map((v) => (
+                  <tr>
+                    <td class="font-semibold text-[#161E29]">{v.name}</td>
+                    <td class="text-xs text-[#475569]">
+                      <div>{v.engine}</div>
+                      <div class="font-mono mt-0.5">{v.transmission}</div>
+                    </td>
+                    <td class="font-mono tabular-nums text-xs">{v.years}</td>
+                    <td>
+                      <span
+                        class={`font-mono text-[11px] font-semibold px-2 py-0.5 rounded-sm ${
+                          v.recommendation === "RECOMMENDED"
+                            ? "bg-[#161E29] text-[#FFFFFF]"
+                            : v.recommendation === "AVOID"
+                              ? "bg-[#991B1B] text-[#FFFFFF]"
+                              : "bg-[#E2E8F0] text-[#161E29]"
+                        }`}
+                      >
+                        {v.recommendation}
+                      </span>
+                    </td>
+                    <td class="text-sm text-[#161E29]">{v.notes}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="bg-[#FFFFFF] border border-[#E2E8F0] rounded p-6" aria-labelledby="faults-heading">
+          <p class="font-mono text-xs uppercase tracking-widest text-[#991B1B] font-semibold mb-1">02 / What Goes Wrong</p>
+          <h2 id="faults-heading" class="font-display text-2xl sm:text-3xl font-extrabold text-[#161E29] mb-4">
+            Diagnostic Thresholds &amp; Repair Costs
+          </h2>
+          <div class="overflow-x-auto border border-[#E2E8F0] rounded">
+            <table class="workshop-table">
+              <thead>
+                <tr>
+                  <th>Mileage</th>
+                  <th>Component &amp; Fault</th>
+                  <th>OBD-II</th>
+                  <th>Workshop Cost</th>
+                  <th>Severity</th>
+                </tr>
+              </thead>
+              <tbody>
+                {guide.diagnosticThresholds.map((d) => (
+                  <tr>
+                    <td class="font-mono tabular-nums text-xs whitespace-nowrap">{d.mileageKm}</td>
+                    <td>
+                      <div class="font-semibold text-[#161E29]">{d.fault}</div>
+                      <div class="text-xs text-[#475569] mt-0.5">{d.system}: {d.symptoms}</div>
+                    </td>
+                    <td class="font-mono tabular-nums text-xs">{d.obdCodes}</td>
+                    <td class="font-mono tabular-nums text-xs font-semibold whitespace-nowrap">{d.repairCostRm}</td>
+                    <td>
+                      <span
+                        class={`font-mono text-[11px] font-semibold px-2 py-0.5 rounded-sm ${
+                          d.severity === "HIGH"
+                            ? "bg-[#991B1B] text-[#FFFFFF]"
+                            : d.severity === "MEDIUM"
+                              ? "bg-[#DC2626] text-[#FFFFFF]"
+                              : "bg-[#E2E8F0] text-[#161E29]"
+                        }`}
+                      >
+                        {d.severity}
+                      </span>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <AdSlot slotKey="carInArticle" />
+
+        <section class="bg-[#FFFFFF] border border-[#E2E8F0] rounded p-6" aria-labelledby="consensus-heading">
+          <p class="font-mono text-xs uppercase tracking-widest text-[#991B1B] font-semibold mb-1">03 / Owner &amp; Mechanic Consensus</p>
+          <h2 id="consensus-heading" class="font-display text-2xl sm:text-3xl font-extrabold text-[#161E29] mb-3">
+            Long-Term Ownership Reality
+          </h2>
+          <p class="text-sm sm:text-base text-[#161E29] leading-relaxed mb-5">
+            {guide.ownerConsensus.summary}
+          </p>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5">
+            <div class="bg-[#F4F6F8] border border-[#E2E8F0] rounded p-4">
+              <h3 class="font-display text-lg font-bold uppercase text-[#161E29] mb-2">Where It Holds Up</h3>
+              <ul class="space-y-2 text-sm text-[#161E29]">
+                {guide.ownerConsensus.strengths.map((s) => (
+                  <li class="flex items-start gap-2">
+                    <span class="font-mono text-[#161E29] font-bold" aria-hidden="true">+</span>
+                    <span>{s}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div class="bg-[#F4F6F8] border border-[#E2E8F0] rounded p-4">
+              <h3 class="font-display text-lg font-bold uppercase text-[#991B1B] mb-2">Where Owners Get Burned</h3>
+              <ul class="space-y-2 text-sm text-[#161E29]">
+                {guide.ownerConsensus.weaknesses.map((w) => (
+                  <li class="flex items-start gap-2">
+                    <span class="font-mono text-[#991B1B] font-bold" aria-hidden="true">!</span>
+                    <span>{w}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+
+          <blockquote class="border-l-4 border-[#991B1B] bg-[#F4F6F8] p-4 text-sm italic text-[#161E29]">
+            "{guide.ownerConsensus.mechanicQuote}"
+          </blockquote>
+        </section>
+
+        <section class="bg-[#FFFFFF] border border-[#E2E8F0] rounded p-6" aria-labelledby="costs-heading">
+          <p class="font-mono text-xs uppercase tracking-widest text-[#991B1B] font-semibold mb-1">04 / 10-Year Running Costs</p>
+          <h2 id="costs-heading" class="font-display text-2xl sm:text-3xl font-extrabold text-[#161E29] mb-4">
+            Malaysian Ownership Budget (RM)
+          </h2>
+          <div class="overflow-x-auto border border-[#E2E8F0] rounded">
+            <table class="workshop-table">
+              <thead>
+                <tr>
+                  <th>Cost Category</th>
+                  <th>Est. Annual</th>
+                  <th>Est. 10-Year</th>
+                  <th>Notes</th>
+                </tr>
+              </thead>
+              <tbody>
+                {guide.ownershipCosts.map((c) => (
+                  <tr>
+                    <td class="font-semibold text-[#161E29]">{c.category}</td>
+                    <td class="font-mono tabular-nums text-xs whitespace-nowrap">{c.annualRm}</td>
+                    <td class="font-mono tabular-nums text-xs font-semibold whitespace-nowrap">{c.tenYearRm}</td>
+                    <td class="text-sm text-[#475569]">{c.notes}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="bg-[#FFFFFF] border border-[#E2E8F0] rounded p-6" aria-labelledby="rivals-heading">
+          <p class="font-mono text-xs uppercase tracking-widest text-[#991B1B] font-semibold mb-1">05 / Cross-Shop</p>
+          <h2 id="rivals-heading" class="font-display text-2xl sm:text-3xl font-extrabold text-[#161E29] mb-4">
+            Period Rivals &amp; Same-Price Alternatives
+          </h2>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            {guide.rivals.map((r) => (
+              <div class="bg-[#F4F6F8] border border-[#E2E8F0] rounded p-4">
+                <h3 class="font-display text-xl font-bold text-[#161E29]">{r.name}</h3>
+                <p class="font-mono tabular-nums text-xs text-[#475569] mb-2">
+                  {r.years} &bull; {r.priceRangeRm}
+                </p>
+                <p class="text-sm text-[#161E29] leading-relaxed">{r.comparison}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section class="bg-[#FFFFFF] border border-[#E2E8F0] rounded p-6" aria-labelledby="ppi-heading">
+          <p class="font-mono text-xs uppercase tracking-widest text-[#991B1B] font-semibold mb-1">06 / Yard &amp; Workshop Audit</p>
+          <h2 id="ppi-heading" class="font-display text-2xl sm:text-3xl font-extrabold text-[#161E29] mb-4">
+            Pre-Purchase Inspection (PPI) Checklist
+          </h2>
+          <div class="space-y-3">
+            {guide.ppiChecklist.map((check, i) => (
+              <label class="flex items-start gap-3 p-4 bg-[#F4F6F8] border border-[#E2E8F0] rounded cursor-pointer hover:border-[#161E29] transition-colors">
+                <input type="checkbox" class="mt-1 h-4 w-4 accent-[#991B1B] shrink-0" />
+                <div class="text-sm">
+                  <div class="font-semibold text-[#161E29]">
+                    <span class="font-mono text-xs text-[#991B1B] mr-1.5">{String(i + 1).padStart(2, "0")}</span>
+                    [{check.area}] {check.item}
+                  </div>
+                  <div class="text-xs text-[#475569] mt-1">
+                    <strong class="text-[#991B1B]">Walk-Away Red Flag:</strong> {check.redFlag}
+                  </div>
+                </div>
+              </label>
+            ))}
+          </div>
+        </section>
+
+        <section class="bg-[#161E29] text-[#FFFFFF] border-l-4 border-[#DC2626] rounded p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <div>
+            <p class="font-mono text-xs uppercase tracking-widest text-[#E2E8F0] mb-1">
+              {formatBytes(guide.pdfFileSizeBytes)} &bull; Published <span class="tabular-nums">{guide.publishedAt}</span>
+            </p>
+            <h2 class="font-display text-2xl font-extrabold text-[#FFFFFF]">
+              Take the Complete Printable Dossier to the Yard
+            </h2>
+          </div>
+          {safePdfUrl && (
+            <a
+              href={safePdfUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 px-5 py-3 bg-[#991B1B] hover:bg-[#7F1D1D] text-[#FFFFFF] font-display font-bold uppercase tracking-wider text-base rounded transition-colors shrink-0"
+            >
+              <span>Download Full PDF Guide</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 19h16" />
+              </svg>
+            </a>
+          )}
+        </section>
+
+        <TikTokCompanion
+          make={guide.make}
+          model={guide.model}
+          chassisCode={guide.chassisCode}
+          tiktokUrl={guide.tiktokUrl}
+          tiktokSlides={guide.tiktokSlides}
+        />
+
+        <aside class="bg-[#F4F6F8] border border-[#E2E8F0] rounded p-5 text-xs text-[#475569] leading-relaxed">
+          <strong class="text-[#161E29] uppercase font-mono">Zero-Liability Disclaimer:</strong> This Know Your Car dossier summarizes publicly reported owner experiences, auction/yard observations, and independent workshop estimates for educational reference only. It is not a certified mechanical inspection, valuation, or financial advice. Read our full{" "}
+          <a href="/disclaimer" class="text-[#991B1B] font-semibold underline">Zero-Liability Disclaimer</a>.
+        </aside>
+      </div>
+
+      {sidebarEnabled && (
+        <div class="lg:col-span-4">
+          <div class="sticky top-6 space-y-6">
+            <AdSlot slotKey="carDesktopSidebar" />
+          </div>
+        </div>
+      )}
+    </div>
+  </div>
+</BaseLayout>

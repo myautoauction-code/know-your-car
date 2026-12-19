@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Barlow Condensed", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-slate-dark: #161e29;
+  --color-crimson-deep: #991b1b;
+  --color-crimson-accent: #dc2626;
+  --color-paper: #f4f6f8;
+  --color-card: #ffffff;
+  --color-hairline: #e2e8f0;
+  --color-muted: #475569;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-paper);
+    color: var(--color-slate-dark);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+    letter-spacing: 0.01em;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.workshop-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9375rem;
+}
+
+.workshop-table thead {
+  background-color: #161e29;
+  color: #ffffff;
+}
+
+.workshop-table th {
+  text-align: left;
+  padding: 0.75rem 1rem;
+  font-family: var(--font-display);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.875rem;
+}
+
+.workshop-table td {
+  padding: 0.875rem 1rem;
+  border-bottom: 1px solid #e2e8f0;
+  vertical-align: top;
+}
+
+.workshop-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.snap-gallery {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  gap: 0.75rem;
+  scrollbar-width: thin;
+}
+
+.snap-gallery > figure {
+  flex: 0 0 85%;
+  scroll-snap-align: start;
+}
+
+@media (min-width: 640px) {
+  .snap-gallery > figure {
+    flex: 0 0 46%;
+  }
+}

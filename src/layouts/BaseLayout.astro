@@ -1,0 +1,207 @@
+---
+import "../styles/global.css";
+import adsConfig from "../config/ads.config.json";
+
+interface Props {
+  title: string;
+  description?: string;
+  canonicalPath?: string;
+}
+
+const {
+  title,
+  description = "Independent, plain-English used-car buyer's guides, diagnostic thresholds, and 10-year ownership realities by Know Your Car (@my.auto.auction).",
+  canonicalPath = "/",
+} = Astro.props;
+
+const fullTitle = title === "Know Your Car" ? "Know Your Car — Independent Used-Car Buyer's Guides" : `${title} | Know Your Car`;
+const canonicalUrl = new URL(canonicalPath, Astro.site || "https://know-your-car.pages.dev").toString();
+const adsEnabled = Boolean(adsConfig.adsEnabled);
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="min-h-screen flex flex-col bg-[#F4F6F8] text-[#161E29]">
+    <header class="bg-[#161E29] text-[#FFFFFF] border-b-2 border-[#DC2626]">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+        <a href="/" class="flex items-center gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FFFFFF] rounded px-1">
+          <svg
+            width="30"
+            height="34"
+            viewBox="0 0 36 40"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <path
+              d="M18 2L33 7.5V19.5C33 28.4 26.6 35.6 18 38C9.4 35.6 3 28.4 3 19.5V7.5L18 2Z"
+              fill="#991B1B"
+              stroke="#FFFFFF"
+              stroke-width="2"
+            />
+            <path
+              d="M12 13V26M12 19.5L23.5 13M16.5 17L24 26"
+              stroke="#FFFFFF"
+              stroke-width="2.4"
+              stroke-linecap="square"
+            />
+          </svg>
+          <div class="leading-none">
+            <span class="font-display text-xl sm:text-2xl font-extrabold tracking-wide uppercase block text-[#FFFFFF]">
+              Know Your Car
+            </span>
+            <span class="font-mono text-[10px] tracking-widest uppercase text-[#E2E8F0] block">
+              MY.Auto.Auction Workshop Dossiers
+            </span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="flex items-center gap-4 sm:gap-6 text-sm font-semibold">
+          <a href="/directory" class="text-[#E2E8F0] hover:text-[#FFFFFF] transition-colors">Directory</a>
+          <a href="/about" class="text-[#E2E8F0] hover:text-[#FFFFFF] transition-colors">About</a>
+          <a href="/contact" class="text-[#E2E8F0] hover:text-[#FFFFFF] transition-colors hidden sm:inline">Contact</a>
+          <a
+            href="https://www.tiktok.com/@my.auto.auction"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 bg-[#991B1B] hover:bg-[#7F1D1D] text-[#FFFFFF] px-3 py-1.5 rounded text-xs font-mono uppercase tracking-wider transition-colors"
+          >
+            <span>@my.auto.auction</span>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <path d="M7 17L17 7M17 7H8M17 7V16" />
+            </svg>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <slot />
+    </main>
+
+    <footer class="bg-[#161E29] text-[#E2E8F0] border-t border-[#1E293B] mt-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-[#334155]">
+          <div>
+            <p class="font-display text-xl font-bold uppercase tracking-wide text-[#FFFFFF] mb-2">
+              Know Your Car
+            </p>
+            <p class="text-sm text-[#E2E8F0] leading-relaxed">
+              Independent used-car reliability cheat sheets, mileage fault thresholds, and real-world RM upkeep estimates. Zero affiliate links. Zero workshop kickbacks.
+            </p>
+          </div>
+
+          <div>
+            <p class="font-display text-sm font-bold uppercase tracking-wider text-[#FFFFFF] mb-3">
+              Navigation
+            </p>
+            <ul class="space-y-2 text-sm">
+              <li><a href="/directory" class="text-[#E2E8F0] hover:text-[#FFFFFF] underline underline-offset-4">Car Guide Directory</a></li>
+              <li><a href="/about" class="text-[#E2E8F0] hover:text-[#FFFFFF] underline underline-offset-4">About &amp; Methodology</a></li>
+              <li><a href="/contact" class="text-[#E2E8F0] hover:text-[#FFFFFF] underline underline-offset-4">Contact &amp; Corrections</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <p class="font-display text-sm font-bold uppercase tracking-wider text-[#FFFFFF] mb-3">
+              Legal &amp; Compliance
+            </p>
+            <ul class="space-y-2 text-sm">
+              <li><a href="/privacy-policy" class="text-[#E2E8F0] hover:text-[#FFFFFF] underline underline-offset-4">Privacy Policy</a></li>
+              <li><a href="/disclaimer" class="text-[#E2E8F0] hover:text-[#FFFFFF] underline underline-offset-4">Zero-Liability Disclaimer</a></li>
+              {adsEnabled && (
+                <li>
+                  <button
+                    type="button"
+                    id="kyc-cookie-preferences-btn"
+                    class="text-[#E2E8F0] hover:text-[#FFFFFF] underline underline-offset-4 cursor-pointer"
+                  >
+                    Cookie Preferences
+                  </button>
+                </li>
+              )}
+            </ul>
+          </div>
+        </div>
+
+        <div class="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-[#E2E8F0]">
+          <p>
+            Informational only — not mechanical certification, financial, or legal advice. Always inspect any used vehicle with an independent technician prior to purchase.
+          </p>
+          <p class="font-mono shrink-0 text-[#FFFFFF]">
+            &copy; {new Date().getFullYear()} Know Your Car &bull; @my.auto.auction
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    {adsEnabled && (
+      <div
+        id="kyc-cookie-banner"
+        class="hidden fixed bottom-4 right-4 left-4 sm:left-auto sm:max-w-md z-50 bg-[#161E29] text-[#FFFFFF] border border-[#E2E8F0] p-4 shadow-lg rounded"
+        role="dialog"
+        aria-label="Cookie Preferences"
+      >
+        <p class="font-display text-base font-bold uppercase tracking-wide mb-1">Cookie Preferences</p>
+        <p class="text-xs text-[#E2E8F0] leading-relaxed mb-3">
+          Know Your Car uses cookie-free analytics. Optional display advertising partners may use cookies only with your consent. Read our{" "}
+          <a href="/privacy-policy" class="underline text-[#FFFFFF]">Privacy Policy</a>.
+        </p>
+        <div class="flex items-center gap-2 justify-end">
+          <button
+            type="button"
+            id="kyc-cookie-reject"
+            class="px-3 py-1.5 text-xs font-semibold border border-[#E2E8F0] text-[#FFFFFF] rounded cursor-pointer"
+          >
+            Essential Only
+          </button>
+          <button
+            type="button"
+            id="kyc-cookie-accept"
+            class="px-3 py-1.5 text-xs font-semibold bg-[#991B1B] text-[#FFFFFF] rounded cursor-pointer"
+          >
+            Accept Ads
+          </button>
+        </div>
+      </div>
+    )}
+
+    {adsEnabled && (
+      <script>
+        const STORAGE_KEY = "kyc_cookie_consent_v1";
+        const banner = document.getElementById("kyc-cookie-banner");
+        const openBtn = document.getElementById("kyc-cookie-preferences-btn");
+        const acceptBtn = document.getElementById("kyc-cookie-accept");
+        const rejectBtn = document.getElementById("kyc-cookie-reject");
+
+        if (banner && !localStorage.getItem(STORAGE_KEY)) {
+          banner.classList.remove("hidden");
+        }
+        openBtn?.addEventListener("click", () => {
+          banner?.classList.remove("hidden");
+        });
+        acceptBtn?.addEventListener("click", () => {
+          localStorage.setItem(STORAGE_KEY, "accepted");
+          banner?.classList.add("hidden");
+        });
+        rejectBtn?.addEventListener("click", () => {
+          localStorage.setItem(STORAGE_KEY, "essential");
+          banner?.classList.add("hidden");
+        });
+      </script>
+    )}
+  </body>
+</html>

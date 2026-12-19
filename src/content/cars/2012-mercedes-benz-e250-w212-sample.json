@@ -1,0 +1,176 @@
+{
+  "make": "Mercedes-Benz",
+  "model": "E250 CGI",
+  "chassisCode": "W212",
+  "year": "2010-2013",
+  "slug": "2012-mercedes-benz-e250-w212-sample",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases",
+  "segment": "Euro Executive Sedan",
+  "verdict": "INSPECT",
+  "verdictSummary": "Solid chassis and refined highway cruiser, but the M271 Evo timing chain tensioner and camshaft adjusters are non-negotiable inspection items past 120,000 km. Buy only with documented valve-cover receipts or budget RM 6,500 on day one.",
+  "targetMileageKm": "140,000 km+",
+  "marketPriceRangeRm": "RM 34,000 - RM 48,000",
+  "tenYearCostRm": "RM 48,500",
+  "summary": "A pre-facelift W212 E250 CGI delivers strong motorway stability and understated build quality at Perodua Myvi money, provided you verify M271 Evo timing gear and 5G-Tronic / 7G-Tronic servicing history.",
+  "topFaults": [
+    "M271 Evo timing chain stretch & cam adjuster rattle",
+    "Oil filter housing & cooler gasket leaks",
+    "722.9 7G-Tronic conductor plate speed sensor failure",
+    "Rear SAM / water ingress from clogged sunroof drains",
+    "Front thrust arm bushings & engine mount collapse"
+  ],
+  "tags": [
+    "RM 35k-50k",
+    "Euro Executive",
+    "M271 Evo",
+    "Rear-Wheel Drive",
+    "Sedan"
+  ],
+  "variants": [
+    {
+      "name": "E250 CGI (2010-2011 Early)",
+      "engine": "1.8L Turbo M271.860 (204 PS)",
+      "transmission": "5-Speed 722.6 (5G-Tronic)",
+      "years": "2010-2011",
+      "recommendation": "RECOMMENDED",
+      "notes": "Simpler, tougher 5G-Tronic gearbox makes long-term upkeep cheaper than early 7-speed units."
+    },
+    {
+      "name": "E250 CGI (2011-2013 Update)",
+      "engine": "1.8L Turbo M271.860 (204 PS)",
+      "transmission": "7-Speed 722.9 (7G-Tronic Plus)",
+      "years": "2011-2013",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Better fuel economy and sharper shifts; verify ATF flushes every 60,000 km and conductor plate health."
+    },
+    {
+      "name": "E200 CGI (Detuned Base)",
+      "engine": "1.8L Turbo M271.860 (184 PS)",
+      "transmission": "5G-Tronic / 7G-Tronic",
+      "years": "2010-2013",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Shares the exact same M271 Evo timing risks as the E250 with less mid-range torque."
+    }
+  ],
+  "diagnosticThresholds": [
+    {
+      "mileageKm": "100,000 - 140,000 km",
+      "system": "Valvetrain",
+      "fault": "M271 Evo timing chain stretch & cam sprocket wear",
+      "obdCodes": "P0016, P0017",
+      "symptoms": "2-3 second metallic rattle on cold startup; rough idle or check-engine light.",
+      "repairCostRm": "RM 4,500 - RM 7,200",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "90,000 - 130,000 km",
+      "system": "Cooling & Lubrication",
+      "fault": "Oil filter housing & coolant pipe seepage",
+      "obdCodes": "None (visual leak)",
+      "symptoms": "Burnt oil smell after highway drives; slow coolant top-ups near alternator side.",
+      "repairCostRm": "RM 1,100 - RM 2,200",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "130,000 - 180,000 km",
+      "system": "Transmission",
+      "fault": "7G-Tronic conductor plate / turbine speed sensor",
+      "obdCodes": "P0717, P0718",
+      "symptoms": "Transmission stuck in limp-home gear until ignition restart.",
+      "repairCostRm": "RM 2,400 - RM 3,800",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "110,000 km+",
+      "system": "Chassis & Mounts",
+      "fault": "Engine/gearbox mounts & front lower arm bushings",
+      "obdCodes": "None",
+      "symptoms": "Cabin vibration at idle in D; dull knock over speed bumps.",
+      "repairCostRm": "RM 1,800 - RM 3,200",
+      "severity": "LOW"
+    }
+  ],
+  "ownerConsensus": {
+    "summary": "Independent Mercedes specialists and long-term Malaysian W212 owners consistently describe the chassis as one of Stuttgart's most durable modern cabins. Virtually all painful repair bills come from neglecting the M271 Evo timing kit or stretching gearbox oil intervals.",
+    "strengths": [
+      "Cabin plastics, leather, and sound insulation age noticeably better than contemporary rivals.",
+      "Strong aftermarket OEM parts support (Lemforder, Mahle, Pierburg) in Klang Valley, Penang, and JB.",
+      "1.8L displacement keeps annual Malaysian road tax very low (RM 278.50/year)."
+    ],
+    "weaknesses": [
+      "Cold-start timing chain rattle cannot be ignored; skipping replacement risks bent valves.",
+      "Used units from auctions often hide deferred oil cooler and transmission servicing."
+    ],
+    "mechanicQuote": "Once the M271 chain, cam adjusters, and oil cooler seals are done properly with OEM parts, a W212 E250 easily runs past 250,000 km without drama."
+  },
+  "ownershipCosts": [
+    {
+      "category": "Routine Servicing (Lubricants & Filters)",
+      "annualRm": "RM 1,400",
+      "tenYearRm": "RM 14,000",
+      "notes": "2x full-synthetic 229.5 oil services per year + ATF/plugs amortized."
+    },
+    {
+      "category": "Wear & Tear Reserve (Tires, Brakes, Mounts)",
+      "annualRm": "RM 2,100",
+      "tenYearRm": "RM 21,000",
+      "notes": "Includes staggered 17/18-inch tires, pads/rotors, battery, and suspension arms."
+    },
+    {
+      "category": "Preventive Mechanical Buffer",
+      "annualRm": "RM 1,000",
+      "tenYearRm": "RM 10,000",
+      "notes": "Set aside for timing kit refresh, coolant pipes, or alternator/water pump."
+    },
+    {
+      "category": "Road Tax & Comprehensive Insurance (est.)",
+      "annualRm": "RM 350 - RM 1,400",
+      "tenYearRm": "RM 3,500+",
+      "notes": "1,796 cc road tax is RM 278.50/year in Peninsular Malaysia."
+    }
+  ],
+  "rivals": [
+    {
+      "name": "BMW 520d / 523i (F10)",
+      "years": "2011-2014",
+      "priceRangeRm": "RM 36,000 - RM 55,000",
+      "comparison": "Sharper steering than the W212, but N20 timing guides and cooling plastics demand equal or higher upkeep."
+    },
+    {
+      "name": "Lexus GS250 / ES250",
+      "years": "2012-2015",
+      "priceRangeRm": "RM 52,000 - RM 75,000",
+      "comparison": "Noticeably higher mechanical reliability, though initial purchase price is RM 18,000+ steeper."
+    },
+    {
+      "name": "Honda Accord 2.4 (CP2 / CR2)",
+      "years": "2011-2015",
+      "priceRangeRm": "RM 28,000 - RM 46,000",
+      "comparison": "Lower parts bills and simpler naturally aspirated upkeep, trading away highway NVH and rear-drive poise."
+    }
+  ],
+  "ppiChecklist": [
+    {
+      "area": "Cold Start",
+      "item": "Start the engine completely cold with the bonnet open and listen closely for the first 5 seconds.",
+      "redFlag": "Distinct metallic slap or diesel-like clatter before oil pressure builds."
+    },
+    {
+      "area": "OBD-II Scan",
+      "item": "Read live cam timing adaptation and stored/pending fault history using a Mercedes-capable scanner.",
+      "redFlag": "Stored P0016/P0017 cam correlation codes or recently cleared monitors."
+    },
+    {
+      "area": "Engine Bay",
+      "item": "Inspect around the oil filter housing, cam magnet sensors, and turbo oil feed lines.",
+      "redFlag": "Oil wicking up cam magnet harnesses or wet oil/coolant sludge down the block."
+    },
+    {
+      "area": "Road Test",
+      "item": "Verify smooth 1-2-3 upshifts and manual paddle/tiptronic downshifts once warm.",
+      "redFlag": "Flare between gears, harsh downshift thump, or limp mode lockout."
+    }
+  ],
+  "publishedAt": "2026-12-19",
+  "sampleGuide": true
+}

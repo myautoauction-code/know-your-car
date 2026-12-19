@@ -1,0 +1,36 @@
+---
+import adsConfig from "../config/ads.config.json";
+
+interface Props {
+  slotKey: "homeLeaderboard" | "carInArticle" | "carDesktopSidebar";
+}
+
+const { slotKey } = Astro.props;
+const slot = adsConfig.slots[slotKey];
+const showSlot = Boolean(adsConfig.adsEnabled && slot?.enabled);
+
+const wrapperClasses =
+  slotKey === "homeLeaderboard"
+    ? "w-full flex flex-col items-center my-6"
+    : slotKey === "carInArticle"
+      ? "w-full flex flex-col items-center my-8"
+      : "hidden lg:flex flex-col items-center";
+
+const boxClasses =
+  slotKey === "homeLeaderboard"
+    ? "w-[320px] min-h-[50px] md:w-[728px] md:min-h-[90px] bg-[#FFFFFF] border border-[#E2E8F0] flex items-center justify-center"
+    : slotKey === "carInArticle"
+      ? "w-[320px] min-h-[100px] md:w-[728px] md:min-h-[90px] bg-[#FFFFFF] border border-[#E2E8F0] flex items-center justify-center"
+      : "w-[300px] min-h-[250px] bg-[#FFFFFF] border border-[#E2E8F0] flex items-center justify-center";
+---
+
+{showSlot && (
+  <aside class={wrapperClasses} aria-label="Advertisement">
+    <span class="text-[11px] font-mono uppercase tracking-widest text-[#475569] mb-1.5 text-center">
+      {adsConfig.labelText || "ADVERTISEMENT"}
+    </span>
+    <div class={boxClasses} data-ad-slot={slotKey} data-ad-provider={adsConfig.provider}>
+      <span class="text-xs font-mono text-[#475569]">Reserved Slot ({slot.desktop.width}x{slot.desktop.height})</span>
+    </div>
+  </aside>
+)}

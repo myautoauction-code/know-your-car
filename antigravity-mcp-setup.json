@@ -1,0 +1,69 @@
+{
+  "_instructions": {
+    "overview": "Use this file to connect Antigravity to your Google Drive, GitHub, Cloudflare, Playwright browser testing, and PDF-to-Markdown tools.",
+    "prerequisites": "Requires Node.js (for 'npx' used by Playwright) and Python with 'uv' (for 'uvx' used by the optional local Google Drive and MarkItDown entries). GitHub and Cloudflare use remote HTTPS URLs and need zero local runtime installs.",
+    "how_to_install": [
+      "1. Open your Antigravity MCP config file at ~/.gemini/config/mcp_config.json (on Windows: C:\\Users\\<YourName>\\.gemini\\config\\mcp_config.json).",
+      "2. Copy ONLY the 'mcpServers' object from this file and paste/merge its entries into your mcp_config.json (if the file is brand new, wrap it inside { \"mcpServers\": { ... } }).",
+      "3. Replace every placeholder starting with YOUR_ (YOUR_GOOGLE_OAUTH_CLIENT_ID, YOUR_GOOGLE_OAUTH_CLIENT_SECRET, and YOUR_GITHUB_PAT — use a GitHub Fine-Grained PAT scoped strictly to your single website repository with Contents: Read & write and Metadata: Read-only permissions) with your real credentials.",
+      "4. NEVER commit your real tokens or ~/.gemini/config/mcp_config.json to GitHub or any public folder.",
+      "5. Restart Antigravity so the new MCP servers load.",
+      "6. Tip: If you want zero local Python/uvx setup for Google Drive, Antigravity already includes a built-in Google Drive (gdrive) plugin that you can use directly instead of the 'google-drive' stdio entry below."
+    ]
+  },
+  "mcpServers": {
+    "google-drive": {
+      "command": "uvx",
+      "args": [
+        "workspace-mcp",
+        "--tools",
+        "drive",
+        "--read-only"
+      ],
+      "env": {
+        "GOOGLE_OAUTH_CLIENT_ID": "YOUR_GOOGLE_OAUTH_CLIENT_ID",
+        "GOOGLE_OAUTH_CLIENT_SECRET": "YOUR_GOOGLE_OAUTH_CLIENT_SECRET"
+      }
+    },
+    "github": {
+      "url": "https://api.githubcopilot.com/mcp/",
+      "headers": {
+        "Authorization": "Bearer YOUR_GITHUB_PAT"
+      }
+    },
+    "cloudflare": {
+      "url": "https://mcp.cloudflare.com/mcp"
+    },
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@latest"
+      ]
+    },
+    "markitdown": {
+      "command": "uvx",
+      "args": [
+        "markitdown-mcp"
+      ]
+    }
+  },
+  "_skills": {
+    "description": "Optional design and platform skills you can install during the Know Your Car build phase.",
+    "commands": [
+      "npx skills add nextlevelbuilder/ui-ux-pro-max-skill",
+      "npx skills add Leonxlnx/taste-skill",
+      "npx skills add pbakaus/impeccable",
+      "npx skills add anthropics/skills",
+      "npx skills add miqdadbadjuber/anti-slop",
+      "npx skills add cloudflare/skills"
+    ]
+  },
+  "_notes": {
+    "markitdown": "Uses 'markitdown-mcp', which is the official Microsoft PyPI package name, replacing the old/unofficial 'trsdn-markitdown-mcp' reference.",
+    "github_endpoint": "Uses GitHub's official remote Streamable HTTP MCP endpoint 'https://api.githubcopilot.com/mcp/' instead of '/insiders'.",
+    "url_vs_serverUrl": "Antigravity's current schema uses 'url' for Streamable HTTP MCP servers; 'serverUrl' is still accepted as a legacy alias if you have older entries.",
+    "playwright_alternative": "Uses Microsoft's official '@playwright/mcp@latest'. If you ever need an alternative community server, 'executeautomation/mcp-playwright' (@executeautomation/playwright-mcp-server) is also available.",
+    "supply_chain_and_pinning": "Review third-party '_skills' repositories before running any install command. For strict reproducibility and supply-chain safety, you can optionally pin exact package versions in 'mcpServers' (for example '@playwright/mcp@<version>', 'workspace-mcp==<version>', and 'markitdown-mcp==<version>')."
+  }
+}
