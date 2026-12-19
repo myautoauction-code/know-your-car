@@ -1,0 +1,242 @@
+{
+  "make": "Mercedes-Benz",
+  "model": "E250",
+  "chassisCode": "W212",
+  "year": "2009-2013",
+  "segment": "Euro Executive Sedan",
+  "verdict": "INSPECT",
+  "verdictSummary": "Buying a 14-year-old W212 E250 delivers genuine E-Class cabin quietness and 204 PS highway pace for the price of a used Perodua Bezza. However, mechanical upkeep remains anchored to a RM 400,000 German sedan, and a documented specialist history separates a rewarding daily driver from a RM 10,000+ catch-up bill.",
+  "targetMileageKm": "135,000-140,000 km",
+  "marketPriceRangeRm": "RM 23,800 - RM 49,800",
+  "tenYearCostRm": "RM 3,000 - RM 5,000/year ongoing",
+  "summary": "The 2012 Mercedes-Benz E250 CGI (W212) features the 1.8L M271 Evo turbo engine and 7G-Tronic Plus transmission, offering refined executive motoring. It suits buyers seeking premium highway comfort on a budget, provided they maintain a robust repair reserve.",
+  "topFaults": [
+    "M271 Evo Timing Chain & Cam Adjuster Wear",
+    "Cam Magnet Oil Wicking into Wiring Loom & ECU",
+    "DI Carbon Buildup, Split Boost Hoses & Injector Failures",
+    "Thermostat & Water Pump Plastic Housing Cracks",
+    "722.9 Conductor Plate & Torque Converter Shudder",
+    "ESL / ELV Steering Lock Failure"
+  ],
+  "tags": [
+    "Luxury Sedan",
+    "German",
+    "M271",
+    "Turbocharged",
+    "RWD",
+    "W212",
+    "Used Car Guide"
+  ],
+  "variants": [
+    {
+      "name": "E200 CGI Elegance",
+      "engine": "1.8L Turbo I4 (M271.860), 184 PS / 270 Nm",
+      "transmission": "5G-Tronic (2009-11) -> 7G-Tronic Plus (2011-12)",
+      "years": "2009-2013",
+      "recommendation": "ACCEPTABLE",
+      "notes": "CKD Pekan / early CBU; comfort suspension"
+    },
+    {
+      "name": "E250 CGI Avantgarde",
+      "engine": "1.8L Turbo I4 (M271.860), 204 PS / 310 Nm",
+      "transmission": "5G-Tronic (2009-11) -> 7G-Tronic Plus (2011-12)",
+      "years": "2009-2013",
+      "recommendation": "RECOMMENDED",
+      "notes": "Official MBM flagship 4-cyl sedan (~RM 410k OTR w/ ins.)"
+    },
+    {
+      "name": "E250 CGI AMG Sport",
+      "engine": "1.8L Turbo I4 (M271.860), 204 PS / 310 Nm",
+      "transmission": "7G-Tronic Plus (722.9) w/ paddles",
+      "years": "2009-2013",
+      "recommendation": "RECOMMENDED",
+      "notes": "Grey-Import (Recond); predominantly UK/Japan CBU; AMG bodykit, pano roof, sports suspension"
+    },
+    {
+      "name": "E300 Avantgarde",
+      "engine": "3.0L V6 (M272, 231 PS) / 3.5L V6 (M276, 252 PS)",
+      "transmission": "7G-Tronic / 7G-Tronic Plus",
+      "years": "2009-2013",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Higher RM 2,130+ road tax bracket; smoother V6"
+    },
+    {
+      "name": "E63 AMG",
+      "engine": "6.2L V8 (525 PS) / 5.5L Biturbo V8",
+      "transmission": "AMG SPEEDSHIFT MCT 7-spd",
+      "years": "2009-2013",
+      "recommendation": "AVOID",
+      "notes": "CBU Germany; specialist collector/track tier"
+    }
+  ],
+  "diagnosticThresholds": [
+    {
+      "mileageKm": "50,000-160,000 km",
+      "system": "M271 Evo Timing Chain & Cam Adjusters",
+      "fault": "Chain stretch & phaser wear causing cold-start metallic rattle and risk of skipped teeth",
+      "obdCodes": "P0016, P0017, P0011, P0340",
+      "symptoms": "2-8 sec cold-start metallic rattle; risk of bent valves",
+      "repairCostRm": "RM 1,935-2,455+ (parts) / RM 8,300-9,000 (used engine swap)",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "90,000-150,000 km",
+      "system": "Cam Magnets (Y49/1, Y49/2)",
+      "fault": "Oil wicking up wiring loom into ECU and O2 sensors",
+      "obdCodes": "N/A",
+      "symptoms": "Oil contamination in harness connectors and ECU",
+      "repairCostRm": "RM 271-050-27-33 (oil-stopper pigtails)",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "80,000-140,000 km",
+      "system": "DI Carbon, Boost Hoses & Injectors",
+      "fault": "Carbon buildup, split rubber boost/PCV hoses, failing direct injectors",
+      "obdCodes": "P0299, P0201-P0204",
+      "symptoms": "Rough idle, power loss, split rubber boost/PCV hoses",
+      "repairCostRm": "RM 2,856/set of 4 (parts) / ~RM 250+ (hose)",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "100,000-160,000 km",
+      "system": "Thermostat & Water Pump",
+      "fault": "Plastic housing cracks and cooling efficiency degradation",
+      "obdCodes": "N/A",
+      "symptoms": "Slow warm-up or overheating in traffic",
+      "repairCostRm": "RM 380-700 (thermostat housing) / ~RM 2,500 (full water pump & cooling refresh)",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "120,000-180,000 km",
+      "system": "722.9 Conductor Plate & TC",
+      "fault": "Conductor plate electronic failure and torque converter shudder",
+      "obdCodes": "0717, 0718, 2201, 0722, 2783",
+      "symptoms": "Limp mode, harsh 1-2 / 2-3 shifts, torque converter shudder",
+      "repairCostRm": "RM 395 + fluid (parts) / RM 5,000-6,000 (rebuild)",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "100,000-160,000 km",
+      "system": "ESL / ELV Steering Lock (FBS3)",
+      "fault": "Steering lock motor failure preventing key recognition and cranking",
+      "obdCodes": "N/A",
+      "symptoms": "Key turns but wheel stays locked & car will not crank",
+      "repairCostRm": "RM 800+ (+ removal labour)",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "100,000-150,000 km",
+      "system": "Rear Subframe & Mounts",
+      "fault": "Worn hydraulic engine/gearbox mounts and subframe corrosion on UK imports",
+      "obdCodes": "N/A",
+      "symptoms": "Cabin vibration at D-idle; rust risk on UK-salt recond imports",
+      "repairCostRm": "RM 1,750 (mounts installed)",
+      "severity": "MEDIUM"
+    }
+  ],
+  "ownerConsensus": {
+    "summary": "Malaysian owners and independent specialists praise the W212 E250 for its robust structural integrity, effortless highway cruising, and spacious 540-litre boot, but warn strictly against deferred maintenance and authorised service centre sticker shock.",
+    "strengths": [
+      "Hardy body shell and robust chassis avoiding air-suspension headaches",
+      "Generous rear legroom and large 540-litre boot",
+      "Abundant OES German parts ecosystem in Klang Valley with 30-50% savings over SC"
+    ],
+    "weaknesses": [
+      "Cold-start timing chain rattle requiring expensive phaser or engine replacement",
+      "Klang Valley heat accelerating rubber, hose, and electrical wiring degradation",
+      "High authorised service center labor and parts pricing"
+    ],
+    "mechanicQuote": "Once an M271 Evo develops a cold-start rattle from worn cam adjusters and guides, partial repairs often disappoint; many local workshops recommend swapping in a verified low-mileage Japan/Singapore used M271.860 engine instead."
+  },
+  "ownershipCosts": [
+    {
+      "category": "Fuel (15,000 km/yr @ 9.8 L/100km)",
+      "annualRm": "RM 2,925 - RM 5,439",
+      "tenYearRm": "RM 29,250 - RM 54,390",
+      "notes": "Depending on Budi95 subsidy tier vs unsubsidised RON 95 or RON 97"
+    },
+    {
+      "category": "Road Tax",
+      "annualRm": "RM 278.40",
+      "tenYearRm": "RM 2,784",
+      "notes": "Peninsular Malaysia private individual rate for 1,796 cc displacement"
+    },
+    {
+      "category": "Comprehensive Insurance & Special Perils",
+      "annualRm": "RM 1,150+",
+      "tenYearRm": "RM 11,500+",
+      "notes": "Includes agreed value, waiver of betterment, and flood coverage"
+    },
+    {
+      "category": "Annual Maintenance Reserve",
+      "annualRm": "RM 3,500",
+      "tenYearRm": "RM 35,000",
+      "notes": "Covers routine servicing, wear-and-tear items, and periodic repairs"
+    }
+  ],
+  "rivals": [
+    {
+      "name": "BMW 520i (F10)",
+      "years": "2012-2014",
+      "priceRangeRm": "RM 22,800 - RM 38,800",
+      "comparison": "Sharper steering and 8AT transmission, but carries similar or higher N20 timing chain and cooling system repair exposure."
+    },
+    {
+      "name": "Audi A6 2.0 TFSI (C7)",
+      "years": "2012-2015",
+      "priceRangeRm": "RM 33,690 - RM 375,000 (New price reference)",
+      "comparison": "Features a modern cabin, but suffers from FWD dynamics and CVT heat-exchanger wear past 150k km."
+    },
+    {
+      "name": "Lexus GS 250 (L10)",
+      "years": "2012-2015",
+      "priceRangeRm": "RM 366,200 (New price reference)",
+      "comparison": "Offers superior naturally aspirated V6 reliability, but delivers less torque, higher fuel consumption, and a higher RM 879 road tax."
+    },
+    {
+      "name": "Volvo S80 2.0 T5",
+      "years": "2012-2015",
+      "priceRangeRm": "RM 268,000 - RM 295,000 (New price reference)",
+      "comparison": "Strong power and value when new, but smaller boot and wet-DCT solenoid wear issues."
+    }
+  ],
+  "ppiChecklist": [
+    {
+      "area": "Documentation & VIN",
+      "item": "Build Year & Spec Verification",
+      "redFlag": "Mismatched build year, unverified import origin, or incomplete Takata airbag recall status."
+    },
+    {
+      "area": "Engine / Cold Start",
+      "item": "Camshaft Adjusters & Chain Rattle",
+      "redFlag": "2 to 8 second metallic chain rattle upon a dead-cold start indicating worn phasers or stretched chain."
+    },
+    {
+      "area": "Diagnostics (OBD/Xentry)",
+      "item": "Cam Advance Offset & Fuel Trims",
+      "redFlag": "Cam advance offset >5° at idle, fuel trims outside ±5-10%, or stored transmission speed-sensor codes (0717/0718/2201/2783)."
+    },
+    {
+      "area": "Electrical & Wiring",
+      "item": "Cam Magnets & Harness Inspection",
+      "redFlag": "Oil wicking found inside the camshaft solenoid electrical connectors."
+    },
+    {
+      "area": "Undercarriage & Structure",
+      "item": "Subframe, Mounts & Cooling Hoses",
+      "redFlag": "Collapsed hydraulic engine mounts, perished coolant hoses, or heavy rust on UK-import rear subframes."
+    },
+    {
+      "area": "Interior & Body",
+      "item": "Flood Signs & Steering Lock",
+      "redFlag": "Silt or watermarks under boot carpets, or sluggish steering lock unlock motor sound."
+    }
+  ],
+  "slug": "2012-mercedes-benz-e250-w212-know-your-car-guide-my",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases/download/guides-archive/2012-mercedes-benz-e250-w212-know-your-car-guide-my.pdf",
+  "driveFileId": "1AiYJvX4DCmigdrMHCuw4_gyfJas39cRk",
+  "safeFilename": "2012-mercedes-benz-e250-w212-know-your-car-guide-my.pdf",
+  "pdfFileSizeBytes": 2873798,
+  "publishedAt": "2026-12-19",
+  "sampleGuide": false
+}
