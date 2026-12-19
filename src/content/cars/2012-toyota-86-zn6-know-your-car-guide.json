@@ -1,0 +1,171 @@
+{
+  "make": "Toyota",
+  "model": "86",
+  "chassisCode": "ZN6",
+  "year": "2012",
+  "segment": "Compact Rear-Wheel-Drive Sports Coupe",
+  "verdict": "INSPECT",
+  "verdictSummary": "The 2012 Toyota 86 is a pure analogue rear-drive sports coupe offering engaging handling, but 14-year-old wear items, high-mileage neglect, and potential valve-spring recall assembly risks require thorough pre-purchase inspection. Because its asking prices overlap with newer 2018 facelift units, buyers must verify mechanical condition and recall history meticulously.",
+  "targetMileageKm": "90,000–94,000 km",
+  "marketPriceRangeRm": "RM 69,800 – RM 88,800",
+  "tenYearCostRm": "RM 12,460 / yr",
+  "summary": "A 2012 Toyota 86 is a dedicated enthusiast purchase offering tactile steering and low-slung RWD balance, though it lacks modern tech and requires cash or personal loan financing.",
+  "topFaults": [
+    "2012-2013 FA20 valve spring recall (J02/WTY-84) fracture risk and post-recall RTV silicone oil pickup clogging",
+    "Early throw-out bearing (TOB) failure, squealing, and seizure on the manual gearbox snout cover",
+    "Oil seepage from cam plate, timing cover, and valve-cover gaskets",
+    "Stiffened control-arm rubber bushings and worn EPS steering column damper rattle",
+    "High-pressure fuel pump (HPFP) high-load fuel-cut, lean stumbles, and harmless cricket chirps"
+  ],
+  "tags": [
+    "sportscoupe",
+    "manual",
+    "fa20",
+    "boxer",
+    "rwd",
+    "zenki",
+    "naturally aspirated"
+  ],
+  "variants": [
+    {
+      "name": "UMWT 2.0 (M) Official CBU Japan",
+      "engine": "2.0L NA Boxer-4 (FA20)",
+      "transmission": "6-spd manual (TL70 / Aisin AZ6)",
+      "years": "2012",
+      "recommendation": "RECOMMENDED",
+      "notes": "Official Malaysian CBU release featuring Torsen LSD, Bi-Xenon lamps, and 7 airbags."
+    },
+    {
+      "name": "UMWT 2.0 (A) Official CBU Japan",
+      "engine": "2.0L NA Boxer-4 (FA20)",
+      "transmission": "6-spd auto (Aisin A960E) with paddles",
+      "years": "2012",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Mechanically identical to manual variant but slightly slower (8.2s vs 7.6s 0-100 km/h)."
+    },
+    {
+      "name": "JDM Recond Specs (RC / G / GT / GT Ltd)",
+      "engine": "2.0L NA Boxer-4 (FA20)",
+      "transmission": "6MT or 6AT",
+      "years": "2012",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Grey-import channel; lower grades can lack keyless entry, foglamps, or Torsen LSD. Verify hardware and mileage."
+    }
+  ],
+  "diagnosticThresholds": [
+    {
+      "mileageKm": "90,000–94,000 km",
+      "system": "FA20 Short Block & Rod Bearings",
+      "fault": "Rod-bearing oil starvation from post-recall RTV debris, low oil, or heat-thinned 0W-20",
+      "obdCodes": "Mechanical gauge / external sensor only",
+      "symptoms": "Hot idle pressure ~11-20 psi; 2.5-3k rpm ~50-60 psi",
+      "repairCostRm": "RM 13,900 (Bare Engine parts only)",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "90,000–94,000 km",
+      "system": "Timing Chain & VVT Cam Gears",
+      "fault": "Cam/crank correlation drift, OCV solenoid stickiness, early ECM logic faults",
+      "obdCodes": "P0016, P0017, P0018, P0019",
+      "symptoms": "Check engine light, erratic cam timing tracking",
+      "repairCostRm": "Variable inspection",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "90,000–94,000 km",
+      "system": "TL70 (AZ6) Manual Clutch & TOB",
+      "fault": "Factory throw-out bearing grease breaks down, squeals, and seizes on snout cover",
+      "obdCodes": "None",
+      "symptoms": "Pedal-depressed whine or chirp, crunchy 2nd-gear cold shifts",
+      "repairCostRm": "RM 2,500 (Parts only)",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "90,000–94,000 km",
+      "system": "HPFP & Direct Injection Seals",
+      "fault": "Circuit fault, high-load fuel-cut, or lean stumble",
+      "obdCodes": "P1235",
+      "symptoms": "Cricket chirp, high-load lean stumble",
+      "repairCostRm": "Variable",
+      "severity": "LOW"
+    }
+  ],
+  "ownerConsensus": {
+    "summary": "Owners agree that the ZN6 is mechanically durable when given disciplined 5,000-8,000 km synthetic oil intervals and proper warm-ups, but warn against neglected maintenance, incorrect gear oil, and unverified odometer rollbacks on recond units.",
+    "strengths": [
+      "Tactile steering and predictable rear-wheel-drive balance",
+      "Strong Japanese aftermarket support and modification availability",
+      "Low annual road tax of RM 379"
+    ],
+    "weaknesses": [
+      "Mid-range torque dip between 3,000 and 4,800 rpm",
+      "Stiff ride quality and tiring clutch in heavy urban traffic jams",
+      "Early model throw-out bearing and valve-recall RTV risks"
+    ],
+    "mechanicQuote": "Longevity is maintenance-driven, not fragile: unboosted, stock FA20 engines with strict synthetic oil changes and proper warm-up routinely pass 175,000 km."
+  },
+  "ownershipCosts": [
+    {
+      "category": "Routine EO + Filter Service",
+      "annualRm": "RM 1,785",
+      "tenYearRm": "RM 17,850",
+      "notes": "Based on 3 services per year using 5W-40 or 0W-20"
+    },
+    {
+      "category": "Road Tax & Insurance",
+      "annualRm": "RM 1,910",
+      "tenYearRm": "RM 19,100",
+      "notes": "RM 379 road tax + est. comprehensive insurance with 55% NCD"
+    },
+    {
+      "category": "Wear & Repair Reserve",
+      "annualRm": "RM 5,000",
+      "tenYearRm": "RM 50,000",
+      "notes": "Lower-bound annual maintenance buffer for wear items"
+    }
+  ],
+  "rivals": [
+    {
+      "name": "Subaru BRZ ZC6",
+      "years": "2016",
+      "priceRangeRm": "RM 79,8k–95.0k",
+      "comparison": "Strongest direct swap: 4 years newer, avoids 2012-13 valve spring recall era, though manual stock is scarce."
+    },
+    {
+      "name": "VW Golf GTI Mk7",
+      "years": "2017",
+      "priceRangeRm": "RM 79,8k–85.0k",
+      "comparison": "Faster, larger boot, and 5 years newer, but loses RWD balance and introduces DSG/water pump maintenance risks."
+    },
+    {
+      "name": "BMW 320i G20",
+      "years": "2020–2021",
+      "priceRangeRm": "RM 83,8k–105k",
+      "comparison": "RWD and 8-9 years newer with advanced ADAS, but lacks manual option and carries high out-of-warranty continental upkeep."
+    }
+  ],
+  "ppiChecklist": [
+    {
+      "area": "Engine Bay",
+      "item": "Recall & Oil Starvation Check",
+      "redFlag": "Unverified valve spring recall status, metallic glitter in engine oil, or low compression."
+    },
+    {
+      "area": "Transmission",
+      "item": "Clutch & Gearbox Operation",
+      "redFlag": "Throw-out bearing whine/chirp, crunchy 1st-to-2nd cold shift, or heavy aftermarket clutch pedal."
+    },
+    {
+      "area": "Chassis & Body",
+      "item": "Paint & Structural Integrity",
+      "redFlag": "Inconsistent paint thickness, repaired chassis rails, flood silt in boot wells, or rolled-back recond mileage."
+    }
+  ],
+  "slug": "2012-toyota-86-zn6-know-your-car-guide",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases/download/guides-archive/2012-toyota-86-zn6-know-your-car-guide.pdf",
+  "driveFileId": "1BrU-XUKgtfLjfqVQvuW8NEGZ18ejc8Jt",
+  "safeFilename": "2012-toyota-86-zn6-know-your-car-guide.pdf",
+  "pdfFileSizeBytes": 2879670,
+  "publishedAt": "2026-12-19",
+  "sampleGuide": false
+}
