@@ -10,20 +10,20 @@ const quickChips = ["W212", "Euro Executive", "M271 Evo", "2010-2013"];
 ---
 
 <BaseLayout title="Know Your Car" canonicalPath="/">
-  <section class="bg-[#161E29] text-[#FFFFFF] border-b border-[#334155]">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
+  <section class="brochure-hero">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-16 md:py-20">
       <div class="max-w-3xl">
-        <p class="font-mono text-xs uppercase tracking-widest text-[#E2E8F0] mb-3">
-          Independent Used-Car Cheat Sheets &bull; @my.auto.auction
+        <p class="font-mono text-xs uppercase tracking-widest accent-kicker font-semibold mb-3">
+          Malaysian Car Enthusiast Information Hub &bull; @my.auto.auction
         </p>
-        <h1 class="font-display text-4xl sm:text-5xl md:text-6xl font-extrabold uppercase tracking-tight leading-[1.03] text-[#FFFFFF] mb-4">
-          Know What Breaks Before You Bid or Buy.
+        <h1 class="text-4xl sm:text-5xl md:text-6xl font-black tracking-tight leading-[1.06] text-[#FFFFFF] mb-4">
+          Real Used-Car Facts Before You Fall in Love With One.
         </h1>
         <p class="text-base sm:text-lg text-[#E2E8F0] leading-relaxed mb-7">
-          Plain-English used-car dossiers built from owner consensus and workshop fault patterns. Mileage thresholds, OBD-II codes, real RM repair ranges, and printable yard checklists — with zero dealer bias or affiliate links.
+          Built by a Malaysian car enthusiast for fellow Malaysian car enthusiasts. Straight-talking buyer guides covering common faults, real RM ownership costs, period rivals, and lot-inspection checklists — zero dealer hype, zero affiliate links.
         </p>
 
-        <div class="bg-[#FFFFFF] text-[#161E29] p-2 rounded border border-[#E2E8F0] shadow-sm">
+        <div class="brochure-card p-2.5 sm:p-3 rounded-lg">
           <form action="/directory" method="get" class="flex flex-col sm:flex-row gap-2" role="search" aria-label="Search car guides">
             <label for="home-search-input" class="sr-only">Search by Make, Model, Chassis Code, or Year</label>
             <input
@@ -32,24 +32,24 @@ const quickChips = ["W212", "Euro Executive", "M271 Evo", "2010-2013"];
               type="search"
               autocomplete="off"
               placeholder="Search make, model, chassis code (e.g. W212), or year..."
-              class="flex-1 px-3.5 py-2.5 text-sm sm:text-base text-[#161E29] placeholder:text-[#475569] bg-[#FFFFFF] border border-[#E2E8F0] focus:border-[#161E29] focus:outline-none rounded-sm"
+              class="brochure-input flex-1 px-4 py-3 text-sm sm:text-base rounded min-h-[46px]"
             />
             <button
               type="submit"
-              class="px-5 py-2.5 bg-[#991B1B] hover:bg-[#7F1D1D] text-[#FFFFFF] font-display font-bold uppercase tracking-wider text-base rounded-sm transition-colors cursor-pointer"
+              class="accent-btn px-6 py-3 font-bold uppercase tracking-wider text-sm rounded cursor-pointer min-h-[46px] shrink-0"
             >
               Search Guides
             </button>
           </form>
-          <div id="home-search-results" class="hidden mt-2 border-t border-[#E2E8F0] pt-2 px-1" aria-live="polite"></div>
+          <div id="home-search-results" class="hidden mt-2 border-t border-white/12 pt-2 px-1" aria-live="polite"></div>
         </div>
 
         <div class="mt-4 flex flex-wrap items-center gap-2">
-          <span class="text-xs font-mono uppercase tracking-wider text-[#E2E8F0]">Quick Filters:</span>
+          <span class="text-xs font-mono uppercase tracking-wider text-[#CBD5E1]">Quick Jump:</span>
           {quickChips.map((chip) => (
             <a
               href={`/directory?q=${encodeURIComponent(chip)}`}
-              class="text-xs font-mono px-2.5 py-1 rounded-sm bg-[#1E293B] hover:bg-[#334155] text-[#FFFFFF] border border-[#475569] transition-colors"
+              class="text-xs font-mono px-3 py-1.5 rounded bg-white/10 hover:bg-white/20 text-[#FFFFFF] border border-white/15 transition-colors"
             >
               {chip}
             </a>
@@ -63,80 +63,82 @@ const quickChips = ["W212", "Euro Executive", "M271 Evo", "2010-2013"];
     <AdSlot slotKey="homeLeaderboard" />
   </div>
 
-  <section class="max-w-6xl mx-auto px-4 sm:px-6 py-12" aria-labelledby="latest-guides-heading">
-    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-[#E2E8F0] pb-4 mb-8">
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-14" aria-labelledby="latest-guides-heading">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-white/12 pb-4 mb-7">
       <div>
-        <p class="font-mono text-xs uppercase tracking-widest text-[#991B1B] font-semibold mb-1">
-          Workshop Bulletins
+        <p class="font-mono text-xs uppercase tracking-widest accent-kicker font-semibold mb-1">
+          Enthusiast Buyer Guides
         </p>
-        <h2 id="latest-guides-heading" class="font-display text-3xl sm:text-4xl font-extrabold uppercase text-[#161E29]">
-          Latest Car Buyer's Guides
+        <h2 id="latest-guides-heading" class="text-2xl sm:text-4xl font-black tracking-tight text-[#FFFFFF]">
+          Latest Car Guides
         </h2>
       </div>
-      <a href="/directory" class="text-sm font-bold text-[#991B1B] hover:underline underline-offset-4">
-        Browse Full Directory ({guides.length}) &rarr;
+      <a href="/directory" class="accent-link text-sm font-bold min-h-[36px] inline-flex items-center">
+        Browse All Guides ({guides.length}) &rarr;
       </a>
     </div>
 
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
       {latestGuides.map((guide) => (
         <CarCard guide={guide} />
       ))}
     </div>
   </section>
 
-  <section class="bg-[#161E29] text-[#FFFFFF] border-y border-[#334155]">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-10">
+    <div class="brochure-surface rounded-xl p-6 sm:p-10">
       <div class="max-w-2xl mb-8">
-        <p class="font-mono text-xs uppercase tracking-widest text-[#E2E8F0] mb-1">How Every Dossier Is Built</p>
-        <h2 class="font-display text-3xl font-extrabold uppercase text-[#FFFFFF]">
-          Built Like a Service Bulletin, Not a Sales Brochure
+        <p class="font-mono text-xs uppercase tracking-widest accent-kicker font-semibold mb-1.5">
+          Why This Hub Exists
+        </p>
+        <h2 class="text-2xl sm:text-3xl font-black tracking-tight text-[#FFFFFF]">
+          Written Like One Car Friend Helping Another
         </h2>
       </div>
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-        <div class="border border-[#334155] rounded p-5">
-          <span class="font-mono text-xs font-semibold text-[#E2E8F0] block mb-2">01 / HIGH-MILEAGE FOCUS</span>
-          <h3 class="font-display text-xl font-bold text-[#FFFFFF] mb-2">Past Warranty Reality</h3>
-          <p class="text-sm text-[#E2E8F0] leading-relaxed">
-            New-car road tests miss what fails at 120,000 km. We index failures by mileage bracket and real OBD-II fault codes.
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6">
+        <div class="brochure-card rounded-lg p-5">
+          <span class="accent-badge font-mono text-xs font-bold inline-flex items-center justify-center w-8 h-8 rounded mb-3">01</span>
+          <h3 class="text-lg font-extrabold text-[#FFFFFF] mb-2">Real High-Mileage Truth</h3>
+          <p class="text-sm text-[#CBD5E1] leading-relaxed">
+            New-car reviews skip what breaks past 120,000 kilometres. We collect real owner patterns so you know what to listen and look for.
           </p>
         </div>
-        <div class="border border-[#334155] rounded p-5">
-          <span class="font-mono text-xs font-semibold text-[#E2E8F0] block mb-2">02 / RM COST TRANSPARENCY</span>
-          <h3 class="font-display text-xl font-bold text-[#FFFFFF] mb-2">Real Workshop Budgets</h3>
-          <p class="text-sm text-[#E2E8F0] leading-relaxed">
-            Every guide separates routine servicing from major preventive repairs so auction and private buyers know the true 10-year bill.
+        <div class="brochure-card rounded-lg p-5">
+          <span class="accent-badge font-mono text-xs font-bold inline-flex items-center justify-center w-8 h-8 rounded mb-3">02</span>
+          <h3 class="text-lg font-extrabold text-[#FFFFFF] mb-2">Malaysian Ringgit Context</h3>
+          <p class="text-sm text-[#CBD5E1] leading-relaxed">
+            From road tax tiers to realistic RM maintenance reserves and same-price used rivals on Mudah.my and Carlist.my.
           </p>
         </div>
-        <div class="border border-[#334155] rounded p-5">
-          <span class="font-mono text-xs font-semibold text-[#E2E8F0] block mb-2">03 / ZERO AFFILIATE BIAS</span>
-          <h3 class="font-display text-xl font-bold text-[#FFFFFF] mb-2">No Paid Referrals</h3>
-          <p class="text-sm text-[#E2E8F0] leading-relaxed">
-            Zero sponsored mechanic links, zero dealer commissions, and zero parts kickbacks — just plain facts before you hand over a deposit.
+        <div class="brochure-card rounded-lg p-5">
+          <span class="accent-badge font-mono text-xs font-bold inline-flex items-center justify-center w-8 h-8 rounded mb-3">03</span>
+          <h3 class="text-lg font-extrabold text-[#FFFFFF] mb-2">Zero Sales Agenda</h3>
+          <p class="text-sm text-[#CBD5E1] leading-relaxed">
+            No affiliate links, no paid workshop referrals, and no dealer sponsorships — just honest research for enthusiasts.
           </p>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="max-w-6xl mx-auto px-4 sm:px-6 pt-12" aria-labelledby="tiktok-spotlight-heading">
-    <div class="bg-[#FFFFFF] border border-[#E2E8F0] rounded p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 pt-8 sm:pt-12" aria-labelledby="tiktok-spotlight-heading">
+    <div class="brochure-card accent-border-left rounded-lg p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
       <div class="max-w-2xl">
-        <p class="font-mono text-xs uppercase tracking-widest text-[#991B1B] font-semibold mb-1">
-          Companion Video &amp; Carousel Feed
+        <p class="font-mono text-xs uppercase tracking-widest accent-kicker font-semibold mb-1">
+          Daily Car &amp; Auction Breakdowns
         </p>
-        <h2 id="tiktok-spotlight-heading" class="font-display text-3xl font-extrabold uppercase text-[#161E29] mb-2">
-          Watch Quick Yard Checks on @my.auto.auction
+        <h2 id="tiktok-spotlight-heading" class="text-2xl sm:text-3xl font-black tracking-tight text-[#FFFFFF] mb-2">
+          Catch Quick Guides on @my.auto.auction
         </h2>
-        <p class="text-sm text-[#475569] leading-relaxed">
-          Every published dossier pairs with fast Photo Mode carousels and auction walkarounds on TikTok so you can spot timing-chain rattles, flood clues, and gearbox red flags in under 60 seconds.
+        <p class="text-sm text-[#CBD5E1] leading-relaxed">
+          Swipeable 13-slide TikTok carousels, Malaysian auction picks, and straight-talking ownership math posted weekly for fellow enthusiasts.
         </p>
       </div>
       <a
         href="https://www.tiktok.com/@my.auto.auction"
         target="_blank"
         rel="noopener noreferrer"
-        class="inline-flex items-center gap-2 px-5 py-3 bg-[#991B1B] hover:bg-[#7F1D1D] text-[#FFFFFF] font-display font-bold uppercase tracking-wider text-base rounded transition-colors shrink-0"
+        class="accent-btn inline-flex items-center justify-center gap-2 px-5 py-3 font-bold uppercase tracking-wider text-sm rounded shrink-0 min-h-[46px] w-full md:w-auto"
       >
         <span>Visit @my.auto.auction</span>
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
@@ -184,36 +186,38 @@ const quickChips = ["W212", "Euro Executive", "M271 Evo", "2010-2013"];
     resultsBox.replaceChildren();
     if (items.length === 0) {
       const empty = document.createElement("p");
-      empty.className = "text-xs text-[#475569] py-2 px-2";
-      empty.textContent = "No matching car dossiers yet. Press Enter to view the full directory.";
+      empty.className = "text-xs text-[#CBD5E1] py-2 px-2";
+      empty.textContent = "No matching car guides yet. Press Enter to browse the full directory.";
       resultsBox.appendChild(empty);
       resultsBox.classList.remove("hidden");
       return;
     }
 
     const list = document.createElement("ul");
-    list.className = "divide-y divide-[#E2E8F0]";
+    list.className = "divide-y divide-white/10";
 
     for (const item of items.slice(0, 5)) {
       const li = document.createElement("li");
       const link = document.createElement("a");
       link.href = `/cars/${encodeURIComponent(item.slug)}`;
-      link.className = "flex items-center justify-between gap-3 py-2.5 px-2 hover:bg-[#F4F6F8] rounded-sm transition-colors";
+      link.className = "flex items-center justify-between gap-3 py-3 px-2 hover:bg-white/10 rounded transition-colors min-h-[44px]";
 
       const left = document.createElement("div");
+      left.className = "flex flex-wrap items-center gap-2";
+
       const title = document.createElement("span");
-      title.className = "font-display font-bold text-base text-[#161E29] mr-2";
+      title.className = "font-bold text-sm sm:text-base text-[#FFFFFF]";
       title.textContent = `${item.make} ${item.model}`;
 
       const badge = document.createElement("span");
-      badge.className = "font-mono text-xs px-1.5 py-0.5 bg-[#E2E8F0] text-[#161E29] rounded-sm";
+      badge.className = "font-mono text-[11px] px-2 py-0.5 bg-white/10 text-[#E2E8F0] border border-white/15 rounded";
       badge.textContent = `${item.chassisCode} (${item.year})`;
 
       left.appendChild(title);
       left.appendChild(badge);
 
       const right = document.createElement("span");
-      right.className = "font-mono text-xs font-semibold text-[#991B1B] shrink-0";
+      right.className = "font-mono text-xs font-bold accent-kicker shrink-0";
       right.textContent = item.verdict;
 
       link.appendChild(left);

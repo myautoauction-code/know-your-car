@@ -9,47 +9,49 @@ const { guide } = Astro.props;
 
 const verdictStyle =
   guide.verdict === "BUY"
-    ? "bg-[#161E29] text-[#FFFFFF]"
+    ? "accent-badge"
     : guide.verdict === "AVOID"
-      ? "bg-[#991B1B] text-[#FFFFFF]"
-      : "bg-[#DC2626] text-[#FFFFFF]";
+      ? "bg-[#be123c] text-[#FFFFFF]"
+      : "bg-white/15 text-[#FFFFFF] border border-white/25";
 ---
 
-<article class="bg-[#FFFFFF] border border-[#E2E8F0] rounded flex flex-col justify-between transition-colors hover:border-[#161E29]">
-  <div class="p-5">
-    <div class="flex items-center justify-between gap-2 mb-3">
-      <span class="font-display font-bold text-xs uppercase tracking-wider px-2.5 py-0.5 bg-[#E2E8F0] text-[#161E29] rounded-sm">
-        {guide.chassisCode} &bull; <span class="font-mono tabular-nums">{guide.year}</span>
+<article class="brochure-card brochure-card-hover rounded-lg flex flex-col justify-between overflow-hidden">
+  <div class="p-5 sm:p-6">
+    <div class="flex items-center justify-between gap-2 mb-3.5">
+      <span class="font-mono text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 bg-white/10 text-[#F8FAFC] border border-white/15 rounded">
+        {guide.chassisCode} &bull; <span class="tabular-nums">{guide.year}</span>
       </span>
-      <span class={`font-mono text-[11px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded-sm ${verdictStyle}`}>
+      <span class={`font-mono text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded ${verdictStyle}`}>
         {guide.verdict}
       </span>
     </div>
 
-    <h3 class="font-display text-2xl font-extrabold text-[#161E29] leading-tight mb-1">
-      <a href={`/cars/${guide.slug}`} class="hover:text-[#991B1B] transition-colors">
+    <h3 class="text-xl sm:text-2xl font-extrabold tracking-tight text-[#FFFFFF] leading-snug mb-1">
+      <a href={`/cars/${guide.slug}`} class="hover:underline underline-offset-4">
         {guide.make} {guide.model}
       </a>
     </h3>
 
-    <p class="text-xs font-medium text-[#475569] mb-3">
-      {guide.segment} &bull; Benchmark: <span class="font-mono tabular-nums">{guide.targetMileageKm}</span>
+    <p class="text-xs font-medium text-[#CBD5E1] mb-3">
+      {guide.segment} &bull; Checked past <span class="font-mono tabular-nums">{guide.targetMileageKm}</span>
     </p>
 
-    <p class="text-sm text-[#161E29] leading-relaxed mb-4">
+    <p class="text-sm text-[#E2E8F0] leading-relaxed mb-4">
       {guide.summary}
     </p>
 
     {guide.topFaults && guide.topFaults.length > 0 && (
-      <div class="border-t border-[#E2E8F0] pt-3 mb-2">
-        <p class="text-[11px] font-mono uppercase tracking-wider text-[#475569] mb-1.5">
-          Key Watchpoints
+      <div class="border-t border-white/12 pt-3.5">
+        <p class="text-[11px] font-mono uppercase tracking-wider accent-kicker mb-2">
+          Things to Watch
         </p>
-        <ul class="space-y-1 text-xs text-[#161E29]">
-          {guide.topFaults.slice(0, 3).map((fault) => (
-            <li class="flex items-start gap-2">
-              <span class="font-mono text-[#991B1B] font-bold shrink-0" aria-hidden="true">--</span>
-              <span>{fault}</span>
+        <ul class="space-y-2 text-xs text-[#E2E8F0]">
+          {guide.topFaults.slice(0, 3).map((fault, idx) => (
+            <li class="flex items-start gap-2.5">
+              <span class="accent-badge font-mono text-[10px] font-bold w-5 h-5 rounded-sm inline-flex items-center justify-center shrink-0 mt-0.5">
+                {String(idx + 1).padStart(2, "0")}
+              </span>
+              <span class="leading-relaxed">{fault}</span>
             </li>
           ))}
         </ul>
@@ -57,16 +59,16 @@ const verdictStyle =
     )}
   </div>
 
-  <div class="px-5 py-3.5 bg-[#F4F6F8] border-t border-[#E2E8F0] flex items-center justify-between gap-3">
+  <div class="px-5 sm:px-6 py-4 bg-black/25 border-t border-white/12 flex items-center justify-between gap-3">
     <div>
-      <span class="block text-[10px] font-mono uppercase tracking-wider text-[#475569]">Est. 10-Yr Upkeep</span>
-      <span class="font-mono tabular-nums text-sm font-semibold text-[#161E29]">{guide.tenYearCostRm}</span>
+      <span class="block text-[10px] font-mono uppercase tracking-wider text-[#CBD5E1]">Est. 10-Year Upkeep</span>
+      <span class="font-mono tabular-nums text-sm font-bold text-[#FFFFFF]">{guide.tenYearCostRm}</span>
     </div>
     <a
       href={`/cars/${guide.slug}`}
-      class="inline-flex items-center gap-1.5 text-sm font-bold text-[#991B1B] hover:underline underline-offset-4"
+      class="accent-link inline-flex items-center gap-1.5 text-sm font-bold min-h-[40px]"
     >
-      <span>Read Dossier</span>
+      <span>Read Guide</span>
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
         <path d="M5 12h14M13 5l7 7-7 7" />
       </svg>

@@ -9,45 +9,44 @@ const segments = Array.from(new Set(guides.map((g) => g.segment))).sort();
 ---
 
 <BaseLayout
-  title="Car Guide Directory"
-  description="Search every Know Your Car used-car dossier by Make, Model, Chassis Code, Year, or known mechanical faults."
+  title="All Car Guides"
+  description="Search every Know Your Car enthusiast buyer guide by Make, Model, Chassis Code, Year, or known weak points."
   canonicalPath="/directory"
 >
-  <section class="bg-[#161E29] text-[#FFFFFF] border-b border-[#334155]">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10">
-      <p class="font-mono text-xs uppercase tracking-widest text-[#E2E8F0] mb-2">Searchable Archive</p>
-      <h1 class="font-display text-4xl sm:text-5xl font-extrabold uppercase text-[#FFFFFF] mb-2">
-        Car Guide Directory
+  <section class="brochure-hero">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-12">
+      <p class="font-mono text-xs uppercase tracking-widest accent-kicker font-semibold mb-2">
+        Searchable Enthusiast Archive
+      </p>
+      <h1 class="text-3xl sm:text-5xl font-black tracking-tight text-[#FFFFFF] mb-2">
+        All Car Guides
       </h1>
-      <p class="text-sm sm:text-base text-[#E2E8F0] max-w-2xl">
-        Instant typo-tolerant search across Make, Common Model, Chassis Code (e.g., W212, FD2), Production Year, and headline workshop faults.
+      <p class="text-sm sm:text-base text-[#CBD5E1] max-w-2xl">
+        Instant typo-tolerant search across Make, Common Model, Chassis Code (e.g., W212, FD2), Production Year, and things to watch before buying.
       </p>
     </div>
   </section>
 
-  <section class="max-w-6xl mx-auto px-4 sm:px-6 py-8">
-    <div class="bg-[#FFFFFF] border border-[#E2E8F0] rounded p-4 sm:p-5 mb-8">
-      <div class="grid grid-cols-1 md:grid-cols-12 gap-3">
-        <div class="md:col-span-5">
-          <label for="dir-search" class="block text-xs font-mono uppercase tracking-wider text-[#475569] mb-1">
-            Search Dossiers
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-10">
+    <div class="brochure-card rounded-lg p-4 sm:p-6 mb-8">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-3">
+        <div class="sm:col-span-2 lg:col-span-5">
+          <label for="dir-search" class="block text-[11px] font-mono uppercase tracking-wider text-[#CBD5E1] mb-1.5">
+            Search Guides
           </label>
           <input
             id="dir-search"
             type="search"
-            placeholder="Type make, model, chassis code, fault..."
-            class="w-full px-3 py-2 text-sm text-[#161E29] placeholder:text-[#475569] bg-[#F4F6F8] border border-[#E2E8F0] focus:border-[#161E29] focus:outline-none rounded-sm"
+            placeholder="Type make, model, chassis code, or fault..."
+            class="brochure-input w-full px-3.5 py-2.5 text-sm rounded min-h-[44px]"
           />
         </div>
 
-        <div class="md:col-span-3">
-          <label for="dir-make" class="block text-xs font-mono uppercase tracking-wider text-[#475569] mb-1">
+        <div class="lg:col-span-3">
+          <label for="dir-make" class="block text-[11px] font-mono uppercase tracking-wider text-[#CBD5E1] mb-1.5">
             Make
           </label>
-          <select
-            id="dir-make"
-            class="w-full px-3 py-2 text-sm text-[#161E29] bg-[#F4F6F8] border border-[#E2E8F0] focus:border-[#161E29] focus:outline-none rounded-sm"
-          >
+          <select id="dir-make" class="brochure-input w-full px-3 py-2.5 text-sm rounded min-h-[44px]">
             <option value="">All Makes</option>
             {makes.map((make) => (
               <option value={make}>{make}</option>
@@ -55,14 +54,11 @@ const segments = Array.from(new Set(guides.map((g) => g.segment))).sort();
           </select>
         </div>
 
-        <div class="md:col-span-2">
-          <label for="dir-segment" class="block text-xs font-mono uppercase tracking-wider text-[#475569] mb-1">
+        <div class="lg:col-span-2">
+          <label for="dir-segment" class="block text-[11px] font-mono uppercase tracking-wider text-[#CBD5E1] mb-1.5">
             Segment
           </label>
-          <select
-            id="dir-segment"
-            class="w-full px-3 py-2 text-sm text-[#161E29] bg-[#F4F6F8] border border-[#E2E8F0] focus:border-[#161E29] focus:outline-none rounded-sm"
-          >
+          <select id="dir-segment" class="brochure-input w-full px-3 py-2.5 text-sm rounded min-h-[44px]">
             <option value="">All Segments</option>
             {segments.map((segment) => (
               <option value={segment}>{segment}</option>
@@ -70,14 +66,11 @@ const segments = Array.from(new Set(guides.map((g) => g.segment))).sort();
           </select>
         </div>
 
-        <div class="md:col-span-2">
-          <label for="dir-sort" class="block text-xs font-mono uppercase tracking-wider text-[#475569] mb-1">
+        <div class="sm:col-span-2 lg:col-span-2">
+          <label for="dir-sort" class="block text-[11px] font-mono uppercase tracking-wider text-[#CBD5E1] mb-1.5">
             Sort
           </label>
-          <select
-            id="dir-sort"
-            class="w-full px-3 py-2 text-sm text-[#161E29] bg-[#F4F6F8] border border-[#E2E8F0] focus:border-[#161E29] focus:outline-none rounded-sm"
-          >
+          <select id="dir-sort" class="brochure-input w-full px-3 py-2.5 text-sm rounded min-h-[44px]">
             <option value="newest">Newest</option>
             <option value="alpha">A - Z</option>
             <option value="cost">Lowest 10-Yr RM</option>
@@ -85,24 +78,24 @@ const segments = Array.from(new Set(guides.map((g) => g.segment))).sort();
         </div>
       </div>
 
-      <div class="mt-3 pt-3 border-t border-[#E2E8F0] flex items-center justify-between text-xs font-mono text-[#475569]">
-        <span id="dir-count">Showing {guides.length} dossier(s)</span>
-        <button id="dir-reset" type="button" class="text-[#991B1B] font-semibold hover:underline cursor-pointer">
+      <div class="mt-4 pt-3 border-t border-white/12 flex items-center justify-between text-xs font-mono text-[#CBD5E1]">
+        <span id="dir-count">Showing {guides.length} guide(s)</span>
+        <button id="dir-reset" type="button" class="accent-link font-semibold cursor-pointer min-h-[36px]">
           Reset Filters
         </button>
       </div>
     </div>
 
-    <div id="dir-static-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div id="dir-static-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
       {guides.map((guide) => (
         <CarCard guide={guide} />
       ))}
     </div>
 
-    <div id="dir-dynamic-grid" class="hidden grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
-    <div id="dir-empty" class="hidden bg-[#FFFFFF] border border-[#E2E8F0] rounded p-8 text-center">
-      <p class="font-display text-2xl font-bold text-[#161E29] mb-1">No Matching Guides Found</p>
-      <p class="text-sm text-[#475569]">Try searching a broader chassis code, make, or clear the filters above.</p>
+    <div id="dir-dynamic-grid" class="hidden grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6"></div>
+    <div id="dir-empty" class="hidden brochure-card rounded-lg p-8 text-center">
+      <p class="text-2xl font-extrabold text-[#FFFFFF] mb-1">No Matching Guides Found</p>
+      <p class="text-sm text-[#CBD5E1]">Try a broader chassis code, make, or reset the filters above.</p>
     </div>
   </section>
 </BaseLayout>
@@ -146,45 +139,45 @@ const segments = Array.from(new Set(guides.map((g) => g.segment))).sort();
 
   function buildCard(item: DirectoryItem): HTMLElement {
     const article = document.createElement("article");
-    article.className = "bg-[#FFFFFF] border border-[#E2E8F0] rounded flex flex-col justify-between";
+    article.className = "brochure-card brochure-card-hover rounded-lg flex flex-col justify-between overflow-hidden";
 
     const top = document.createElement("div");
-    top.className = "p-5";
+    top.className = "p-5 sm:p-6";
 
     const row = document.createElement("div");
-    row.className = "flex items-center justify-between gap-2 mb-3";
+    row.className = "flex items-center justify-between gap-2 mb-3.5";
 
     const badge = document.createElement("span");
-    badge.className = "font-display font-bold text-xs uppercase tracking-wider px-2.5 py-0.5 bg-[#E2E8F0] text-[#161E29] rounded-sm";
+    badge.className = "font-mono text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 bg-white/10 text-[#F8FAFC] border border-white/15 rounded";
     badge.textContent = `${item.chassisCode} • ${item.year}`;
 
     const verdict = document.createElement("span");
     const vClass =
       item.verdict === "BUY"
-        ? "bg-[#161E29] text-[#FFFFFF]"
+        ? "accent-badge"
         : item.verdict === "AVOID"
-          ? "bg-[#991B1B] text-[#FFFFFF]"
-          : "bg-[#DC2626] text-[#FFFFFF]";
-    verdict.className = `font-mono text-[11px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded-sm ${vClass}`;
+          ? "bg-[#be123c] text-[#FFFFFF]"
+          : "bg-white/15 text-[#FFFFFF] border border-white/25";
+    verdict.className = `font-mono text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded ${vClass}`;
     verdict.textContent = item.verdict;
 
     row.appendChild(badge);
     row.appendChild(verdict);
 
     const h3 = document.createElement("h3");
-    h3.className = "font-display text-2xl font-extrabold text-[#161E29] leading-tight mb-1";
+    h3.className = "text-xl sm:text-2xl font-extrabold tracking-tight text-[#FFFFFF] leading-snug mb-1";
     const titleLink = document.createElement("a");
     titleLink.href = `/cars/${encodeURIComponent(item.slug)}`;
-    titleLink.className = "hover:text-[#991B1B]";
+    titleLink.className = "hover:underline underline-offset-4";
     titleLink.textContent = `${item.make} ${item.model}`;
     h3.appendChild(titleLink);
 
     const meta = document.createElement("p");
-    meta.className = "text-xs font-medium text-[#475569] mb-3";
-    meta.textContent = `${item.segment} • Benchmark: ${item.targetMileageKm}`;
+    meta.className = "text-xs font-medium text-[#CBD5E1] mb-3";
+    meta.textContent = `${item.segment} • Checked past ${item.targetMileageKm}`;
 
     const summary = document.createElement("p");
-    summary.className = "text-sm text-[#161E29] leading-relaxed mb-4";
+    summary.className = "text-sm text-[#E2E8F0] leading-relaxed mb-2";
     summary.textContent = item.summary;
 
     top.appendChild(row);
@@ -193,22 +186,22 @@ const segments = Array.from(new Set(guides.map((g) => g.segment))).sort();
     top.appendChild(summary);
 
     const bottom = document.createElement("div");
-    bottom.className = "px-5 py-3.5 bg-[#F4F6F8] border-t border-[#E2E8F0] flex items-center justify-between gap-3";
+    bottom.className = "px-5 sm:px-6 py-4 bg-black/25 border-t border-white/12 flex items-center justify-between gap-3";
 
     const costWrap = document.createElement("div");
     const costLabel = document.createElement("span");
-    costLabel.className = "block text-[10px] font-mono uppercase tracking-wider text-[#475569]";
-    costLabel.textContent = "Est. 10-Yr Upkeep";
+    costLabel.className = "block text-[10px] font-mono uppercase tracking-wider text-[#CBD5E1]";
+    costLabel.textContent = "Est. 10-Year Upkeep";
     const costVal = document.createElement("span");
-    costVal.className = "font-mono tabular-nums text-sm font-semibold text-[#161E29]";
+    costVal.className = "font-mono tabular-nums text-sm font-bold text-[#FFFFFF]";
     costVal.textContent = item.tenYearCostRm;
     costWrap.appendChild(costLabel);
     costWrap.appendChild(costVal);
 
     const readLink = document.createElement("a");
     readLink.href = `/cars/${encodeURIComponent(item.slug)}`;
-    readLink.className = "text-sm font-bold text-[#991B1B] hover:underline underline-offset-4";
-    readLink.textContent = "Read Dossier →";
+    readLink.className = "accent-link text-sm font-bold";
+    readLink.textContent = "Read Guide →";
 
     bottom.appendChild(costWrap);
     bottom.appendChild(readLink);
@@ -242,7 +235,7 @@ const segments = Array.from(new Set(guides.map((g) => g.segment))).sort();
     staticGrid.classList.add("hidden");
     dynamicGrid.replaceChildren();
 
-    countEl.textContent = `Showing ${results.length} dossier(s)`;
+    countEl.textContent = `Showing ${results.length} guide(s)`;
     if (results.length === 0) {
       dynamicGrid.classList.add("hidden");
       dynamicGrid.classList.remove("grid");

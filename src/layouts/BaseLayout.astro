@@ -10,17 +10,30 @@ interface Props {
 
 const {
   title,
-  description = "Independent, plain-English used-car buyer's guides, diagnostic thresholds, and 10-year ownership realities by Know Your Car (@my.auto.auction).",
+  description = "A Malaysian car enthusiast information hub by Know Your Car (@my.auto.auction) — honest used-car guides, real RM running costs, and straight-talking buyer research.",
   canonicalPath = "/",
 } = Astro.props;
 
-const fullTitle = title === "Know Your Car" ? "Know Your Car — Independent Used-Car Buyer's Guides" : `${title} | Know Your Car`;
-const canonicalUrl = new URL(canonicalPath, Astro.site || "https://know-your-car.pages.dev").toString();
+const fullTitle =
+  title === "Know Your Car"
+    ? "Know Your Car — Malaysian Car Enthusiast Information Hub"
+    : `${title} | Know Your Car`;
+const canonicalUrl = new URL(canonicalPath, Astro.site || "https://know-your-car.my-auto-action.workers.dev").toString();
 const adsEnabled = Boolean(adsConfig.adsEnabled);
+
+const themes = [
+  { id: "electric-cobalt", label: "Electric Cobalt" },
+  { id: "royal-teal", label: "Royal Teal" },
+  { id: "slate-emerald", label: "Slate Emerald" },
+  { id: "emerald-green", label: "Emerald Green" },
+  { id: "crimson-rose", label: "Crimson Rose" },
+  { id: "burnt-orange", label: "Burnt Orange" },
+  { id: "royal-violet", label: "Royal Violet" },
+];
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="electric-cobalt">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -30,54 +43,75 @@ const adsEnabled = Boolean(adsConfig.adsEnabled);
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
   </head>
-  <body class="min-h-screen flex flex-col bg-[#F4F6F8] text-[#161E29]">
-    <header class="bg-[#161E29] text-[#FFFFFF] border-b-2 border-[#DC2626]">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
-        <a href="/" class="flex items-center gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FFFFFF] rounded px-1">
+  <body class="min-h-screen flex flex-col">
+    <header class="brochure-header sticky top-0 z-40">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-[72px] flex items-center justify-between gap-3">
+        <a
+          href="/"
+          class="flex items-center gap-2.5 sm:gap-3 min-w-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#ffffff] rounded"
+        >
           <svg
-            width="30"
-            height="34"
-            viewBox="0 0 36 40"
-            fill="none"
             xmlns="http://www.w3.org/2000/svg"
-            aria-hidden="true"
+            width="36"
+            height="44"
+            viewBox="34 10 332 420"
+            fill="none"
+            class="shrink-0 w-8 h-10 sm:w-9 sm:h-11"
+            aria-label="MY.Auto.Auction MAA Shield Logo"
           >
-            <path
-              d="M18 2L33 7.5V19.5C33 28.4 26.6 35.6 18 38C9.4 35.6 3 28.4 3 19.5V7.5L18 2Z"
-              fill="#991B1B"
-              stroke="#FFFFFF"
-              stroke-width="2"
-            />
-            <path
-              d="M12 13V26M12 19.5L23.5 13M16.5 17L24 26"
-              stroke="#FFFFFF"
-              stroke-width="2.4"
-              stroke-linecap="square"
-            />
+            <defs>
+              <linearGradient id="maaShieldFillHeader" x1="200" y1="20" x2="200" y2="418" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#1E293B" />
+                <stop offset="100%" stop-color="#090F1E" />
+              </linearGradient>
+              <linearGradient id="maaShieldStrokeHeader" x1="50" y1="20" x2="350" y2="410" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#F8FAFC" />
+                <stop offset="50%" stop-color="#94A3B8" />
+                <stop offset="100%" stop-color="#E2E8F0" />
+              </linearGradient>
+            </defs>
+            <path d="M200 22 L348 74 V212 C348 312 284 378 200 416 C116 378 52 312 52 212 V74 L200 22 Z" fill="url(#maaShieldFillHeader)" stroke="url(#maaShieldStrokeHeader)" stroke-width="14" stroke-linejoin="round" />
+            <path d="M200 44 L326 88 V210 C326 296 271 354 200 388 C129 354 74 296 74 210 V88 L200 44 Z" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="4" stroke-linejoin="round" />
+            <path d="M138 118 L200 84 L262 118 L244 134 L200 109 L156 134 Z" fill="#F8FAFC" />
+            <text x="200" y="252" text-anchor="middle" font-family="Inter, Arial Black, sans-serif" font-weight="900" font-size="96" letter-spacing="-2" fill="#FFFFFF">MAA</text>
+            <rect x="128" y="286" width="144" height="10" rx="5" fill="#F8FAFC" opacity="0.9" />
+            <path d="M168 326 L200 344 L232 326" stroke="#CBD5E1" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
           </svg>
-          <div class="leading-none">
-            <span class="font-display text-xl sm:text-2xl font-extrabold tracking-wide uppercase block text-[#FFFFFF]">
+          <div class="leading-tight min-w-0">
+            <span class="font-extrabold text-lg sm:text-xl tracking-tight text-[#FFFFFF] block truncate">
               Know Your Car
             </span>
-            <span class="font-mono text-[10px] tracking-widest uppercase text-[#E2E8F0] block">
-              MY.Auto.Auction Workshop Dossiers
+            <span class="text-[11px] sm:text-xs font-medium text-[#CBD5E1] block truncate">
+              MY.Auto.Auction &bull; Car Enthusiast Hub
             </span>
           </div>
         </a>
 
-        <nav aria-label="Primary Navigation" class="flex items-center gap-4 sm:gap-6 text-sm font-semibold">
-          <a href="/directory" class="text-[#E2E8F0] hover:text-[#FFFFFF] transition-colors">Directory</a>
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-5 text-sm font-semibold">
+          <a href="/directory" class="text-[#E2E8F0] hover:text-[#FFFFFF] transition-colors">All Guides</a>
           <a href="/about" class="text-[#E2E8F0] hover:text-[#FFFFFF] transition-colors">About</a>
-          <a href="/contact" class="text-[#E2E8F0] hover:text-[#FFFFFF] transition-colors hidden sm:inline">Contact</a>
+          <a href="/contact" class="text-[#E2E8F0] hover:text-[#FFFFFF] transition-colors">Contact</a>
+
+          <label class="sr-only" for="kyc-theme-select">Color Theme</label>
+          <select
+            id="kyc-theme-select"
+            aria-label="Color Theme"
+            class="brochure-input text-xs font-mono rounded px-2.5 py-2 min-h-[38px] cursor-pointer"
+          >
+            {themes.map((t) => (
+              <option value={t.id}>{t.label}</option>
+            ))}
+          </select>
+
           <a
             href="https://www.tiktok.com/@my.auto.auction"
             target="_blank"
             rel="noopener noreferrer"
-            class="inline-flex items-center gap-1.5 bg-[#991B1B] hover:bg-[#7F1D1D] text-[#FFFFFF] px-3 py-1.5 rounded text-xs font-mono uppercase tracking-wider transition-colors"
+            class="accent-btn inline-flex items-center gap-1.5 px-3.5 py-2 rounded text-xs font-mono uppercase tracking-wider min-h-[38px]"
           >
             <span>@my.auto.auction</span>
             <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
@@ -85,6 +119,53 @@ const adsEnabled = Boolean(adsConfig.adsEnabled);
             </svg>
           </a>
         </nav>
+
+        <button
+          type="button"
+          id="kyc-mobile-menu-btn"
+          aria-expanded="false"
+          aria-controls="kyc-mobile-menu"
+          aria-label="Open navigation menu"
+          class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded border border-white/20 text-[#FFFFFF] cursor-pointer shrink-0"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+
+      <div id="kyc-mobile-menu" class="hidden md:hidden border-t border-white/15 px-4 py-4 space-y-3 brochure-surface">
+        <div class="grid grid-cols-1 gap-1.5 text-sm font-semibold">
+          <a href="/directory" class="px-3 py-2.5 rounded text-[#FFFFFF] hover:bg-white/10 min-h-[44px] flex items-center">All Guides</a>
+          <a href="/about" class="px-3 py-2.5 rounded text-[#FFFFFF] hover:bg-white/10 min-h-[44px] flex items-center">About</a>
+          <a href="/contact" class="px-3 py-2.5 rounded text-[#FFFFFF] hover:bg-white/10 min-h-[44px] flex items-center">Contact</a>
+        </div>
+        <div class="pt-2 border-t border-white/15 flex flex-col gap-3">
+          <div>
+            <label for="kyc-theme-select-mobile" class="block text-[11px] font-mono uppercase tracking-wider text-[#CBD5E1] mb-1.5">
+              Color Theme (kyc-tiktok)
+            </label>
+            <select
+              id="kyc-theme-select-mobile"
+              class="brochure-input w-full text-sm font-mono rounded px-3 py-2.5 min-h-[44px]"
+            >
+              {themes.map((t) => (
+                <option value={t.id}>{t.label}</option>
+              ))}
+            </select>
+          </div>
+          <a
+            href="https://www.tiktok.com/@my.auto.auction"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="accent-btn inline-flex items-center justify-center gap-2 px-4 py-3 rounded text-xs font-mono uppercase tracking-wider min-h-[44px]"
+          >
+            <span>Follow @my.auto.auction</span>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <path d="M7 17L17 7M17 7H8M17 7V16" />
+            </svg>
+          </a>
+        </div>
       </div>
     </header>
 
@@ -92,42 +173,71 @@ const adsEnabled = Boolean(adsConfig.adsEnabled);
       <slot />
     </main>
 
-    <footer class="bg-[#161E29] text-[#E2E8F0] border-t border-[#1E293B] mt-16">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10">
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-[#334155]">
+    <footer class="brochure-footer text-[#E2E8F0] mt-14 sm:mt-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-12">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-white/12">
           <div>
-            <p class="font-display text-xl font-bold uppercase tracking-wide text-[#FFFFFF] mb-2">
-              Know Your Car
-            </p>
-            <p class="text-sm text-[#E2E8F0] leading-relaxed">
-              Independent used-car reliability cheat sheets, mileage fault thresholds, and real-world RM upkeep estimates. Zero affiliate links. Zero workshop kickbacks.
+            <div class="flex items-center gap-2.5 mb-3">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="32"
+                height="40"
+                viewBox="34 10 332 420"
+                fill="none"
+                aria-label="MY.Auto.Auction MAA Shield Logo"
+              >
+                <defs>
+                  <linearGradient id="maaShieldFillFooter" x1="200" y1="20" x2="200" y2="418" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#1E293B" />
+                    <stop offset="100%" stop-color="#090F1E" />
+                  </linearGradient>
+                  <linearGradient id="maaShieldStrokeFooter" x1="50" y1="20" x2="350" y2="410" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#F8FAFC" />
+                    <stop offset="50%" stop-color="#94A3B8" />
+                    <stop offset="100%" stop-color="#E2E8F0" />
+                  </linearGradient>
+                </defs>
+                <path d="M200 22 L348 74 V212 C348 312 284 378 200 416 C116 378 52 312 52 212 V74 L200 22 Z" fill="url(#maaShieldFillFooter)" stroke="url(#maaShieldStrokeFooter)" stroke-width="14" stroke-linejoin="round" />
+                <path d="M200 44 L326 88 V210 C326 296 271 354 200 388 C129 354 74 296 74 210 V88 L200 44 Z" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="4" stroke-linejoin="round" />
+                <path d="M138 118 L200 84 L262 118 L244 134 L200 109 L156 134 Z" fill="#F8FAFC" />
+                <text x="200" y="252" text-anchor="middle" font-family="Inter, Arial Black, sans-serif" font-weight="900" font-size="96" letter-spacing="-2" fill="#FFFFFF">MAA</text>
+                <rect x="128" y="286" width="144" height="10" rx="5" fill="#F8FAFC" opacity="0.9" />
+                <path d="M168 326 L200 344 L232 326" stroke="#CBD5E1" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <div>
+                <p class="font-extrabold text-lg text-[#FFFFFF] leading-tight">Know Your Car</p>
+                <p class="text-xs text-[#CBD5E1]">MY.Auto.Auction &bull; Car Enthusiast Hub</p>
+              </div>
+            </div>
+            <p class="text-sm text-[#CBD5E1] leading-relaxed">
+              Built by a Malaysian car enthusiast for fellow Malaysian enthusiasts — straight-talking buyer guides, real ownership numbers, zero affiliate links.
             </p>
           </div>
 
           <div>
-            <p class="font-display text-sm font-bold uppercase tracking-wider text-[#FFFFFF] mb-3">
-              Navigation
+            <p class="text-xs font-mono font-semibold uppercase tracking-wider text-[#FFFFFF] mb-3">
+              Explore
             </p>
             <ul class="space-y-2 text-sm">
-              <li><a href="/directory" class="text-[#E2E8F0] hover:text-[#FFFFFF] underline underline-offset-4">Car Guide Directory</a></li>
-              <li><a href="/about" class="text-[#E2E8F0] hover:text-[#FFFFFF] underline underline-offset-4">About &amp; Methodology</a></li>
-              <li><a href="/contact" class="text-[#E2E8F0] hover:text-[#FFFFFF] underline underline-offset-4">Contact &amp; Corrections</a></li>
+              <li><a href="/directory" class="text-[#CBD5E1] hover:text-[#FFFFFF] underline underline-offset-4">All Car Guides</a></li>
+              <li><a href="/about" class="text-[#CBD5E1] hover:text-[#FFFFFF] underline underline-offset-4">About Know Your Car</a></li>
+              <li><a href="/contact" class="text-[#CBD5E1] hover:text-[#FFFFFF] underline underline-offset-4">Contact &amp; Feedback</a></li>
             </ul>
           </div>
 
           <div>
-            <p class="font-display text-sm font-bold uppercase tracking-wider text-[#FFFFFF] mb-3">
-              Legal &amp; Compliance
+            <p class="text-xs font-mono font-semibold uppercase tracking-wider text-[#FFFFFF] mb-3">
+              Legal &amp; Notices
             </p>
             <ul class="space-y-2 text-sm">
-              <li><a href="/privacy-policy" class="text-[#E2E8F0] hover:text-[#FFFFFF] underline underline-offset-4">Privacy Policy</a></li>
-              <li><a href="/disclaimer" class="text-[#E2E8F0] hover:text-[#FFFFFF] underline underline-offset-4">Zero-Liability Disclaimer</a></li>
+              <li><a href="/privacy-policy" class="text-[#CBD5E1] hover:text-[#FFFFFF] underline underline-offset-4">Privacy Policy</a></li>
+              <li><a href="/disclaimer" class="text-[#CBD5E1] hover:text-[#FFFFFF] underline underline-offset-4">Zero-Liability Disclaimer</a></li>
               {adsEnabled && (
                 <li>
                   <button
                     type="button"
                     id="kyc-cookie-preferences-btn"
-                    class="text-[#E2E8F0] hover:text-[#FFFFFF] underline underline-offset-4 cursor-pointer"
+                    class="text-[#CBD5E1] hover:text-[#FFFFFF] underline underline-offset-4 cursor-pointer"
                   >
                     Cookie Preferences
                   </button>
@@ -137,12 +247,12 @@ const adsEnabled = Boolean(adsConfig.adsEnabled);
           </div>
         </div>
 
-        <div class="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-[#E2E8F0]">
+        <div class="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-[#CBD5E1]">
           <p>
-            Informational only — not mechanical certification, financial, or legal advice. Always inspect any used vehicle with an independent technician prior to purchase.
+            Educational &amp; informational only — not licensed vehicle, mechanical, or financial advice. Always inspect any used car in person before buying.
           </p>
           <p class="font-mono shrink-0 text-[#FFFFFF]">
-            &copy; {new Date().getFullYear()} Know Your Car &bull; @my.auto.auction
+            &copy; {new Date().getFullYear()} MY.Auto.Auction
           </p>
         </div>
       </div>
@@ -151,33 +261,80 @@ const adsEnabled = Boolean(adsConfig.adsEnabled);
     {adsEnabled && (
       <div
         id="kyc-cookie-banner"
-        class="hidden fixed bottom-4 right-4 left-4 sm:left-auto sm:max-w-md z-50 bg-[#161E29] text-[#FFFFFF] border border-[#E2E8F0] p-4 shadow-lg rounded"
+        class="hidden fixed bottom-4 right-4 left-4 sm:left-auto sm:max-w-md z-50 brochure-surface p-4 rounded"
         role="dialog"
         aria-label="Cookie Preferences"
       >
-        <p class="font-display text-base font-bold uppercase tracking-wide mb-1">Cookie Preferences</p>
-        <p class="text-xs text-[#E2E8F0] leading-relaxed mb-3">
-          Know Your Car uses cookie-free analytics. Optional display advertising partners may use cookies only with your consent. Read our{" "}
+        <p class="font-bold text-base mb-1 text-[#FFFFFF]">Cookie Preferences</p>
+        <p class="text-xs text-[#CBD5E1] leading-relaxed mb-3">
+          Know Your Car uses cookie-free analytics. Optional display ad partners use cookies only with your consent. See our{" "}
           <a href="/privacy-policy" class="underline text-[#FFFFFF]">Privacy Policy</a>.
         </p>
         <div class="flex items-center gap-2 justify-end">
           <button
             type="button"
             id="kyc-cookie-reject"
-            class="px-3 py-1.5 text-xs font-semibold border border-[#E2E8F0] text-[#FFFFFF] rounded cursor-pointer"
+            class="px-3 py-2 text-xs font-semibold border border-white/30 text-[#FFFFFF] rounded cursor-pointer min-h-[40px]"
           >
             Essential Only
           </button>
           <button
             type="button"
             id="kyc-cookie-accept"
-            class="px-3 py-1.5 text-xs font-semibold bg-[#991B1B] text-[#FFFFFF] rounded cursor-pointer"
+            class="accent-btn px-3 py-2 text-xs font-semibold rounded cursor-pointer min-h-[40px]"
           >
             Accept Ads
           </button>
         </div>
       </div>
     )}
+
+    <script>
+      const THEME_KEY = "kyc_theme_v1";
+      const ALLOWED_THEMES = new Set([
+        "electric-cobalt",
+        "royal-teal",
+        "slate-emerald",
+        "emerald-green",
+        "crimson-rose",
+        "burnt-orange",
+        "royal-violet",
+      ]);
+
+      const desktopSelect = document.getElementById("kyc-theme-select") as HTMLSelectElement | null;
+      const mobileSelect = document.getElementById("kyc-theme-select-mobile") as HTMLSelectElement | null;
+      const menuBtn = document.getElementById("kyc-mobile-menu-btn");
+      const mobileMenu = document.getElementById("kyc-mobile-menu");
+
+      function applyTheme(themeId: string) {
+        const safeTheme = ALLOWED_THEMES.has(themeId) ? themeId : "electric-cobalt";
+        document.documentElement.setAttribute("data-theme", safeTheme);
+        if (desktopSelect) desktopSelect.value = safeTheme;
+        if (mobileSelect) mobileSelect.value = safeTheme;
+        try {
+          localStorage.setItem(THEME_KEY, safeTheme);
+        } catch {
+          // Ignore storage restrictions
+        }
+      }
+
+      try {
+        const saved = localStorage.getItem(THEME_KEY);
+        applyTheme(saved || "electric-cobalt");
+      } catch {
+        applyTheme("electric-cobalt");
+      }
+
+      desktopSelect?.addEventListener("change", () => applyTheme(desktopSelect.value));
+      mobileSelect?.addEventListener("change", () => applyTheme(mobileSelect.value));
+
+      menuBtn?.addEventListener("click", () => {
+        if (!mobileMenu) return;
+        const willOpen = mobileMenu.classList.contains("hidden");
+        mobileMenu.classList.toggle("hidden", !willOpen);
+        menuBtn.setAttribute("aria-expanded", String(willOpen));
+      });
+    </script>
 
     {adsEnabled && (
       <script>

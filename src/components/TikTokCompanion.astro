@@ -21,21 +21,21 @@ const fallbackChannelUrl = "https://www.tiktok.com/@my.auto.auction";
 const ctaUrl = safeUrl || fallbackChannelUrl;
 ---
 
-<section class="bg-[#FFFFFF] border border-[#E2E8F0] rounded p-6" aria-labelledby="tiktok-companion-heading">
-  <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-[#E2E8F0] mb-5">
+<section class="brochure-card rounded-lg p-5 sm:p-6" aria-labelledby="tiktok-companion-heading">
+  <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-white/12 mb-5">
     <div>
-      <p class="font-mono text-xs uppercase tracking-widest text-[#991B1B] font-semibold">
-        @my.auto.auction Companion
+      <p class="font-mono text-xs uppercase tracking-widest accent-kicker font-semibold">
+        @my.auto.auction on TikTok
       </p>
-      <h2 id="tiktok-companion-heading" class="font-display text-2xl font-extrabold text-[#161E29]">
-        Visual Breakdown: {make} {model} ({chassisCode})
+      <h2 id="tiktok-companion-heading" class="text-xl sm:text-2xl font-extrabold text-[#FFFFFF] tracking-tight">
+        Quick Visual Breakdown: {make} {model} ({chassisCode})
       </h2>
     </div>
     <a
       href={ctaUrl}
       target="_blank"
       rel="noopener noreferrer"
-      class="inline-flex items-center justify-center gap-2 px-4 py-2 bg-[#161E29] text-[#FFFFFF] text-xs font-mono uppercase tracking-wider rounded hover:bg-[#0F172A] transition-colors shrink-0"
+      class="accent-btn inline-flex items-center justify-center gap-2 px-4 py-2.5 text-xs font-mono uppercase tracking-wider rounded min-h-[44px] shrink-0"
     >
       <span>View on TikTok</span>
       <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
@@ -48,29 +48,29 @@ const ctaUrl = safeUrl || fallbackChannelUrl;
     <div>
       <div class="snap-gallery pb-2" role="region" aria-label="TikTok Photo Mode Slide Gallery">
         {safeSlides.map((slideSrc, idx) => (
-          <figure class="border border-[#E2E8F0] rounded overflow-hidden bg-[#F4F6F8]">
+          <figure class="border border-white/15 rounded overflow-hidden bg-black/30">
             <img
               src={slideSrc}
               alt={`${make} ${model} ${chassisCode} slide ${idx + 1}`}
               loading="lazy"
               class="w-full aspect-[9/16] object-cover"
             />
-            <figcaption class="px-3 py-1.5 text-[11px] font-mono text-[#475569] border-t border-[#E2E8F0]">
+            <figcaption class="px-3 py-1.5 text-[11px] font-mono text-[#CBD5E1] border-t border-white/10">
               Slide {String(idx + 1).padStart(2, "0")} / {String(safeSlides.length).padStart(2, "0")}
             </figcaption>
           </figure>
         ))}
       </div>
-      <p class="text-xs text-[#475569] mt-2">
-        Swipe horizontally to inspect Photo Mode summary slides or open the original post on TikTok.
+      <p class="text-xs text-[#CBD5E1] mt-2">
+        Swipe horizontally to browse summary slides or open the original post on TikTok.
       </p>
     </div>
   ) : isVideoPost && safeUrl ? (
     <div class="flex flex-col items-center">
-      <div class="w-full max-w-[340px] min-h-[540px] bg-[#F4F6F8] border border-[#E2E8F0] rounded flex items-center justify-center p-2">
-        <blockquote class="tiktok-embed" cite={safeUrl} style="max-width: 325px; min-width: 280px;">
+      <div class="w-full max-w-[340px] min-h-[540px] brochure-surface rounded flex items-center justify-center p-2">
+        <blockquote class="tiktok-embed" cite={safeUrl}>
           <section>
-            <a target="_blank" rel="noopener noreferrer" href={safeUrl}>
+            <a target="_blank" rel="noopener noreferrer" href={safeUrl} class="accent-link">
               Watch {make} {model} breakdown on @my.auto.auction
             </a>
           </section>
@@ -79,20 +79,20 @@ const ctaUrl = safeUrl || fallbackChannelUrl;
       <script async src="https://www.tiktok.com/embed.js"></script>
     </div>
   ) : (
-    <div class="bg-[#F4F6F8] border border-[#E2E8F0] rounded p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+    <div class="brochure-surface rounded p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
       <div>
-        <p class="font-semibold text-sm text-[#161E29] mb-1">
-          Follow the Photo Mode carousel breakdowns on @my.auto.auction
+        <p class="font-bold text-sm text-[#FFFFFF] mb-1">
+          Follow the carousel breakdowns on @my.auto.auction
         </p>
-        <p class="text-xs text-[#475569]">
-          Short visual walkarounds, auction yard red flags, and repair-cost cheat sheets posted weekly.
+        <p class="text-xs text-[#CBD5E1] leading-relaxed">
+          Swipeable 13-slide buyer guides, auction picks, and real Malaysian ownership math posted weekly.
         </p>
       </div>
       <a
         href={ctaUrl}
         target="_blank"
         rel="noopener noreferrer"
-        class="text-sm font-bold text-[#991B1B] hover:underline underline-offset-4 shrink-0"
+        class="accent-link text-sm font-bold shrink-0"
       >
         Open @my.auto.auction &rarr;
       </a>

@@ -3,55 +3,74 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 ---
 
 <BaseLayout
-  title="About & Methodology"
-  description="How Know Your Car researches used vehicles without dealer sponsorships, workshop kickbacks, or affiliate links."
+  title="About Know Your Car"
+  description="Built by a Malaysian car enthusiast for fellow Malaysian car enthusiasts — honest used-car research, real ownership numbers, zero affiliate links."
   canonicalPath="/about"
 >
-  <section class="bg-[#161E29] text-[#FFFFFF] border-b border-[#334155]">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 py-10">
-      <p class="font-mono text-xs uppercase tracking-widest text-[#E2E8F0] mb-2">Editorial Independence</p>
-      <h1 class="font-display text-4xl sm:text-5xl font-extrabold uppercase text-[#FFFFFF]">
+  <section class="brochure-hero">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 py-10 sm:py-14">
+      <p class="font-mono text-xs uppercase tracking-widest accent-kicker font-semibold mb-2">
+        By Enthusiasts, For Malaysian Enthusiasts
+      </p>
+      <h1 class="text-3xl sm:text-5xl font-black tracking-tight text-[#FFFFFF] leading-tight">
         About Know Your Car
       </h1>
+      <p class="mt-3 text-base sm:text-lg text-[#CBD5E1] max-w-2xl leading-relaxed">
+        If you have ever scrolled Mudah.my, Carlist.my, or a weekly bank auction list at 1 AM wondering "is this actually worth owning?" — you are in the right place.
+      </p>
     </div>
   </section>
 
-  <article class="max-w-4xl mx-auto px-4 sm:px-6 py-10 space-y-6">
-    <div class="bg-[#FFFFFF] border border-[#E2E8F0] rounded p-6 sm:p-8 space-y-4 text-sm sm:text-base leading-relaxed text-[#161E29]">
-      <h2 class="font-display text-2xl font-extrabold text-[#161E29]">Why This Site Exists</h2>
+  <article class="max-w-4xl mx-auto px-4 sm:px-6 py-8 sm:py-12 space-y-6">
+    <div class="brochure-card rounded-lg p-6 sm:p-8 space-y-5 text-sm sm:text-base leading-relaxed text-[#E2E8F0]">
+      <h2 class="text-2xl font-extrabold text-[#FFFFFF] tracking-tight">Just Another Malaysian Car Lover Doing the Homework</h2>
       <p>
-        Know Your Car is an independent used-vehicle research archive created alongside the{" "}
+        Know Your Car started from a simple habit shared by almost every Malaysian car enthusiast: obsessing over interesting used cars, dream conti sedans, JDM icons, and underrated daily drivers — and realizing how hard it is to find honest, Malaysian-specific ownership facts in one place.
+      </p>
+      <p>
+        Most reviews online were filmed when the car was brand new with zero kilometres on the clock. They rarely tell you what happens in our stop-and-go Klang Valley traffic, how hot weather cooks cooling plastics, what independent specialists actually charge in Ringgit Malaysia, or which exact gearbox and year to hunt for.
+      </p>
+      <p>
+        So this hub exists alongside{" "}
         <a
           href="https://www.tiktok.com/@my.auto.auction"
           target="_blank"
           rel="noopener noreferrer"
-          class="text-[#991B1B] font-semibold underline"
+          class="accent-link font-semibold"
         >
           @my.auto.auction
         </a>{" "}
-        TikTok channel. Most car reviews focus on brand-new press cars; used-car and auction buyers need to know what fails after warranty expires, how much Malaysian workshops actually charge to fix it, and which engine/gearbox combinations to avoid.
+        to share the research openly — from one enthusiast to another — so fellow Malaysians can enjoy great cars with their eyes wide open instead of learning the hard way through surprise repair bills.
       </p>
 
-      <h2 class="font-display text-2xl font-extrabold text-[#161E29] pt-2">Zero-Affiliate Pledge</h2>
-      <p>
-        Every dossier on Know Your Car contains <strong>zero affiliate links, zero dealer commissions, and zero paid workshop referrals</strong>. Our verdicts, diagnostic threshold tables, and rival comparisons are never altered for advertisers. If display advertising is enabled on this site in the future, ads appear strictly inside clearly labeled <span class="font-mono text-xs px-1.5 py-0.5 bg-[#F4F6F8] border border-[#E2E8F0]">ADVERTISEMENT</span> containers separated from editorial content.
-      </p>
+      <div class="border-t border-white/12 pt-5">
+        <h2 class="text-2xl font-extrabold text-[#FFFFFF] tracking-tight mb-3">What We Stand For</h2>
+        <ul class="space-y-3">
+          <li class="flex items-start gap-3">
+            <span class="accent-badge font-mono text-xs font-bold w-7 h-7 rounded inline-flex items-center justify-center shrink-0 mt-0.5">01</span>
+            <span><strong class="text-[#FFFFFF]">Malaysian Context First:</strong> Local road tax tiers, humid-climate wear, OEM versus original parts availability, and realistic RM repair budgets — not copy-pasted overseas numbers.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="accent-badge font-mono text-xs font-bold w-7 h-7 rounded inline-flex items-center justify-center shrink-0 mt-0.5">02</span>
+            <span><strong class="text-[#FFFFFF]">Honest Trade-Offs, Zero Fanboy Bias:</strong> Every car we love has weak points. We lay out the good, the bad, and the walk-away deal-breakers plainly so you can decide what fits your garage.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="accent-badge font-mono text-xs font-bold w-7 h-7 rounded inline-flex items-center justify-center shrink-0 mt-0.5">03</span>
+            <span><strong class="text-[#FFFFFF]">No Affiliate Links or Kickbacks:</strong> Zero dealer commissions, zero sponsored reviews, and zero paid workshop referrals. If display ads ever appear on this site, they stay strictly inside labeled <span class="font-mono text-xs px-1.5 py-0.5 bg-white/10 border border-white/15 rounded">ADVERTISEMENT</span> slots separate from our guides.</span>
+          </li>
+        </ul>
+      </div>
 
-      <h2 class="font-display text-2xl font-extrabold text-[#161E29] pt-2">How Guides Are Researched</h2>
-      <ul class="space-y-2">
-        <li class="flex items-start gap-2">
-          <span class="font-mono text-[#991B1B] font-bold" aria-hidden="true">01</span>
-          <span>Cross-checking variant engines, transmission codes, and factory recall/technical service patterns.</span>
-        </li>
-        <li class="flex items-start gap-2">
-          <span class="font-mono text-[#991B1B] font-bold" aria-hidden="true">02</span>
-          <span>Aggregating long-term owner forum consensus and independent specialist workshop fault trends past 100,000 km.</span>
-        </li>
-        <li class="flex items-start gap-2">
-          <span class="font-mono text-[#991B1B] font-bold" aria-hidden="true">03</span>
-          <span>Translating technical failure modes into practical RM repair budgets and yard-ready pre-purchase checklists.</span>
-        </li>
-      </ul>
+      <div class="border-t border-white/12 pt-5">
+        <h2 class="text-xl font-bold text-[#FFFFFF] mb-2">Got a Car You Want Covered Next?</h2>
+        <p class="text-sm text-[#CBD5E1]">
+          Whether you own one right now, wrench on them every weekend, or are eyeing one in an auction list, drop a suggestion or correction over on{" "}
+          <a href="https://www.tiktok.com/@my.auto.auction" target="_blank" rel="noopener noreferrer" class="accent-link font-semibold">
+            @my.auto.auction
+          </a>{" "}
+          or our <a href="/contact" class="accent-link font-semibold">Contact page</a>. This hub gets better when the community shares what actually happens in the real world.
+        </p>
+      </div>
     </div>
   </article>
 </BaseLayout>

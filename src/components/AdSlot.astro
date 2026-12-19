@@ -18,19 +18,19 @@ const wrapperClasses =
 
 const boxClasses =
   slotKey === "homeLeaderboard"
-    ? "w-[320px] min-h-[50px] md:w-[728px] md:min-h-[90px] bg-[#FFFFFF] border border-[#E2E8F0] flex items-center justify-center"
+    ? "w-[320px] min-h-[50px] md:w-[728px] md:min-h-[90px] brochure-card flex items-center justify-center rounded"
     : slotKey === "carInArticle"
-      ? "w-[320px] min-h-[100px] md:w-[728px] md:min-h-[90px] bg-[#FFFFFF] border border-[#E2E8F0] flex items-center justify-center"
-      : "w-[300px] min-h-[250px] bg-[#FFFFFF] border border-[#E2E8F0] flex items-center justify-center";
+      ? "w-[320px] min-h-[100px] md:w-[728px] md:min-h-[90px] brochure-card flex items-center justify-center rounded"
+      : "w-[300px] min-h-[250px] brochure-card flex items-center justify-center rounded";
 ---
 
 {showSlot && (
   <aside class={wrapperClasses} aria-label="Advertisement">
-    <span class="text-[11px] font-mono uppercase tracking-widest text-[#475569] mb-1.5 text-center">
+    <span class="text-[11px] font-mono uppercase tracking-widest text-[#CBD5E1] mb-1.5 text-center">
       {adsConfig.labelText || "ADVERTISEMENT"}
     </span>
     <div class={boxClasses} data-ad-slot={slotKey} data-ad-provider={adsConfig.provider}>
-      <span class="text-xs font-mono text-[#475569]">Reserved Slot ({slot.desktop.width}x{slot.desktop.height})</span>
+      <span class="text-xs font-mono text-[#CBD5E1]">Reserved Slot ({slot.desktop.width}x{slot.desktop.height})</span>
     </div>
   </aside>
 )}
