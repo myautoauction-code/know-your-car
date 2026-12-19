@@ -1,0 +1,184 @@
+{
+  "make": "Proton",
+  "model": "Iriz",
+  "chassisCode": "P2-30A",
+  "year": "2014-2016",
+  "segment": "Compact Hatchback",
+  "verdict": "INSPECT",
+  "verdictSummary": "At over 150,000 km, the 2014 Iriz offers a rigid safety structure and standard ESC for little money, but requires a rigorous pre-purchase inspection. Buyers must verify the service history of the Punch VT2+ CVT and ensure the timing belt and cooling system have been maintained to avoid immediate four-figure repairs.",
+  "targetMileageKm": "150,000 km+",
+  "marketPriceRangeRm": "RM 6,000 - RM 17,800",
+  "tenYearCostRm": "RM 5,000 - RM 7,000 annual running cost",
+  "summary": "The 2014 Proton Iriz is a Malaysian-built compact hatchback featuring a robust safety shell and CamPro VVT engines. It suits budget-conscious buyers seeking superior active safety and handling compared to period rivals.",
+  "topFaults": [
+    "Punch VT2+ CVT start-clutch wear and pressure loss",
+    "Rubber timing belt tooth shear or water pump failure",
+    "Cooling system scaling and radiator core corrosion from tap water",
+    "Collapsed 4-piece engine mountings causing idle vibration",
+    "Aircond cooling coil leaks and dashboard rattles"
+  ],
+  "tags": [
+    "budget hatch",
+    "malaysia ckd",
+    "s4pe",
+    "s4ph",
+    "punch cvt",
+    "getrag 5mt",
+    "front-wheel drive"
+  ],
+  "variants": [
+    {
+      "name": "1.3 Standard (MT / CVT)",
+      "engine": "1,332 cc S4PE VVT",
+      "transmission": "5MT or Punch VT2+ CVT",
+      "years": "2014-2016",
+      "recommendation": "ACCEPTABLE",
+      "notes": "2 airbags, VDC/ESC, HHA, ISOFIX, 14\" alloys, unpainted mirrors/handles, no rear wiper."
+    },
+    {
+      "name": "1.3 Executive (MT / CVT)",
+      "engine": "1,332 cc S4PE VVT",
+      "transmission": "5MT or Punch VT2+ CVT",
+      "years": "2014-2016",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Adds body-coloured bodykit/mirrors/handles, rear wiper, rounded spoiler, dual USB chargers."
+    },
+    {
+      "name": "1.6 Executive (MT / CVT)",
+      "engine": "1,597 cc S4PH VVT",
+      "transmission": "5MT or Punch VT2+ CVT",
+      "years": "2014-2016",
+      "recommendation": "RECOMMENDED",
+      "notes": "Adds 15\" alloys, fog lamps, steering audio buttons, 6.2\" Android touchscreen + reverse camera."
+    },
+    {
+      "name": "1.6 Premium (MT / CVT)",
+      "engine": "1,597 cc S4PH VVT",
+      "transmission": "5MT or Punch VT2+ CVT",
+      "years": "2014-2016",
+      "recommendation": "RECOMMENDED",
+      "notes": "Adds 6 airbags, leather seats/steering, keyless entry & push-start, auto-fold mirrors, auto headlamps, LED DRLs."
+    }
+  ],
+  "diagnosticThresholds": [
+    {
+      "mileageKm": "150,000 km+",
+      "system": "CamPro VVT Engine",
+      "fault": "Blow-by gunking intake/MAP sensor, valve cover leaks",
+      "obdCodes": "Scan for misfire / O2 / MAP codes",
+      "symptoms": "Engine stutter, oil pooling in spark plug wells",
+      "repairCostRm": "RM 150 - RM 400",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "80,000 - 100,000 km",
+      "system": "Timing Belt & Water Pump",
+      "fault": "Rubber belt tooth shear or water pump bearing seizure",
+      "obdCodes": "No electronic sensor",
+      "symptoms": "Engine won't start, catastrophic valve-to-piston damage",
+      "repairCostRm": "RM 600 - RM 800",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "150,000 - 250,000 km",
+      "system": "Punch VT2+ CVT",
+      "fault": "Start-clutch wear, steel belt slip, pressure loss",
+      "obdCodes": "P1765 (secondary pulley low pressure)",
+      "symptoms": "Limp mode, free-gear mode, shuddering on launch",
+      "repairCostRm": "RM 3,500 - RM 5,000",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "120,000 - 160,000 km",
+      "system": "Cooling System",
+      "fault": "Thermostat sticking, radiator core corrosion",
+      "obdCodes": "No electronic sensor",
+      "symptoms": "6 blinking temperature bars, overheating",
+      "repairCostRm": "RM 300 - RM 600",
+      "severity": "HIGH"
+    }
+  ],
+  "ownerConsensus": {
+    "summary": "Owners praise the car's planted highway handling, sturdy chassis, and standard active safety features, but warn against neglected Punch CVTs and worn engine mountings.",
+    "strengths": [
+      "Rigid HPF body shell providing class-leading highway stability",
+      "Standard ESC, traction control, and Hill-Hold Assist on all trims",
+      "Simple S4PE/S4PH engines with widely available spare parts"
+    ],
+    "weaknesses": [
+      "Noisy, rubbery low-speed CVT operation prone to start-clutch shudder",
+      "Heavier fuel consumption and cabin drone at highway speeds",
+      "Interior dashboard rattles and sagging engine mountings"
+    ],
+    "mechanicQuote": "High-mileage survivors are almost always manual units or CVTs whose owners changed fluid every 25,000 km, used proper coolant, and never skipped timing belt services."
+  },
+  "ownershipCosts": [
+    {
+      "category": "Fuel (18,000 km/yr @ 7.5 L/100 km)",
+      "annualRm": "RM 2,686 (BUDI95) / RM 4,617 (Unsubsidised)",
+      "tenYearRm": "RM 26,860 - RM 46,170",
+      "notes": "Calculated using Dec 2026 BUDI95 (RM1.99/L) vs unsubsidised RON95 (RM3.42/L)."
+    },
+    {
+      "category": "Road Tax & Insurance",
+      "annualRm": "RM 352 - RM 387",
+      "tenYearRm": "RM 3,520 - RM 3,870",
+      "notes": "Road tax RM70-RM90/yr; Comprehensive insurance at 55% NCD for RM12k sum insured."
+    },
+    {
+      "category": "Maintenance Reserve",
+      "annualRm": "RM 1,500 - RM 2,500",
+      "tenYearRm": "RM 15,000 - RM 25,000",
+      "notes": "Covers routine wear items, servicing, suspension parts, and minor repairs."
+    }
+  ],
+  "rivals": [
+    {
+      "name": "Perodua Myvi Mk2",
+      "years": "2011-2013",
+      "priceRangeRm": "RM 8,900 - RM 16,800",
+      "comparison": "More durable 4-speed automatic and cheaper parts, but older age, only 2 airbags, and no ESC."
+    },
+    {
+      "name": "Perodua Axia",
+      "years": "2014-2016",
+      "priceRangeRm": "RM 8,000 - RM 15,000",
+      "comparison": "Significantly better fuel economy and low road tax, but weaker highway power, 3-cylinder vibration, and no ESC."
+    },
+    {
+      "name": "Proton Saga FLX / VVT",
+      "years": "2014-2017",
+      "priceRangeRm": "RM 7,500 - RM 15,800",
+      "comparison": "Offers a larger 420 L sedan boot and shares Iriz 1.3 parts, but features fewer airbags and ESC only on later Premium trims."
+    }
+  ],
+  "ppiChecklist": [
+    {
+      "area": "Transmission",
+      "item": "Punch VT2+ CVT Performance",
+      "redFlag": "Start-clutch shudder, delayed engagement, P1765 OBD code, or lack of 25k-30k km fluid service records."
+    },
+    {
+      "area": "Engine Bay",
+      "item": "Cooling System & Timing Belt",
+      "redFlag": "Rust-coloured tap water in expansion tank, missing timing belt replacement invoices, or oil leaks in spark plug wells."
+    },
+    {
+      "area": "Chassis & Suspension",
+      "item": "Engine Mounts & EPS Rack",
+      "redFlag": "Severe idle vibration from collapsed mounts or steering rack clunks over speed bumps."
+    },
+    {
+      "area": "Electronics",
+      "item": "ECU/TCU Scans & Accessories",
+      "redFlag": "Stored diagnostic trouble codes, malfunctioning power window motors, or airbag warning lights."
+    }
+  ],
+  "slug": "2014-proton-iriz-150k-know-your-car-guide-en",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases/download/guides-archive/2014-proton-iriz-150k-know-your-car-guide-en.pdf",
+  "driveFileId": "1B9ZQxFeyuYLbiUKNEqFoDld_V2JcFvz4",
+  "safeFilename": "2014-proton-iriz-150k-know-your-car-guide-en.pdf",
+  "pdfFileSizeBytes": 5754764,
+  "publishedAt": "2026-12-19",
+  "sampleGuide": false
+}
