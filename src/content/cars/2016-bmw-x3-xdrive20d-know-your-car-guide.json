@@ -1,0 +1,204 @@
+{
+  "make": "BMW",
+  "model": "X3 xDrive20d",
+  "chassisCode": "F25 LCI",
+  "year": "2014-2017",
+  "segment": "Euro Executive SUV",
+  "verdict": "INSPECT",
+  "verdictSummary": "The 2016 BMW X3 xDrive20d offers robust torque, excellent fuel economy, and strong mechanical durability compared to its petrol siblings. However, buying a decade-old diesel luxury SUV requires budgeting for a baseline cooling, fluid, and emissions refresh before enjoying worry-free mileage.",
+  "targetMileageKm": "95,000–100,000+ km",
+  "marketPriceRangeRm": "RM 37,888 – RM 43,800",
+  "tenYearCostRm": "RM 4,000 – RM 6,000/year ongoing",
+  "summary": "This guide covers the used 2016 BMW X3 xDrive20d (F25 LCI) in Malaysia, detailing specs, common faults, diesel upkeep, and realistic repair costs.",
+  "topFaults": [
+    "DPF soot and ash accumulation from urban short trips",
+    "EPS rack thrust-piece wear causing front-left low-speed clunks",
+    "Perishing plastic coolant flanges and oil filter housing gaskets",
+    "Sticky inner door pull handles and sagging roof-lining due to tropical heat",
+    "xDrive transfer case clutch pack overheating from mismatched tyre tread depths"
+  ],
+  "tags": [
+    "Diesel",
+    "B47D20",
+    "ZF 8HP45Z",
+    "AWD",
+    "Compact Executive SUV"
+  ],
+  "variants": [
+    {
+      "name": "xDrive20d",
+      "engine": "B47D20 2.0L Diesel",
+      "transmission": "ZF 8HP45Z 8-Speed Automatic",
+      "years": "2014-2017",
+      "recommendation": "RECOMMENDED",
+      "notes": "Most durable F25 variant on local roads with revised timing chain architecture."
+    },
+    {
+      "name": "xDrive20i",
+      "engine": "N20B20 2.0L Petrol",
+      "transmission": "ZF 8HP45Z 8-Speed Automatic",
+      "years": "2014-2017",
+      "recommendation": "ACCEPTABLE",
+      "notes": "More common petrol option but prone to higher rates of timing-chain guide failure."
+    },
+    {
+      "name": "Pre-LCI 20d",
+      "engine": "N47D20 2.0L Diesel",
+      "transmission": "ZF 8HP45Z 8-Speed Automatic",
+      "years": "2013-2014",
+      "recommendation": "AVOID",
+      "notes": "Carries significantly higher risk of premature rear timing-chain wear."
+    }
+  ],
+  "diagnosticThresholds": [
+    {
+      "mileageKm": "150,000–250,000+ km",
+      "system": "DPF Soot & Ash",
+      "fault": "Blocked DPF or high ash mass",
+      "obdCodes": "N/A",
+      "symptoms": "Soot >45-55g locked; Ash >50-60g or near-0g reset flag",
+      "repairCostRm": "150–1,800 (clean) / 3,000–20,000+ (new)",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "100,000–150,000 km",
+      "system": "DPF Pressure & EGT",
+      "fault": "Differential pressure sensor failure",
+      "obdCodes": "N/A",
+      "symptoms": "≥10 mbar at idle, >30% mismatch, or EGT stuck at 300–400 °C",
+      "repairCostRm": "350–750",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "180,000–250,000+ km",
+      "system": "Injectors",
+      "fault": "Solenoid injector wear",
+      "obdCodes": "N/A",
+      "symptoms": "Correction exceeding ±2.5 mg/stroke (rough idle, smoke)",
+      "repairCostRm": "1,500–3,500",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "100,000–150,000 km",
+      "system": "EGR Valve & Swirl Flaps",
+      "fault": "Soot buildup and valve restriction",
+      "obdCodes": "N/A",
+      "symptoms": "EGR flow <80%; intake carbon buildup causing hesitation",
+      "repairCostRm": "388–600",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "235,000–300,000+ km",
+      "system": "B47 Timing Chain",
+      "fault": "Chain stretch or guide wear",
+      "obdCodes": "N/A",
+      "symptoms": ">3.5° cam-to-crank angle deviation or metallic cold-start scraping",
+      "repairCostRm": "4,500–7,500",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "150,000+ km",
+      "system": "xDrive ATC45L",
+      "fault": "Transfer case clutch wear",
+      "obdCodes": "VTG fault codes",
+      "symptoms": "Shudder on tight turns, high clutch wear counter",
+      "repairCostRm": "600–1,200",
+      "severity": "MEDIUM"
+    }
+  ],
+  "ownerConsensus": {
+    "summary": "Owners and independent mechanics agree that the B47-powered F25 LCI is a tough, reliable cruiser when maintained with frequent oil changes, though peripheral plastic components and emissions systems require vigilance.",
+    "strengths": [
+      "Excellent highway fuel economy and 400 Nm of low-end torque",
+      "Robust B47 block and reliable ZF 8-speed transmission",
+      "Conventional passive dampers avoid expensive electronic suspension bills"
+    ],
+    "weaknesses": [
+      "Urban driving clogs the DPF and differential pressure sensors",
+      "Cabin heat degrades inner door pulls and roof-lining fabric",
+      "Plastic engine components and coolant flanges degrade over time"
+    ],
+    "mechanicQuote": "Local diesel examples reliably pass 300,000 km if serviced regularly, but ensure you verify DPF health and coolant flange integrity before buying."
+  },
+  "ownershipCosts": [
+    {
+      "category": "Day-1 Baseline Refresh",
+      "annualRm": "N/A",
+      "tenYearRm": "6,000–10,000 (upfront)",
+      "notes": "Recommended for fluid changes, cooling system, and minor suspension cleanup on purchase."
+    },
+    {
+      "category": "Ongoing Maintenance",
+      "annualRm": "4,000–6,000",
+      "tenYearRm": "40,000–60,000",
+      "notes": "Covers regular servicing, 8,000-10,000 km LL-04 oil intervals, and wear-and-tear items."
+    },
+    {
+      "category": "Road Tax",
+      "annualRm": "438.00",
+      "tenYearRm": "4,380",
+      "notes": "Peninsular private non-saloon (SUV/4x4) schedule."
+    },
+    {
+      "category": "Fuel (BUDI Diesel)",
+      "annualRm": "2,047.50",
+      "tenYearRm": "20,475",
+      "notes": "Based on eligible MyKad quota at RM 2.10/L for 15,000 km/year."
+    }
+  ],
+  "rivals": [
+    {
+      "name": "Audi Q5 2.0 TFSI",
+      "years": "2013-2016",
+      "priceRangeRm": "RM 24,600 – 46,999",
+      "comparison": "Lower entry price and similar ZF 8AT, but noticeably higher petrol consumption and cooling upkeep."
+    },
+    {
+      "name": "Mercedes GLC 250",
+      "years": "2015-2016",
+      "priceRangeRm": "RM 325,888 (New OTR)",
+      "comparison": "Newer cabin layout and safety features, but less torque and pricier 20-inch tyres."
+    },
+    {
+      "name": "Volvo XC60 2.0 T5",
+      "years": "2014-2016",
+      "priceRangeRm": "RM 289,000 (New OTR)",
+      "comparison": "Undercuts X3 on price with BLIS, but FWD-only with a smaller boot and smaller specialist network."
+    },
+    {
+      "name": "Honda CR-V 2.0/2.4",
+      "years": "2015-2016",
+      "priceRangeRm": "RM 27,800 – 43,800",
+      "comparison": "Larger 589 L boot and durable NA engine, but trades away torque, AWD poise, and cabin polish."
+    }
+  ],
+  "ppiChecklist": [
+    {
+      "area": "Engine Bay",
+      "item": "B47D20 Engine Code & EGR Cooler",
+      "redFlag": "Presence of older N47 engine or uncompleted EGR recall work leading to coolant leaks."
+    },
+    {
+      "area": "Diagnostics",
+      "item": "ISTA DPF & Injector Scan",
+      "redFlag": "DPF soot >45-55g locked, ash mass near-zero resets, or injector correction >±2.5 mg/stroke."
+    },
+    {
+      "area": "Drivetrain",
+      "item": "xDrive Transfer Case & Steering",
+      "redFlag": "Shudder on tight full-lock U-turns, mismatched tyres, or low-speed front steering clunks."
+    },
+    {
+      "area": "Body & Interior",
+      "item": "Flood History & Wear",
+      "redFlag": "Under-seat corrosion, damp carpet seams, melting door handles, and sagging roof-lining."
+    }
+  ],
+  "slug": "2016-bmw-x3-xdrive20d-know-your-car-guide",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases/download/guides-archive/2016-bmw-x3-xdrive20d-know-your-car-guide.pdf",
+  "driveFileId": "1IQgzmwFZ9FBtspAjKnaRSk2fmgU4J02R",
+  "safeFilename": "2016-bmw-x3-xdrive20d-know-your-car-guide.pdf",
+  "pdfFileSizeBytes": 11032649,
+  "publishedAt": "2026-12-19",
+  "sampleGuide": false
+}
