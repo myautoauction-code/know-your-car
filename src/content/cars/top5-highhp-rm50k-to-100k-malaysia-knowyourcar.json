@@ -1,0 +1,217 @@
+{
+  "make": "Mercedes-Benz / Audi / Nissan / Renault / BMW",
+  "model": "Top 5 Cars for Car Guys (A45, S5, 350Z, Megane RS 265, 330i)",
+  "chassisCode": "W176 / B8.5 / Z33 / Mk3 / F30 LCI",
+  "year": "2003-2017",
+  "segment": "Enthusiast Performance (Hatch, Coupe, Sedan)",
+  "verdict": "INSPECT",
+  "verdictSummary": "This tier unlocks genuine factory performance engineering but demands careful mechanical due diligence and dedicated cash reserves. Buyers must budget heavily for preventative maintenance, high-mileage fluid histories, and statutory road taxes depending on engine displacement.",
+  "targetMileageKm": "100,000-120,000 km",
+  "marketPriceRangeRm": "RM 43,055 - RM 135,000",
+  "tenYearCostRm": "RM 15,000 - RM 20,000 (Day-1 Reserve)",
+  "summary": "An unbiased comparison of five enthusiast platforms spanning 252-381 hp within the RM 50,000 to RM 100,000 used market in Peninsular Malaysia. It covers performance, failure points, local maintenance costs, road tax implications, and ownership rules.",
+  "topFaults": [
+    "7G-DCT clutch slip and mechatronic wear in Mercedes-AMG A45",
+    "Audi S5 PCV oil separator, thermostat, and water pump failures",
+    "Nissan 350Z HR oil gallery gasket and Rev-Up oil consumption",
+    "Renault Megane RS 265 timing belt neglect and Perfohub swivel hub wear",
+    "BMW 330i B48 plastic oil filter housing and coolant hose cracking"
+  ],
+  "tags": [
+    "RM50k-RM100k",
+    "Enthusiast",
+    "Turbocharged",
+    "Naturally Aspirated",
+    "Malaysia"
+  ],
+  "variants": [
+    {
+      "name": "Mercedes-AMG A45",
+      "engine": "M133 1,991 cc Twin-scroll turbo I4",
+      "transmission": "7G-DCT wet 4MATIC AWD",
+      "years": "2013-2016",
+      "recommendation": "RECOMMENDED",
+      "notes": "Pre-FL and FL share core M133 block; verify stock vs remapped ECU and Haldex service proof."
+    },
+    {
+      "name": "Audi S5 3.0 TFSI",
+      "engine": "EA837 2,995 cc Supercharged V6",
+      "transmission": "7-spd DL501 S tronic quattro AWD",
+      "years": "2012-2013",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Facelift B8.5 switched from earlier 4.2L V8 NA to 3.0T supercharged V6 with lower tax and strong tuning margin."
+    },
+    {
+      "name": "Nissan Fairlady 350Z",
+      "engine": "VQ35DE / VQ35HR 3,498 cc NA V6",
+      "transmission": "6MT or 5AT RWD",
+      "years": "2003-2008",
+      "recommendation": "ACCEPTABLE",
+      "notes": "2003-04 DE (287 hp), 2005-06 Rev-Up (300 hp), 2007-08 HR (306 hp, dual-intake hood bulge)."
+    },
+    {
+      "name": "Renault Megane RS 265 Cup",
+      "engine": "F4Rt 1,998 cc Twin-scroll turbo I4",
+      "transmission": "6-spd Manual FWD + mech. LSD",
+      "years": "2012-2015",
+      "recommendation": "RECOMMENDED",
+      "notes": "Cup chassis brings stiffer suspension, Brembo 4-pot calipers, and mechanical helical LSD."
+    },
+    {
+      "name": "BMW 330i M Sport",
+      "engine": "B48B20 1,998 cc Twin-scroll turbo I4",
+      "transmission": "ZF 8HP 8-spd Auto RWD",
+      "years": "2016-2017",
+      "recommendation": "RECOMMENDED",
+      "notes": "Modular B48 fixes older N20 timing-chain guide issues; confirm LCI taillights and M Sport package."
+    }
+  ],
+  "diagnosticThresholds": [
+    {
+      "mileageKm": "100,000-120,000 km",
+      "system": "Transmission / Drivetrain",
+      "fault": "7G-DCT clutch slip / mechatronic wear",
+      "obdCodes": "TCU pressure/clutch faults",
+      "symptoms": "Reverse clunk, hard upshifts, AWD lockup failure",
+      "repairCostRm": "RM 700 - RM 1,000 (fluid) / €2,500+ (mechatronic)",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "100,000-120,000 km",
+      "system": "Cooling / Engine",
+      "fault": "Audi S5 PCV oil separator, thermostat & water pump",
+      "obdCodes": "Cam-phase codes, coolant errors",
+      "symptoms": "Sweet coolant smell, cold-start chain-tensioner rattle >2 s",
+      "repairCostRm": "RM 15,000 - RM 20,000 (preventative pack)",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "100,000-120,000 km",
+      "system": "Engine / Lubrication",
+      "fault": "Nissan 350Z VQ35HR oil gallery gasket / Rev-Up oil consumption",
+      "obdCodes": "P0011 / P0021",
+      "symptoms": "Low hot idle oil pressure, oil in spark-plug wells, tailpipe soot",
+      "repairCostRm": "RM 10,000 - RM 15,000 reserve",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "100,000-120,000 km",
+      "system": "Engine / Suspension",
+      "fault": "Renault Megane RS timing belt & Perfohub swivel hubs",
+      "obdCodes": "N/A",
+      "symptoms": "Front lower hub play, whining gearbox bearings in 1st-3rd",
+      "repairCostRm": "RM 10,000 - RM 15,000 reserve",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "100,000-120,000 km",
+      "system": "Cooling / Engine",
+      "fault": "BMW 330i B48 plastic Oil Filter Housing & coolant hoses cracking",
+      "obdCodes": "Cooling system faults",
+      "symptoms": "Dried coolant crust under intake manifold, burning oil smell",
+      "repairCostRm": "RM 3,000 - RM 4,000 (full cooling overhaul)",
+      "severity": "MEDIUM"
+    }
+  ],
+  "ownerConsensus": {
+    "summary": "Enthusiasts across Malaysian forums and ownership groups praise the raw performance and unique driving dynamics of these five models, but universally warn against buying neglected examples without service history or cash reserves.",
+    "strengths": [
+      "Exceptional performance-per-ringgit value compared to brand new models",
+      "Strong aftermarket support and specialist mechanic availability in Klang Valley",
+      "Distinct enthusiast identities spanning AWD, RWD, FWD, and manual or automatic transmissions"
+    ],
+    "weaknesses": [
+      "Stiff ride quality and firm suspensions over local potholes",
+      "High road tax bills for larger displacement engines like the Nissan 350Z (RM 4,371/yr)",
+      "Steep parts pricing and mandatory preventative maintenance costs"
+    ],
+    "mechanicQuote": "Stock cars with strict fluid logs survive past 120,000 km reliably, whereas cheap modified units routinely break gearboxes and blow engines."
+  },
+  "ownershipCosts": [
+    {
+      "category": "Mercedes-AMG A45",
+      "annualRm": "RM 376 (Road Tax)",
+      "tenYearRm": "RM 15,000 - RM 20,000 (Day-1 Reserve)",
+      "notes": "Rated fuel economy 14.5 km/L on RON97; special perils ~RM 172/yr."
+    },
+    {
+      "category": "Audi S5 (B8.5 3.0T)",
+      "annualRm": "RM 2,118 (Road Tax)",
+      "tenYearRm": "RM 15,000 - RM 20,000 (Day-1 Reserve)",
+      "notes": "Special perils ~RM 122/yr; requires preventative supercharger-off service pack."
+    },
+    {
+      "category": "Nissan 350Z (Z33)",
+      "annualRm": "RM 4,371 (Road Tax)",
+      "tenYearRm": "RM 10,000 - RM 15,000 (Day-1 Reserve)",
+      "notes": "Real fuel economy ~7.0 km/L on RON97; high road tax bracket."
+    },
+    {
+      "category": "Renault Megane RS 265 Cup",
+      "annualRm": "RM 379 (Road Tax)",
+      "tenYearRm": "RM 10,000 - RM 15,000 (Day-1 Reserve)",
+      "notes": "Rated fuel economy 12.2 km/L on RON97; special perils ~RM 145/yr."
+    },
+    {
+      "category": "BMW 330i M Sport (F30 LCI)",
+      "annualRm": "RM 379 (Road Tax)",
+      "tenYearRm": "RM 8,000 - RM 10,000 (Day-1 Reserve)",
+      "notes": "Rated fuel economy 16.4 km/L on RON97; special perils ~RM 148/yr."
+    }
+  ],
+  "rivals": [
+    {
+      "name": "BMW 335i F30 Sport",
+      "years": "2012-2014",
+      "priceRangeRm": "RM 48,900 - RM 98,800",
+      "comparison": "Refined inline-6 cruiser with heavier RM 2,078/yr road tax."
+    },
+    {
+      "name": "VW Scirocco R (Typ 13)",
+      "years": "2012-2016",
+      "priceRangeRm": "RM 52,000 - RM 75,500",
+      "comparison": "Stylish 2-door with strong value buy-in; requires cam follower and DSG service checks."
+    },
+    {
+      "name": "Toyota 86 / Subaru BRZ",
+      "years": "2012-2016",
+      "priceRangeRm": "RM 69,900 - RM 99,888",
+      "comparison": "Pure chassis feel and low road tax, but much lower straight-line torque."
+    },
+    {
+      "name": "VW Golf GTI Mk7",
+      "years": "2013-2017",
+      "priceRangeRm": "RM 43,800 - RM 99,800",
+      "comparison": "Practical everyday hatch; watch out for 1.4 TSI conversion units."
+    }
+  ],
+  "ppiChecklist": [
+    {
+      "area": "Engine & Drivetrain",
+      "item": "ECU/TCU Fault Scan",
+      "redFlag": "Active clutch slip codes, pressure faults, or cam-phase timing errors."
+    },
+    {
+      "area": "Cooling System",
+      "item": "Coolant Leaks & Housing Integrity",
+      "redFlag": "Dried coolant crust under intake manifolds, sweet coolant smells, or failing water pumps."
+    },
+    {
+      "area": "Documentation & History",
+      "item": "VOC Grant & Import Verification",
+      "redFlag": "Mismatched specs, lower-trim bodykit conversions, or missing Japanese auction grade sheets on recond units."
+    },
+    {
+      "area": "Mechanical & Suspension",
+      "item": "Specialist Hub & Suspension Check",
+      "redFlag": "Front lower hub play, steering rack rattles, or clunking gearboxes."
+    }
+  ],
+  "slug": "top5-highhp-rm50k-to-100k-malaysia-knowyourcar",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases/download/guides-archive/top5-highhp-rm50k-to-100k-malaysia-knowyourcar.pdf",
+  "driveFileId": "1EYVrh-sTMsLDmzj5sg_OAsMCHxONLlao",
+  "safeFilename": "top5-highhp-rm50k-to-100k-malaysia-knowyourcar.pdf",
+  "pdfFileSizeBytes": 2558477,
+  "publishedAt": "2026-12-20",
+  "sampleGuide": false
+}
