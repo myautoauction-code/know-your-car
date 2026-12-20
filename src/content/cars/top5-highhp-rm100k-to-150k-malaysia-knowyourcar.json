@@ -1,0 +1,190 @@
+{
+  "make": "Mercedes-Benz / Ford / Volkswagen / Porsche / Subaru",
+  "model": "AMG C43 / Mustang / Golf R / Cayman / BRZ",
+  "chassisCode": "W205 FL / S550 / Mk7-7.5 / 987.2 FL / ZD8",
+  "year": "2009-2023",
+  "segment": "Performance Car Dossier",
+  "verdict": "INSPECT",
+  "verdictSummary": "These performance cars offer modern architectures and high horsepower between RM 100,000 and RM 150,000 in Malaysia. However, each requires strict pre-purchase inspections to avoid high-risk issues like camshaft phaser wear, coolant intrusion, or neglected Haldex systems.",
+  "targetMileageKm": "40,000 – 130,000 km",
+  "marketPriceRangeRm": "RM 98,800 – RM 149,000",
+  "tenYearCostRm": "RM 25,000 – RM 125,000",
+  "summary": "An unbiased Malaysian used-market dossier comparing five enthusiast performance cars priced between RM 100k and RM 150k. It provides technical specifications, known failure modes, local workshop costs, and a step-by-step buyer action plan.",
+  "topFaults": [
+    "Cold-start camshaft phaser rattle on Mercedes-AMG C43",
+    "Pre-2020 open-deck coolant intrusion (Ecoboom) on Ford Mustang EcoBoost",
+    "Plastic water pump and thermostat housing leaks on VW Golf R",
+    "Potential bore scoring and HPFP wear on Porsche Cayman S 3.4",
+    "Excess factory RTV silicone sealant flaking into oil pickup on Subaru BRZ 2.4"
+  ],
+  "tags": [
+    "budget-RM100k-150k",
+    "malaysia-dossier",
+    "performance-car",
+    "turbo-naturally-aspirated",
+    "rwd-awd"
+  ],
+  "variants": [
+    {
+      "name": "Mercedes-AMG C43 4MATIC Sedan",
+      "engine": "3.0L V6 Bi-Turbo M276 DELA 30",
+      "transmission": "9G-TRONIC 9AT 4MATIC AWD",
+      "years": "2018–2019",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Pekan CKD Sedan with 362 hp or 385 hp. Watch for cold-start camshaft phaser rattle."
+    },
+    {
+      "name": "Ford Mustang 2.3 EcoBoost Fastback",
+      "engine": "2.3L Turbo I4 EcoBoost",
+      "transmission": "6-speed / 10-speed Auto RWD",
+      "years": "2016–2018",
+      "recommendation": "ACCEPTABLE",
+      "notes": "SDAC CBU Fastback. Pre-2020 models carry open-deck coolant-intrusion risks."
+    },
+    {
+      "name": "Volkswagen Golf R",
+      "engine": "2.0L Turbo I4 EA888 Gen 3",
+      "transmission": "6-spd DQ250 / 7-spd DQ381 4MOTION AWD",
+      "years": "2014–2019",
+      "recommendation": "ACCEPTABLE",
+      "notes": "VPCM CBU hot hatch benchmark. Beware of heavily tuned examples and neglected Haldex pumps."
+    },
+    {
+      "name": "Porsche Cayman",
+      "engine": "2.9L PFI / 3.4L DFI Flat-6",
+      "transmission": "7-spd PDK / rare 6MT RWD",
+      "years": "2009–2012",
+      "recommendation": "RECOMMENDED",
+      "notes": "Base 2.9 is near-bulletproof and free of IMS bearing issues. S 3.4 needs stricter bore checks."
+    },
+    {
+      "name": "Subaru BRZ 2.4",
+      "engine": "2.4L NA Flat-4 FA24D",
+      "transmission": "6MT / 6AT Auto RWD",
+      "years": "2021–2023",
+      "recommendation": "RECOMMENDED",
+      "notes": "Modern analog RWD coupe. Inspect RTV silicone sealant on oil pickup strainer."
+    }
+  ],
+  "diagnosticThresholds": [
+    {
+      "mileageKm": "90,000+",
+      "system": "Engine / Valvetrain",
+      "fault": "Cold-start camshaft phaser rattle",
+      "obdCodes": "Cam phaser timing correlation codes",
+      "symptoms": "1-3 second rattle on cold start",
+      "repairCostRm": "RM 7,500 – 15,000",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "80,000 – 130,000",
+      "system": "Cooling / Engine Block",
+      "fault": "Internal coolant intrusion (Ecoboom)",
+      "obdCodes": "P0302, P0303, P0456, P0496",
+      "symptoms": "Coolant loss, oily sheen in coolant tank, white exhaust smoke",
+      "repairCostRm": "Engine rebuild / replacement cost",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "80,000 – 130,000",
+      "system": "Cooling System",
+      "fault": "Plastic water pump and thermostat housing leak",
+      "obdCodes": "P0299, P0300-P0304",
+      "symptoms": "Coolant level drops, underboost or misfire codes",
+      "repairCostRm": "RM 1,350 – 7,000",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "65,000+",
+      "system": "Engine / Intake",
+      "fault": "Intake valve carbon buildup",
+      "obdCodes": "Misfire counters",
+      "symptoms": "Rough idle, hesitation under acceleration",
+      "repairCostRm": "Specialist walnut blasting cost",
+      "severity": "MEDIUM"
+    }
+  ],
+  "ownerConsensus": {
+    "summary": "Owners praise the strong performance, daily drivability, and market presence of these five models, but warn about high maintenance bills, fuel consumption, and the importance of checking service histories.",
+    "strengths": [
+      "Significant discount from original high new-car prices",
+      "Strong performance, handling, and daily usability",
+      "Active local specialist and aftermarket support in Malaysia"
+    ],
+    "weaknesses": [
+      "High ongoing maintenance, tyre, and brake replacement costs",
+      "Risk of purchasing abused or heavily tuned vehicles",
+      "Age-related rubber and component wear on older models"
+    ],
+    "mechanicQuote": "Always engage a qualified independent specialist for a pre-purchase inspection and brand-specific OBD scan before committing."
+  },
+  "ownershipCosts": [
+    {
+      "category": "Maintenance Reserve (BRZ)",
+      "annualRm": "RM 2,500 – 4,000",
+      "tenYearRm": "N/A",
+      "notes": "Lowest ongoing reserve due to newer age and simple naturally aspirated layout."
+    },
+    {
+      "category": "Maintenance Reserve (Golf R / Mustang)",
+      "annualRm": "RM 4,000 – 7,500",
+      "tenYearRm": "N/A",
+      "notes": "Moderate upkeep for forced induction inline-4 engines."
+    },
+    {
+      "category": "Maintenance Reserve (Cayman / AMG C43)",
+      "annualRm": "RM 6,000 – 12,500",
+      "tenYearRm": "N/A",
+      "notes": "Highest reserves due to Porsche specialist parts pricing and twin-turbo V6 complexity."
+    }
+  ],
+  "rivals": [
+    {
+      "name": "BMW M340i xDrive G20",
+      "years": "Recent",
+      "priceRangeRm": "RM 200,000 – 288,000",
+      "comparison": "Higher used market price point compared to the RM 100k-150k bracket."
+    },
+    {
+      "name": "Toyota GR86 ZN8",
+      "years": "2022+",
+      "priceRangeRm": "RM 295,000 – 305,000 (New)",
+      "comparison": "Identical mechanical twin to Subaru BRZ, but higher priced when new."
+    },
+    {
+      "name": "Mazda MX-5 RF 2.0 ND2",
+      "years": "2018–2022",
+      "priceRangeRm": "RM 99,800 – 149,800",
+      "comparison": "Offers open-air lightweight agility as a notable runner-up in this price tier."
+    }
+  ],
+  "ppiChecklist": [
+    {
+      "area": "Engine / Valvetrain",
+      "item": "Camshaft phasers and timing chain",
+      "redFlag": "Cold-start rattle lasting longer than 3 seconds"
+    },
+    {
+      "area": "Cooling System",
+      "item": "Coolant expansion tank and hoses",
+      "redFlag": "Oily sheen in coolant, coolant loss, or white smoke"
+    },
+    {
+      "area": "Transmission / AWD",
+      "item": "Haldex pump and clutch packs",
+      "redFlag": "Silent loss of AWD function or lack of service history"
+    },
+    {
+      "area": "Provenance & Documentation",
+      "item": "Auction sheet / SCRUT report / VIN",
+      "redFlag": "Odometer rollbacks, mismatched chassis numbers, or flood history"
+    }
+  ],
+  "slug": "top5-highhp-rm100k-to-150k-malaysia-knowyourcar",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases/download/guides-archive/top5-highhp-rm100k-to-150k-malaysia-knowyourcar.pdf",
+  "driveFileId": "1uErdjLdeA8c0yYBfwqf69jtzrRb4qmfD",
+  "safeFilename": "top5-highhp-rm100k-to-150k-malaysia-knowyourcar.pdf",
+  "pdfFileSizeBytes": 7626830,
+  "publishedAt": "2026-12-20",
+  "sampleGuide": false
+}
