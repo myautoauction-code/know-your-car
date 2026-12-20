@@ -1,0 +1,204 @@
+{
+  "make": "Porsche",
+  "model": "Cayman",
+  "chassisCode": "987.2",
+  "year": "2009-2012",
+  "segment": "Euro Sports Coupe",
+  "verdict": "INSPECT",
+  "verdictSummary": "The 987.2 Cayman offers a brilliant chassis, hydraulic steering, and a bulletproof MA1 engine free of IMS issues. Buyers must carefully inspect for PDK distance-sensor failures, DFI carbon buildup on 3.4L models, and avoid unregistered 987.1 '08/12' decoys.",
+  "targetMileageKm": "80,000 km+",
+  "marketPriceRangeRm": "RM 98,800 - RM 370,000",
+  "tenYearCostRm": "Varies by usage; annual road tax RM 1,862.50 (2.9L) to RM 4,092.00 (3.4L)",
+  "summary": "A clean-sheet mid-engine sports car combining modern MA1 engine durability with traditional hydraulic steering. It represents a rare analog driver's car before the shift to electronic assist.",
+  "topFaults": [
+    "PDK Distance Sensor failure (P1731-P1738, P17DX)",
+    "3.4L High-Pressure Fuel Pump (HPFP) and sensor issues",
+    "Water pump and coolant expansion tank leaks",
+    "Air-Oil Separator (AOS) and breather hose failure",
+    "Carbon buildup on intake valves for DFI 3.4L engines"
+  ],
+  "tags": [
+    "sports coupe",
+    "mid-engine",
+    "flat-six",
+    "MA1",
+    "PDK",
+    "hydraulic steering",
+    "petrol"
+  ],
+  "variants": [
+    {
+      "name": "Cayman Base",
+      "engine": "2.9L MA1.20 flat-6 PFI",
+      "transmission": "6-speed manual / 7-speed PDK",
+      "years": "2009-2012",
+      "recommendation": "RECOMMENDED",
+      "notes": "Port fuel injection avoids carbon buildup and HPFP issues, carries lower annual road tax (RM 1,862.50)."
+    },
+    {
+      "name": "Cayman S",
+      "engine": "3.4L MA1.21 flat-6 DFI",
+      "transmission": "6-speed manual / 7-speed PDK",
+      "years": "2009-2012",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Offers +70 Nm midrange torque and 320 PS, but incurs higher road tax (RM 4,092.00) and DFI maintenance."
+    },
+    {
+      "name": "Cayman R",
+      "engine": "3.4L MA1.21 flat-6 DFI",
+      "transmission": "6-speed manual / 7-speed PDK",
+      "years": "2011-2012",
+      "recommendation": "RECOMMENDED",
+      "notes": "Lighter by 55 kg, lowered 20 mm, 330 PS, standard mechanical LSD. Collector item."
+    }
+  ],
+  "diagnosticThresholds": [
+    {
+      "mileageKm": "80,000 - 100,000 km+",
+      "system": "Engine (3.4L S)",
+      "fault": "Cylinder Bore Scoring",
+      "obdCodes": "Late misfires",
+      "symptoms": "Sootier pipe, oil use, tick",
+      "repairCostRm": "RFQ-only",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "Age / heat",
+      "system": "Transmission",
+      "fault": "PDK Distance Sensor",
+      "obdCodes": "P1731-P1738, P17DX",
+      "symptoms": "Lost odd/even/reverse gears",
+      "repairCostRm": "RFQ-only",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "Early - ~150,000 km",
+      "system": "Fuel System (3.4L)",
+      "fault": "HPFP & Sensor",
+      "obdCodes": "P1023-P1026",
+      "symptoms": "Hard start, limp mode, stumble",
+      "repairCostRm": "RFQ-only",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "80,000+ km / 10+ yrs",
+      "system": "Cooling System",
+      "fault": "Water Pump & Pipes",
+      "obdCodes": "None",
+      "symptoms": "Coolant weep, smell, tank crack",
+      "repairCostRm": "RFQ-only",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "High mi / 10+ yrs",
+      "system": "Emissions / Ventilation",
+      "fault": "AOS & Breather Hoses",
+      "obdCodes": "Fuel-trim CEL",
+      "symptoms": "Start smoke, oil in plenum",
+      "repairCostRm": "RFQ-only",
+      "severity": "MEDIUM"
+    }
+  ],
+  "ownerConsensus": {
+    "summary": "Owners praise the car for its exceptional handling, hydraulic steering feedback, and robust MA1 engine compared to the troublesome 987.1 generation. Complaints are largely restricted to high maintenance parts, tropical cabin wear (headliner sag, sticky buttons), and high road tax for the 3.4L variant.",
+    "strengths": [
+      "Exceptional mid-engine chassis balance and handling",
+      "Crisp hydraulic power steering",
+      "Reliable MA1 engine with no IMS bearing failure risk",
+      "Usable dual trunk space (150L front + 260L rear)"
+    ],
+    "weaknesses": [
+      "PDK transmission sensor failures can be costly",
+      "High annual JPJ road tax for 3.4L models",
+      "Tropical climate causes sticky HVAC switches and headliner sag",
+      "Limited stock and high parts replacement costs"
+    ],
+    "mechanicQuote": "Zero IMS bearing. Last hydraulic rack. Optional mechanical LSD. A clean-sheet window that lasted barely four model years."
+  },
+  "ownershipCosts": [
+    {
+      "category": "Oil & Filter Service",
+      "annualRm": "RM 1,000",
+      "tenYearRm": "Varies",
+      "notes": "Automatic Motors KL quote for periodic service"
+    },
+    {
+      "category": "Tyres (Michelin PS5)",
+      "annualRm": "Varies",
+      "tenYearRm": "Varies",
+      "notes": "RM 752 - RM 1,938 per piece installed"
+    },
+    {
+      "category": "JPJ Road Tax (2.9L Private)",
+      "annualRm": "RM 1,862.50",
+      "tenYearRm": "RM 18,625.00",
+      "notes": "Individual private registration"
+    },
+    {
+      "category": "JPJ Road Tax (3.4L Private)",
+      "annualRm": "RM 4,092.00",
+      "tenYearRm": "RM 40,920.00",
+      "notes": "Individual private registration"
+    }
+  ],
+  "rivals": [
+    {
+      "name": "BMW Z4 (E89)",
+      "years": "2009-2012",
+      "priceRangeRm": "RM 68,000 - RM 115,000",
+      "comparison": "Softer GT cruiser feel with a folding hardtop."
+    },
+    {
+      "name": "Nissan 370Z (Z34)",
+      "years": "2009-2012",
+      "priceRangeRm": "From RM 89,555",
+      "comparison": "Cheaper and heavier with a 3.7L tax burden."
+    },
+    {
+      "name": "Audi TT / TTS (8J)",
+      "years": "2009-2012",
+      "priceRangeRm": "RM 33,800 - RM 55,900",
+      "comparison": "Much cheaper, nose-heavy AWD layout."
+    },
+    {
+      "name": "Porsche Cayman 981",
+      "years": "2012-2015",
+      "priceRangeRm": "RM 148,800 - RM 189,000+",
+      "comparison": "Newer cabin and loan potential, but more expensive and features an EPAS rack."
+    }
+  ],
+  "ppiChecklist": [
+    {
+      "area": "Documentation",
+      "item": "Verify True 987.2 DNA",
+      "redFlag": "Avoid 2007-2008 987.1 cars registered in 2012 ('08/12' decoys)."
+    },
+    {
+      "area": "Engine",
+      "item": "Specialist PPI & Cylinder Borescope",
+      "redFlag": "Scoring on 3.4L S models, aluminum specks in oil filter."
+    },
+    {
+      "area": "Electronics & Transmission",
+      "item": "PIWIS Fault Scan & Over-Rev Log",
+      "redFlag": "PDK distance-sensor codes (P1731-P1738, P17DX) and HPFP codes."
+    },
+    {
+      "area": "Engine / Exhaust",
+      "item": "Cold-Start & Exhaust-Soot Check",
+      "redFlag": "Rhythmic idle ticking, uneven tailpipe soot, tired starter or Y-cable."
+    },
+    {
+      "area": "Chassis & Cabin",
+      "item": "Cooling, Mounts & Tropical Wear",
+      "redFlag": "Water pump weep hole leaks, sticky HVAC switches, headliner sag."
+    }
+  ],
+  "slug": "porsche-cayman-987-2-coffeetable-monograph-v5",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases/download/guides-archive/porsche-cayman-987-2-coffeetable-monograph-v5.pdf",
+  "driveFileId": "1cD1Juv7cExkczNiV-0NFipukQXroKuJ4",
+  "safeFilename": "porsche-cayman-987-2-coffeetable-monograph-v5.pdf",
+  "pdfFileSizeBytes": 27426342,
+  "publishedAt": "2026-12-20",
+  "sampleGuide": false
+}
