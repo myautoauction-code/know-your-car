@@ -1,0 +1,200 @@
+{
+  "make": "Multiple",
+  "model": "Top 5 High-Horsepower Cars Under RM 50,000",
+  "chassisCode": "Various",
+  "year": "2006-2018",
+  "segment": "Enthusiast Sedans, Hot Hatches & AWD Turbos",
+  "verdict": "INSPECT",
+  "verdictSummary": "These sub-RM 50,000 high-horsepower performance cars offer massive power for the money, but low sticker prices mask expensive repair liabilities and high road tax cliffs. Buyers must ring-fence RM 6,000 to RM 12,000 for immediate Day-1 preventive maintenance and mechanical resets.",
+  "targetMileageKm": ">120,000 km",
+  "marketPriceRangeRm": "RM 19,900 - RM 51,888",
+  "tenYearCostRm": "RM 5,400 to RM 11,700 annual fuel and road tax baseline",
+  "summary": "An unbiased evaluation of Malaysia's top five high-horsepower enthusiast platforms under RM 50,000, detailing common failure modes, repair costs, and ownership realities.",
+  "topFaults": [
+    "Pre-2015 BMW N20 timing chain and plastic guide failures",
+    "Volvo Drive-E piston oil-control ring wear and oil consumption",
+    "VW Golf GTI Mk6 timing chain tensioner and Mechatronic unit failures",
+    "Subaru Forester 2.0XT Lineartronic CVT shudder and valve body wear",
+    "Lexus GS300 direct-injection carbon buildup and sticky dashboard vinyl"
+  ],
+  "tags": [
+    "budget enthusiast",
+    "turbocharged",
+    "malaysia used car",
+    "under rm 50k",
+    "high horsepower"
+  ],
+  "variants": [
+    {
+      "name": "Volvo S60 T6 Drive-E",
+      "engine": "B4204T9 1,969 cc Twincharged I4",
+      "transmission": "8-sp Aisin Geartronic AT",
+      "years": "2016-2017",
+      "recommendation": "RECOMMENDED",
+      "notes": "Strictly target Drive-E 8AT; avoid 2011-14 T5 EcoBoost with PowerShift DCT."
+    },
+    {
+      "name": "BMW 328i F30",
+      "engine": "N20B20 1,997 cc Twin-scroll Turbo I4",
+      "transmission": "ZF 8HP 8-sp Auto",
+      "years": "2012-2015",
+      "recommendation": "RECOMMENDED",
+      "notes": "Verify pre-2015 timing chain guide upgrade before buying."
+    },
+    {
+      "name": "Lexus GS300",
+      "engine": "3GR-FSE 2,995 cc Direct-Inj. NA V6",
+      "transmission": "6-sp Aisin Auto",
+      "years": "2006-2011",
+      "recommendation": "ACCEPTABLE",
+      "notes": "GS350 avoids carbon buildup but incurs higher road tax."
+    },
+    {
+      "name": "Subaru Forester 2.0XT",
+      "engine": "FA20DIT 1,995-1,998 cc Turbo Boxer-4",
+      "transmission": "Lineartronic CVT",
+      "years": "2013-2018",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Check genuine CVTF HT II history; walk away from CVT shudder."
+    },
+    {
+      "name": "VW Golf GTI Mk6",
+      "engine": "EA888 Gen 2 CCZB 1,984 cc Turbo I4",
+      "transmission": "DQ250 6-sp Wet-Clutch DSG",
+      "years": "2010-2013",
+      "recommendation": "RECOMMENDED",
+      "notes": "Verify 1,984 cc on VOC/geran to avoid 1.4 TSI bodykit replicas."
+    }
+  ],
+  "diagnosticThresholds": [
+    {
+      "mileageKm": "120,000+",
+      "system": "Volvo S60 T6 Engine",
+      "fault": "Piston oil-control ring wear",
+      "obdCodes": "Boost deviation codes",
+      "symptoms": "Oil consumption over 0.5L/1,000km",
+      "repairCostRm": "8,000 - 12,000",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "120,000+",
+      "system": "BMW 328i F30 Timing",
+      "fault": "Timing chain and plastic guides",
+      "obdCodes": "P0016, P0008, P0017",
+      "symptoms": "Cold-start whine or rattle",
+      "repairCostRm": "3,000",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "120,000+",
+      "system": "Lexus GS300 Intake",
+      "fault": "Carbon buildup on intake valves",
+      "obdCodes": "P0300-P0304",
+      "symptoms": "Stone-cold rough idle and misfires",
+      "repairCostRm": "550 - 850",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "120,000+",
+      "system": "Subaru Forester 2.0XT Transmission",
+      "fault": "Lineartronic CVT valve body wear",
+      "obdCodes": "AT OIL TEMP flashing",
+      "symptoms": "CVT shudder or hesitation",
+      "repairCostRm": "7,000 - 10,000",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "120,000+",
+      "system": "VW Golf GTI Mk6 Transmission",
+      "fault": "Mechatronic unit or clutch slip",
+      "obdCodes": "P0300-P0304",
+      "symptoms": "Flashing PRNDS on dashboard",
+      "repairCostRm": "3,000 - 9,000",
+      "severity": "HIGH"
+    }
+  ],
+  "ownerConsensus": {
+    "summary": "Owners praise the strong performance and value for money across all platforms, but caution that neglected maintenance leads to severe financial bills.",
+    "strengths": [
+      "High horsepower output for under RM 50,000",
+      "Strong local specialist support in Klang Valley",
+      "Good highway stability and enthusiast dynamics"
+    ],
+    "weaknesses": [
+      "Expensive replacement parts compared to national cars",
+      "High road tax on large displacement engines like the Lexus GS300",
+      "Prevalence of neglected service histories and modified beaters"
+    ],
+    "mechanicQuote": "A RM 35,000 turbocharged sedan can still carry RM 300,000-car repair bills if maintenance was neglected."
+  },
+  "ownershipCosts": [
+    {
+      "category": "Volvo S60 T6 Fuel & Road Tax",
+      "annualRm": "5,915",
+      "tenYearRm": "59,150",
+      "notes": "Includes RM 364.50 road tax and estimated RON97 fuel."
+    },
+    {
+      "category": "BMW 328i F30 Fuel & Road Tax",
+      "annualRm": "5,664",
+      "tenYearRm": "56,640",
+      "notes": "Includes RM 378.50 road tax and estimated RON97 fuel."
+    },
+    {
+      "category": "VW Golf GTI Mk6 Fuel & Road Tax",
+      "annualRm": "5,417",
+      "tenYearRm": "54,170",
+      "notes": "Includes RM 372.00 road tax and estimated RON97 fuel."
+    },
+    {
+      "category": "Lexus GS300 Fuel & Road Tax",
+      "annualRm": "8,647",
+      "tenYearRm": "86,470",
+      "notes": "Includes high RM 2,117.50 annual road tax for 2,995 cc."
+    }
+  ],
+  "rivals": [
+    {
+      "name": "Renault Megane RS 250",
+      "years": "2010-2012",
+      "priceRangeRm": "45,000 - 61,800",
+      "comparison": "Purest driver's chassis with manual transmission, but clean examples exceed RM 50k."
+    },
+    {
+      "name": "Audi A5 2.0 TFSI Quattro",
+      "years": "2009-2013",
+      "priceRangeRm": "19,300 - 59,800",
+      "comparison": "Attractive GT coupe styling, but notorious CDNC oil-burning risk crushes used value."
+    },
+    {
+      "name": "Mercedes-Benz C250 CGI",
+      "years": "2010-2014",
+      "priceRangeRm": "17,800 - 32,800",
+      "comparison": "Lowest road tax and entry price, but comfort-tuned chassis offers less tuner appeal."
+    }
+  ],
+  "ppiChecklist": [
+    {
+      "area": "Engine",
+      "item": "Timing Chain / Belt",
+      "redFlag": "Cold start rattles or missing replacement service records."
+    },
+    {
+      "area": "Transmission",
+      "item": "Fluid and Mechatronic",
+      "redFlag": "Jerky shifts, slipping clutches, or flashing error lights."
+    },
+    {
+      "area": "Body & Chassis",
+      "item": "Flood and Accident Check",
+      "redFlag": "Silt in spare-wheel wells, mismatched seat rails, or cut-and-join pillars."
+    }
+  ],
+  "slug": "top5-highhp-under-rm50k-malaysia-knowyourcar-3",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases/download/guides-archive/top5-highhp-under-rm50k-malaysia-knowyourcar-3.pdf",
+  "driveFileId": "1GPXXFBBP8AsAYgWQKluvPhR-dyXOez5X",
+  "safeFilename": "top5-highhp-under-rm50k-malaysia-knowyourcar-3.pdf",
+  "pdfFileSizeBytes": 2101268,
+  "publishedAt": "2026-12-20",
+  "sampleGuide": false
+}
