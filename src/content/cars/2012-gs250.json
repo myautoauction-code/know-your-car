@@ -1,0 +1,220 @@
+{
+  "make": "Lexus",
+  "model": "GS 250",
+  "chassisCode": "GRL11",
+  "year": "2012",
+  "segment": "Euro Executive Sedan",
+  "verdict": "INSPECT",
+  "verdictSummary": "The L10 GS 250 offers bulletproof mechanical underpinnings, a silky naturally aspirated V6, and stellar build quality, but direct-injection carbon buildup, water pump weeping, and aged audio/suspension components demand a rigorous PPI. Because 14-year-old high-end CBU cars require cash purchases and carry a 40% PIAM parts betterment deduction, buyers must keep a healthy repair reserve.",
+  "targetMileageKm": "210,000 km",
+  "marketPriceRangeRm": "RM 50,000 - RM 96,000",
+  "tenYearCostRm": "RM 24,276 per year depreciation baseline",
+  "summary": "Fourteen years after its Tahara launch, the fourth-generation Lexus GS 250 delivers rear-wheel-drive poise and unmatched cabin quietness at a fraction of its original price. It is an ideal buy for cash-ready enthusiasts looking for executive comfort without German turbo complexity.",
+  "topFaults": [
+    "Intake valve carbon buildup due to D-4 direct-injection only setup",
+    "Weeping water pump threatening engine overheating",
+    "Degraded capacitors causing Mark Levinson amplifier static or dead audio",
+    "HVAC blend door servo clicking and climate control errors",
+    "Leaking Adaptive Variable Suspension (AVS) struts and dragging rear brake slide pins"
+  ],
+  "tags": [
+    "Budget: RM50k-100k",
+    "Fuel: Petrol",
+    "Engine: 4GR-FSE",
+    "Drivetrain: RWD"
+  ],
+  "variants": [
+    {
+      "name": "GS 250 Standard",
+      "engine": "2.499 cc 4GR-FSE V6",
+      "transmission": "Aisin A960E 6-speed auto",
+      "years": "2012",
+      "recommendation": "ACCEPTABLE",
+      "notes": "17-inch alloys, 8-inch display, 12-speaker Lexus Premium Audio, dual-zone climate, 10-way power seats. No Sport+ or rear sunshades."
+    },
+    {
+      "name": "GS 250 Luxury",
+      "engine": "2.499 cc 4GR-FSE V6",
+      "transmission": "Aisin A960E 6-speed auto",
+      "years": "2012",
+      "recommendation": "RECOMMENDED",
+      "notes": "18-inch alloys, 12.3-inch screen, 17-speaker Mark Levinson, 3-zone climate, 18-way Semi-Aniline leather front seats, adaptive headlights, rear sunshades, Sport+ (AVS)."
+    },
+    {
+      "name": "GS 250 F-Sport",
+      "engine": "2.499 cc 4GR-FSE V6",
+      "transmission": "Aisin A960E 6-speed auto",
+      "years": "2012",
+      "recommendation": "RECOMMENDED",
+      "notes": "Exclusive spindle mesh grille & bumpers, lip spoiler, dark alloys, two-piece front brake rotors, 16-way driver seat, retuned AVS suspension."
+    },
+    {
+      "name": "GS 350 Luxury",
+      "engine": "3.5L 2GR-FSE D-4S V6",
+      "transmission": "Aisin A960E 6-speed auto",
+      "years": "2012",
+      "recommendation": "RECOMMENDED",
+      "notes": "312 hp / 378 Nm, Luxury equipment tier."
+    },
+    {
+      "name": "GS 350 F-Sport",
+      "engine": "3.5L 2GR-FSE D-4S V6",
+      "transmission": "Aisin A960E 6-speed auto",
+      "years": "2012",
+      "recommendation": "RECOMMENDED",
+      "notes": "3.5L V6 plus F-Sport kit and Dynamic Rear Steering (DRS, up to 2.0°)."
+    }
+  ],
+  "diagnosticThresholds": [
+    {
+      "mileageKm": "100,000 - 210,000 km",
+      "system": "Fuel / Engine",
+      "fault": "Intake Valve Carbon Buildup",
+      "obdCodes": "Various misfire codes",
+      "symptoms": "Rough idle, minor engine hesitation, misfires",
+      "repairCostRm": "RFQ-only",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "210,000 km",
+      "system": "Cooling System",
+      "fault": "Water Pump Shaft Seal Leak",
+      "obdCodes": "N/A",
+      "symptoms": "Dried pink coolant crust around water pump pulley or radiator end-tanks, overheating risk",
+      "repairCostRm": "RFQ-only",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "14 Years / Age-related",
+      "system": "Audio / Electrical",
+      "fault": "Mark Levinson Amp Capacitor Failure",
+      "obdCodes": "N/A",
+      "symptoms": "Static, bass dropout, battery drain, or completely dead audio",
+      "repairCostRm": "RFQ-only",
+      "severity": "LOW"
+    },
+    {
+      "mileageKm": "14 Years / Age-related",
+      "system": "Climate Control",
+      "fault": "HVAC Blend Door Servos",
+      "obdCodes": "N/A",
+      "symptoms": "Clicking behind dash, uneven hot/cold sides, or climate control error on screen",
+      "repairCostRm": "RFQ-only",
+      "severity": "LOW"
+    },
+    {
+      "mileageKm": "210,000 km",
+      "system": "Suspension",
+      "fault": "Leaking AVS Struts",
+      "obdCodes": "N/A",
+      "symptoms": "Oil mist on Adaptive Variable Suspension struts, compromised ride control",
+      "repairCostRm": "RFQ-only",
+      "severity": "HIGH"
+    }
+  ],
+  "ownerConsensus": {
+    "summary": "Owners praise the L10 GS 250 for its bulletproof bottom-end reliability, magnificent cabin silence, and high-speed highway stability, though they caution against ignoring routine maintenance and neglected transmission fluids.",
+    "strengths": [
+      "Sturdy 4GR-FSE naturally aspirated V6 bottom end and timing chain",
+      "Exceptional cabin quietness and build quality",
+      "Rear-wheel-drive chassis handling poise",
+      "Usable 520-litre boot space"
+    ],
+    "weaknesses": [
+      "Direct-injection carbon buildup on intake valves",
+      "Potentially expensive AVS strut replacements",
+      "Remote Touch haptic mouse can be fussy over bumps",
+      "Restrictive cash-only financing realities due to 14-year age"
+    ],
+    "mechanicQuote": "Two neglected habits end otherwise immortal GS 250s: ignoring a weeping water pump leading to head-gasket overheat, and believing lifetime transmission fluid lasts forever in Malaysian traffic heat."
+  },
+  "ownershipCosts": [
+    {
+      "category": "Road Tax (Private Saloon)",
+      "annualRm": "RM 879.00",
+      "tenYearRm": "Varies",
+      "notes": "2,499 cc engine tier under JPJ private saloon formula (RM 380 + RM 1.00/cc above 2,000 cc)"
+    },
+    {
+      "category": "Fuel Cost (15,000 km/yr)",
+      "annualRm": "RM 4,701 (RON95) / RM 5,162 (RON97)",
+      "tenYearRm": "Varies",
+      "notes": "Based on 9.3 L/100 km consumption using Dec 2026 MOF pricing"
+    }
+  ],
+  "rivals": [
+    {
+      "name": "Lexus ES 250 XV60",
+      "years": "2013-2015",
+      "priceRangeRm": "RM 46.8k - 71.8k",
+      "comparison": "Port-injected 2AR-FE avoids DI carbon issues and offers vast rear legroom, but is front-wheel drive and less sporty than the GS."
+    },
+    {
+      "name": "BMW F10 520i / 528i",
+      "years": "2012-2014",
+      "priceRangeRm": "RM 23.9k - 45.8k",
+      "comparison": "Lower annual road tax for the 2.0L turbo and punchy performance, but comes with high risk of aging turbo, cooling, and oil-leak repair bills."
+    },
+    {
+      "name": "Mercedes-Benz W212 E250",
+      "years": "2012-2013",
+      "priceRangeRm": "RM 19.8k - 47.8k",
+      "comparison": "Lowest road tax entry and effortless highway poise, but requires careful attention to M271 timing chain and cooling maintenance."
+    },
+    {
+      "name": "Toyota Camry XV50",
+      "years": "2013",
+      "priceRangeRm": "RM 19.8k - 38.8k",
+      "comparison": "Cheapest parts and upkeep with port-injected 2AR-FE reliability, but features a much plainer cabin and lower NVH standards than the GS."
+    }
+  ],
+  "ppiChecklist": [
+    {
+      "area": "Documentation",
+      "item": "Verify Geran / VOC & Chassis Stamp",
+      "redFlag": "Mismatch in manufacture year versus registration date; unconfirmed Recall 5246 or fuel pump records."
+    },
+    {
+      "area": "Mileage & Wear",
+      "item": "Forensic Odometer Audit",
+      "redFlag": "Heavy brake pedal rubber wear, steering sheen, or driver seat bolster creasing that contradicts low mileage claims."
+    },
+    {
+      "area": "Engine",
+      "item": "Cold-Start Rough Idle & VVT-i Rattle",
+      "redFlag": "Brief metallic cam-phaser rattle or uneven idle indicating carbon buildup or tired coils."
+    },
+    {
+      "area": "Cooling",
+      "item": "Water Pump Weep Hole & Pressure Check",
+      "redFlag": "Dried pink Toyota Super Long Life Coolant crust around pump pulley or radiator end-tanks."
+    },
+    {
+      "area": "Transmission",
+      "item": "A960E Cold-to-Hot Shift Test",
+      "redFlag": "Shift flare or shudder indicating neglected ATF service."
+    },
+    {
+      "area": "Electronics",
+      "item": "Techstream Scan, HVAC & Audio",
+      "redFlag": "Clicking behind dash from blend servos, or dampness in boot side trim near Mark Levinson amp."
+    },
+    {
+      "area": "Undercarriage",
+      "item": "AVS Struts, Control Arms & Calipers",
+      "redFlag": "Oil mist on AVS struts, torn lower control arm bushings, or dragging rear brake slide pins."
+    },
+    {
+      "area": "Insurance",
+      "item": "Confirm True Cash OTR & Betterment Cover",
+      "redFlag": "Hidden dealer processing fees or lack of a Waiver of Betterment add-on for 14-year-old parts."
+    }
+  ],
+  "slug": "2012-gs250",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases/download/guides-archive/2012-gs250.pdf",
+  "driveFileId": "15Z260-v0GF4-eu2xK8Qb89Ye69Vf87vl",
+  "safeFilename": "2012-gs250.pdf",
+  "pdfFileSizeBytes": 5328231,
+  "publishedAt": "2026-12-21",
+  "sampleGuide": false
+}
