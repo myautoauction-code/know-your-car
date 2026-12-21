@@ -1,0 +1,221 @@
+{
+  "make": "Mercedes-Benz",
+  "model": "S-Class",
+  "chassisCode": "W222 / V222",
+  "year": "2013-2014",
+  "segment": "Euro Executive Sedan",
+  "verdict": "INSPECT",
+  "verdictSummary": "At over twelve years old, the W222 S 400 L Hybrid offers unmatched flagship luxury for the price of a local B-segment car, but its aging high-voltage battery and complex systems demand a rigorous XENTRY pre-purchase inspection. Buyers must budget for potential major component failures that can easily exceed the car's current market value.",
+  "targetMileageKm": "180,000 km+",
+  "marketPriceRangeRm": "RM 36,800 - RM 73,800",
+  "tenYearCostRm": "RM 45,300 median purchase price with high ongoing maintenance exposure",
+  "summary": "The W222 S 400 L Hybrid is a technological tour de force offering lounge-like comfort and timeless design, but its used-market affordability masks severe potential liabilities from its aging hybrid powertrain.",
+  "topFaults": [
+    "HV Lithium-Ion Battery Degradation",
+    "HV Electric A/C Compressor Failure",
+    "AIRMATIC Air Suspension Strut Leaks",
+    "M276 Timing Chain Rattle & Plastic Coolant Bridge Leak",
+    "7G-Tronic Plus Conductor Plate Failures"
+  ],
+  "tags": [
+    "Luxury Sedan",
+    "Hybrid",
+    "M276",
+    "W222",
+    "Pekan CKD"
+  ],
+  "variants": [
+    {
+      "name": "S 400 L Hybrid",
+      "engine": "3.5L NA V6 + 20 kW e-motor (M276.960)",
+      "transmission": "7G-Tronic Plus (722.9)",
+      "years": "2013-2014",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Locally assembled in Pekan with full duty exemptions when new; heavily depreciated but high risk on aging hybrid battery."
+    },
+    {
+      "name": "S 500 (Global)",
+      "engine": "4.7L Biturbo V8 (M278)",
+      "transmission": "7G-Tronic Plus (722.9)",
+      "years": "2013-2014",
+      "recommendation": "AVOID",
+      "notes": "Pre-July 2014 builds carry documented cylinder wall scoring risk; high road tax and rarer grey import status."
+    },
+    {
+      "name": "S 350 BlueTEC (Global)",
+      "engine": "3.0L V6 Diesel (OM642 LS)",
+      "transmission": "7G-Tronic Plus (722.9)",
+      "years": "2013-2014",
+      "recommendation": "AVOID",
+      "notes": "Prone to V-valley oil-cooler seal leaks, DPF/EGR clogging on short city runs, and expensive AdBlue/NOx sensor faults."
+    }
+  ],
+  "diagnosticThresholds": [
+    {
+      "mileageKm": "120,000 - 200,000+ km",
+      "system": "Hybrid Battery",
+      "fault": "Cell Imbalance & No-Start",
+      "obdCodes": "BMS/HV Battery faults",
+      "symptoms": "Hybrid malfunction warning, failure to start, reduced electric assist",
+      "repairCostRm": "RM 30,000 - RM 35,000 new / RM 10,000 - RM 12,000 used",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "120,000 - 200,000+ km",
+      "system": "Air Conditioning",
+      "fault": "Electric A/C Compressor Failure",
+      "obdCodes": "A/C system codes",
+      "symptoms": "Compressor stops running when V6 shuts off in traffic, loss of cooling in tropical heat",
+      "repairCostRm": "RM 5,000 - RM 6,000 new / RM 1,800 - RM 2,000 used",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "150,000+ km",
+      "system": "Suspension",
+      "fault": "AIRMATIC Strut & Valve Block Leaks",
+      "obdCodes": "AIRMATIC system fault codes",
+      "symptoms": "Sagging corner after overnight parking, overworked compressor burning out",
+      "repairCostRm": "RM 1,800 - RM 2,000 (CN strut) / RM 2,800 (reman) / RM 800 - RM 1,100 (pump)",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "180,000+ km",
+      "system": "Engine Timing & Cooling",
+      "fault": "Timing Chain Tensioner Rattle & Coolant Bridge Leak",
+      "obdCodes": "LI05.10-P-056435",
+      "symptoms": "Metallic cold-start rattle for 1-3 seconds, coolant or oil weeping under bonnet",
+      "repairCostRm": "RM 1,530 (kit parts only)",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "120,000 - 200,000+ km",
+      "system": "Transmission",
+      "fault": "7G-Tronic Plus Conductor Plate Failure",
+      "obdCodes": "TCU fault codes",
+      "symptoms": "Harsh 2-3 shifts, delayed Reverse-to-Drive engagement, limp mode",
+      "repairCostRm": "RM 45,000 - RM 50,000 (full hybrid gearbox new) / RM 9,000 - RM 13,000 (used)",
+      "severity": "MEDIUM"
+    }
+  ],
+  "ownerConsensus": {
+    "summary": "Owners praise the W222's extraordinary ride comfort, quiet cabin insulation, and timeless executive presence, but warn that maintenance bills can quickly overwhelm bargain purchase prices.",
+    "strengths": [
+      "Unmatched highway ride quality and acoustic isolation",
+      "Sturdy naturally aspirated M276 V6 mechanical block",
+      "High-quality interior materials and timeless exterior design",
+      "Aluminium-hybrid body panels resist rust extremely well"
+    ],
+    "weaknesses": [
+      "Expensive high-voltage battery replacement costs",
+      "Complex electronics prone to age-related sensor and actuator failures",
+      "High annual road tax for a 3.5-litre engine in Malaysia",
+      "Rampant mileage rollbacks in the used market"
+    ],
+    "mechanicQuote": "Buying a 2014 S 400 L Hybrid for RM 45,300 is the easy part. Keeping it legal, insured, fuelled, and properly diagnosed requires cold cash discipline."
+  },
+  "ownershipCosts": [
+    {
+      "category": "Road Tax",
+      "annualRm": "RM 4,371.00",
+      "tenYearRm": "RM 43,710.00",
+      "notes": "Based on 3,498 cc individual registration (RM 2,130 + 498 x RM 4.50). Company-registered is RM 12,733/yr."
+    },
+    {
+      "category": "Fuel (Subsidised BUDI95)",
+      "annualRm": "RM 2,507.00",
+      "tenYearRm": "RM 25,070.00",
+      "notes": "Calculated at RM 1.99/L based on 20k km/yr at 6.3 L/100 km rating with 300 L/mo cap."
+    },
+    {
+      "category": "Fuel (Unsubsidised RON95)",
+      "annualRm": "RM 4,246.00",
+      "tenYearRm": "RM 42,460.00",
+      "notes": "Calculated at RM 3.37/L based on 20k km/yr at 6.3 L/100 km rating."
+    }
+  ],
+  "rivals": [
+    {
+      "name": "Audi A8 L 3.0 TFSI",
+      "years": "2013-2014",
+      "priceRangeRm": "RM 49,8k - 72,8k",
+      "comparison": "Comparable German executive luxury; watch for D5 bodykit conversions."
+    },
+    {
+      "name": "BMW 740Li F02",
+      "years": "2013",
+      "priceRangeRm": "RM 55,0k - 89,0k",
+      "comparison": "Thin market supply; features half the S-Class road tax burden."
+    },
+    {
+      "name": "Porsche Panamera 970.2",
+      "years": "2013",
+      "priceRangeRm": "RM 69,0k - 138,9k",
+      "comparison": "Sportier alternative available in 3.0T, 3.6 V6, and diesel variants."
+    },
+    {
+      "name": "Lexus LS 460L USF41",
+      "years": "2013-2014",
+      "priceRangeRm": "RM 89,5k - 110,0k",
+      "comparison": "Highest residual value in class, but encumbered by a brutal RM 9,366 annual road tax."
+    }
+  ],
+  "ppiChecklist": [
+    {
+      "area": "Diagnostics",
+      "item": "XENTRY/STAR Full Diagnostic Scan",
+      "redFlag": "Stored/current DTCs across BMS, HV battery, power electronics, engine, TCU, AIRMATIC, COMAND, and SAM modules; recently cleared fault codes."
+    },
+    {
+      "area": "Battery",
+      "item": "HV Battery State of Health (SoH) & Cell Delta",
+      "redFlag": "High cell voltage delta, high internal resistance, cooling fan failure under load, or lack of dated replacement invoices."
+    },
+    {
+      "area": "Engine",
+      "item": "Stone-Cold M276 Timing Chain Listen",
+      "redFlag": "Metallic rattle lasting 1-3+ seconds on an overnight cold start; worn camshaft adaptation angles."
+    },
+    {
+      "area": "Engine",
+      "item": "Oil-in-Harness Inspection",
+      "redFlag": "Wet oil on connector pins of camshaft sensors or adjuster magnets; missing sacrificial extension pigtails."
+    },
+    {
+      "area": "Engine Bay",
+      "item": "Under-Bonnet Leak & Plastic Coolant Pipe Audit",
+      "redFlag": "Dried crust or weeping oil around oil filter housing gasket, upper timing cover RTV, and plastic coolant bridge pipe."
+    },
+    {
+      "area": "Suspension",
+      "item": "AIRMATIC Overnight Drop & Valve Block Test",
+      "redFlag": "Uneven fender-to-hub height after overnight parking; excessive compressor cycling."
+    },
+    {
+      "area": "Transmission",
+      "item": "7G-Tronic Plus Fluid & Road Test",
+      "redFlag": "Harsh 2-3 shifts, Reverse-to-Drive lag, or failure to perform smooth ICE-to-EV handoffs."
+    },
+    {
+      "area": "Electronics",
+      "item": "Electronics, Soft-Close & Water-Intrusion Check",
+      "redFlag": "Inoperative screens, audio faults, failed soft-close doors, damp front carpets from A/C or sunroof drain leaks."
+    },
+    {
+      "area": "Undercarriage",
+      "item": "Undercarriage, Mounts & Steering Recall Check",
+      "redFlag": "Worn control arm bushings, collapsed hydraulic engine mounts causing steering wheel buzz, cracked alloy wheels, unperformed steering-rack bolt campaign."
+    },
+    {
+      "area": "Body & Structure",
+      "item": "Flood, Aluminium Structure & Geran Check",
+      "redFlag": "Seatbelt base silt, boot battery well moisture, damaged aluminium front frame rails, discrepancies in JPJ geran."
+    }
+  ],
+  "slug": "mercedes-benz-w222-s-class-coffeetable-monograph",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases/download/guides-archive/mercedes-benz-w222-s-class-coffeetable-monograph.pdf",
+  "driveFileId": "13H3FQLCT8NZBEMkdJezR2f8Ai2u9CBo0",
+  "safeFilename": "mercedes-benz-w222-s-class-coffeetable-monograph.pdf",
+  "pdfFileSizeBytes": 11713920,
+  "publishedAt": "2026-12-21",
+  "sampleGuide": false
+}
