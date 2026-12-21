@@ -1,0 +1,191 @@
+{
+  "make": "Lexus",
+  "model": "LS 500",
+  "chassisCode": "XF50",
+  "year": "2017-2018",
+  "segment": "Executive Flagship Sedan",
+  "verdict": "INSPECT",
+  "verdictSummary": "The fifth-generation LS 500 trades soft V8 tradition for striking coupe styling and a potent 3.4L twin-turbo V6, but buyers face expensive air suspension repairs, run-flat tyre wear, and complex interior trim. Thoroughly verify service history, recalls, and air strut condition before committing funds.",
+  "targetMileageKm": "115,000 km",
+  "marketPriceRangeRm": "RM 178,000 - RM 319,000",
+  "tenYearCostRm": "RFQ-only",
+  "summary": "An executive flagship sedan powered by a 3.4L twin-turbo V6 and 10-speed automatic transmission, offering bold design and Japanese Takumi craftsmanship for buyers wanting an alternative to German flagships.",
+  "topFaults": [
+    "Run-flat tyre blowouts and rapid wear",
+    "Early 10AT low-speed shift jerk",
+    "Brake actuator chirps and squawks",
+    "Stuck PCV valves leading to oil smoke",
+    "Sealed air strut failures"
+  ],
+  "tags": [
+    "Luxury Sedan",
+    "Twin-Turbo V6",
+    "V35A-FTS",
+    "Aisin 10AT",
+    "RWD",
+    "Executive Kiriko"
+  ],
+  "variants": [
+    {
+      "name": "LS 500 Luxury",
+      "engine": "3.4L V35A-FTS Twin-Turbo V6",
+      "transmission": "Aisin 10-speed Direct Shift AT",
+      "years": "2017-2018",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Entry luxury trim level without Kiriko glass or executive rear lounge features."
+    },
+    {
+      "name": "LS 500 Executive Kiriko",
+      "engine": "3.4L V35A-FTS Twin-Turbo V6",
+      "transmission": "Aisin 10-speed Direct Shift AT",
+      "years": "2017-2018",
+      "recommendation": "RECOMMENDED",
+      "notes": "Top-tier specification featuring handcrafted Kiriko cut-glass door trim, pleated origami fabric, and 22-way power reclining rear seats."
+    }
+  ],
+  "diagnosticThresholds": [
+    {
+      "mileageKm": "60,000 km",
+      "system": "Transmission / ECU",
+      "fault": "Cold shift delay and downshift bump",
+      "obdCodes": "L-SB-0039-18",
+      "symptoms": "Cold R-to-D shift delay and downshift bump when slowing to a stop",
+      "repairCostRm": "RFQ-only",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "80,000 km",
+      "system": "Braking System",
+      "fault": "Brake actuator noise",
+      "obdCodes": "L-SB-0026-20",
+      "symptoms": "Chirping, squawking, or knock noise from engine bay when pressing or releasing brake pedal",
+      "repairCostRm": "RFQ-only",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "100,000 km",
+      "system": "Air Suspension",
+      "fault": "Uneven ride-height lean",
+      "obdCodes": "L-SB-0018-19",
+      "symptoms": "Uneven ride-height lean after parking on slopes, bent height-sensor bracket",
+      "repairCostRm": "RFQ-only",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "115,000 km",
+      "system": "Parking Brake",
+      "fault": "Electronic parking brake actuator error",
+      "obdCodes": "C13A8",
+      "symptoms": "Electronic parking brake actuator error code C13A8 and rear brake pad clunk",
+      "repairCostRm": "RFQ-only",
+      "severity": "MEDIUM"
+    }
+  ],
+  "ownerConsensus": {
+    "summary": "Owners praise the stunning coupe-like design, plush executive rear seating, and powerful twin-turbo engine, but caution about stiff run-flat tyre rides and high replacement costs for specialized interior trim and air suspension components.",
+    "strengths": [
+      "Effortless low-end torque from twin-turbo V6",
+      "Exquisite Takumi interior craftsmanship and Kiriko glass",
+      "Extremely comfortable highway cruising and quiet cabin"
+    ],
+    "weaknesses": [
+      "Harsh ride quality on factory run-flat tyres",
+      "Complex and expensive air suspension repairs",
+      "Fiddly touchpad infotainment interface"
+    ],
+    "mechanicQuote": "Past 115,000 km, heritage doesn't pay for air struts or road tax — check service history, verify recall compliance, and test cold engine start-up for smoke."
+  },
+  "ownershipCosts": [
+    {
+      "category": "Road Tax",
+      "annualRm": "4,132.50",
+      "tenYearRm": "41,325.00",
+      "notes": "Official JPJ private saloon rate for 3,445 cc displacement."
+    },
+    {
+      "category": "Fuel",
+      "annualRm": "2,388.00",
+      "tenYearRm": "23,880.00",
+      "notes": "Estimated using Budi95 subsidised RON95 rate at 12,000 km/year (10.0 L/100km)."
+    },
+    {
+      "category": "Insurance & Maintenance",
+      "annualRm": "RFQ-only",
+      "tenYearRm": "RFQ-only",
+      "notes": "Varies by NCD, agreed value, and component wear."
+    }
+  ],
+  "rivals": [
+    {
+      "name": "Mercedes-Benz S450L (W222 CKD)",
+      "years": "2018",
+      "priceRangeRm": "RM 159,800 - RM 248,500",
+      "comparison": "Offers local assembly price advantages and traditional German luxury executive packaging."
+    },
+    {
+      "name": "Mercedes-Benz S580e (W223)",
+      "years": "2021-2022",
+      "priceRangeRm": "RM 289,800 - RM 378,000",
+      "comparison": "Newer generation plug-in hybrid option overlapping upper LS 500 asking prices."
+    }
+  ],
+  "ppiChecklist": [
+    {
+      "area": "Documentation",
+      "item": "Lexus Malaysia e-Service, VOC & Recall Audit",
+      "redFlag": "Mismatched manufacture year on JPJ VOC or missing service mileage progression."
+    },
+    {
+      "area": "Engine",
+      "item": "Cold-Start Engine, Smoke & Coolant Check",
+      "redFlag": "Blue or white smoke puffs at startup indicating stuck PCV valve or failing turbo seals."
+    },
+    {
+      "area": "Transmission",
+      "item": "10AT Cold Shift & Deceleration Drive",
+      "redFlag": "Abrupt downshift bumps or rough Reverse-to-Drive engagement."
+    },
+    {
+      "area": "Brakes",
+      "item": "Brake Actuator Chirp & EPB Cycle Test",
+      "redFlag": "Engine-bay chirps or squawks from brake actuator when pressing the pedal."
+    },
+    {
+      "area": "Suspension",
+      "item": "Air Suspension Overnight Height & Compressor Check",
+      "redFlag": "Overnight corner sag or endlessly running compressor cycles."
+    },
+    {
+      "area": "Tyres & Rims",
+      "item": "Run-Flat Tyre DOT Codes & Rim Inspection",
+      "redFlag": "Tyres older than 5 years, sidewall bubbles, or bent vapor-chrome rims."
+    },
+    {
+      "area": "Underbody",
+      "item": "Underbody Hoist & Flood/Accident Inspection",
+      "redFlag": "Seepage on control arm bushings, mounts, or evidence of flood silt lines."
+    },
+    {
+      "area": "Interior & Trim",
+      "item": "Executive Rear Seat, Sunshades & Kiriko Trim",
+      "redFlag": "Cracks, delamination, or harsh-cleaner hazing on Kiriko glass and origami panels."
+    },
+    {
+      "area": "Climate & Roof",
+      "item": "4-Zone HVAC Servos & Panoramic Roof Check",
+      "redFlag": "Jammed servo motors, clicking sounds, or water stains on headliner corners."
+    },
+    {
+      "area": "Electronics",
+      "item": "Full-Module Techstream OBD2 Scan & 12V AGM Load Test",
+      "redFlag": "Stored fault codes across ECUs and weak 12V battery health."
+    }
+  ],
+  "slug": "lexus-ls500-xf50-coffeetable-monograph",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases/download/guides-archive/lexus-ls500-xf50-coffeetable-monograph.pdf",
+  "driveFileId": "1wASgDUEJavAPVXlyFoa5-hWYI0TaB_in",
+  "safeFilename": "lexus-ls500-xf50-coffeetable-monograph.pdf",
+  "pdfFileSizeBytes": 5603464,
+  "publishedAt": "2026-12-21",
+  "sampleGuide": false
+}
