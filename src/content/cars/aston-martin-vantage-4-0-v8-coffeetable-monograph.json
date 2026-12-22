@@ -1,0 +1,203 @@
+{
+  "make": "Aston Martin",
+  "model": "Vantage 4.0L V8",
+  "chassisCode": "AM6",
+  "year": "2018-Present",
+  "segment": "Luxury Sports Coupe & Roadster",
+  "verdict": "INSPECT",
+  "verdictSummary": "The AM6 Vantage brings Mercedes-AMG twin-turbo muscle and a brilliant bonded aluminium chassis into an exotic, highly capable package. However, buyers must budget for high standing costs, verify critical oil cooler hose recalls, and inspect complex electronics before purchase.",
+  "targetMileageKm": "32,000 km - 80,000+ km",
+  "marketPriceRangeRm": "RM 570,000 - RM 1,150,000",
+  "tenYearCostRm": "RM 6,549 annual road tax plus maintenance reserve",
+  "summary": "The Mercedes-AMG powered AM6 era Vantage pairs blistering performance with everyday usability, though proper pre-purchase checks are essential. It targets enthusiasts seeking British styling mixed with German mechanical reliability.",
+  "topFaults": [
+    "Hot-V turbo coolant lines and thermostat housing weeping or cracking under intense heat",
+    "Early 2018-2019 ignition coil water ingress causing misfires",
+    "Oil cooler hose extrusion defects presenting stall or fire risks",
+    "Battery drain issues in garage-queen cars leading to phantom electrical errors",
+    "UV-baked windscreen-base dashboard leather lifting"
+  ],
+  "tags": [
+    "luxury sports car",
+    "v8 biturbo",
+    "amg m177",
+    "rear-wheel drive",
+    "malaysia recon market"
+  ],
+  "variants": [
+    {
+      "name": "2018-2023 Coupe",
+      "engine": "3,982 cc M177 V8 Twin-Turbo",
+      "transmission": "ZF 8HP75 8-speed automatic",
+      "years": "2018-2023",
+      "recommendation": "RECOMMENDED",
+      "notes": "Original pre-facelift model with 510 PS and 685 Nm, featuring the polarizing Hunter grille."
+    },
+    {
+      "name": "2019-2020 AMR",
+      "engine": "3,982 cc M177 V8 Twin-Turbo",
+      "transmission": "7-speed Graziano dogleg manual",
+      "years": "2019-2020",
+      "recommendation": "RECOMMENDED",
+      "notes": "Strictly limited to 200 units worldwide; torque detuned to 625 Nm to protect the manual gearbox and clutch."
+    },
+    {
+      "name": "2021-2023 F1 Edition",
+      "engine": "3,982 cc M177 V8 Twin-Turbo",
+      "transmission": "ZF 8HP75 8-speed automatic",
+      "years": "2021-2023",
+      "recommendation": "RECOMMENDED",
+      "notes": "Boosted to 535 PS with a fixed rear wing generating 200 kg of downforce; popular as a Japan-spec recon import."
+    },
+    {
+      "name": "2024-2025 Facelift Coupe",
+      "engine": "3,982 cc M177 V8 Twin-Turbo",
+      "transmission": "ZF 8HP75 8-speed automatic",
+      "years": "2024-2025",
+      "recommendation": "RECOMMENDED",
+      "notes": "Major overhaul with 665 PS, 800 Nm, a wider body, One-77 inspired grille, and an all-new 260 mm cabin display."
+    }
+  ],
+  "diagnosticThresholds": [
+    {
+      "mileageKm": "40,000 - 60,000 km",
+      "system": "Ignition / Electrical",
+      "fault": "Misfires due to water ingress in ignition coils",
+      "obdCodes": "Stored misfire codes",
+      "symptoms": "Engine stutter, rough idle, CEL activation",
+      "repairCostRm": "Dependent on parts replacement",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "Any mileage",
+      "system": "Powertrain / Cooling",
+      "fault": "Engine oil cooler hose crack or extrusion defect",
+      "obdCodes": "Oil pressure loss / Stall codes",
+      "symptoms": "Oil leak, stall risk, fire risk",
+      "repairCostRm": "Covered under official recall remedy",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "60,000 km / 8 years",
+      "system": "Transmission / Differential",
+      "fault": "ZF 8HP75 fluid degradation and E-Diff binding",
+      "obdCodes": "N/A",
+      "symptoms": "Tight low-speed binding or chatter during full-lock turns",
+      "repairCostRm": "Standard fluid and pan/filter service cost",
+      "severity": "MEDIUM"
+    }
+  ],
+  "ownerConsensus": {
+    "summary": "Owners praise the car's agile handling, explosive mid-range torque, and aggressive road presence, while noting the high standing costs and need for meticulous maintenance.",
+    "strengths": [
+      "Exceptional 50:50 weight distribution and precise steering feedback",
+      "Thrilling AMG V8 soundtrack and massive power delivery",
+      "Stiff bonded aluminium structure providing race-car poise"
+    ],
+    "weaknesses": [
+      "Battery drain issues if left sitting without a trickle charger",
+      "Pre-facelift interior ergonomics and dated Mercedes COMAND interface",
+      "High road tax and maintenance costs in Malaysia"
+    ],
+    "mechanicQuote": "Drop the undertrays during inspection, check the hot-V coolant lines for crusty residue, and always run the VIN through Aston Martin's campaign checker for outstanding safety recalls."
+  },
+  "ownershipCosts": [
+    {
+      "category": "JPJ Road Tax (Private)",
+      "annualRm": "RM 6,549.00",
+      "tenYearRm": "RM 65,490.00",
+      "notes": "Applies to 3,982 cc engine displacement under Peninsular Malaysia private car rates."
+    },
+    {
+      "category": "Insurance & Maintenance",
+      "annualRm": "Variable",
+      "tenYearRm": "Variable",
+      "notes": "Dependent on NCD, PIAM betterment scale, and independent specialist servicing."
+    }
+  ],
+  "rivals": [
+    {
+      "name": "Porsche 911 (992.1)",
+      "years": "2019-2023",
+      "priceRangeRm": "RM 509k - RM 958k",
+      "comparison": "Saves significantly on annual road tax due to a 2,981 cc engine, offering everyday sports car usability."
+    },
+    {
+      "name": "Mercedes-AMG GT S",
+      "years": "2016-2019",
+      "priceRangeRm": "RM 368k - RM 880k",
+      "comparison": "Shares close engine architecture roots but adopts a different transaxle and dry-sump configuration."
+    },
+    {
+      "name": "Ferrari Roma",
+      "years": "2021-2023",
+      "priceRangeRm": "RM 988k - RM 1,230k",
+      "comparison": "Direct Italian grand tourer rival featuring a 3,855 cc engine and similar market positioning."
+    },
+    {
+      "name": "McLaren 570S / 600LT",
+      "years": "2016-2019",
+      "priceRangeRm": "RM 570k - RM 1,110k",
+      "comparison": "Offers carbon-tub theater and mid-engined layout as an alternative track-focused experience."
+    }
+  ],
+  "ppiChecklist": [
+    {
+      "area": "Provenance",
+      "item": "VIN, AP & Import Audit",
+      "redFlag": "Mismatched manufacture year, missing auction sheet, or irregular AP documentation."
+    },
+    {
+      "area": "Recalls",
+      "item": "Official Recall Clearance",
+      "redFlag": "Unresolved oil cooler hose defects or unperformed safety campaign updates."
+    },
+    {
+      "area": "Engine Bay",
+      "item": "Hot-V Oil & Coolant Inspection",
+      "redFlag": "Weeping hoses, pink/crusty residue, or sweet coolant odors in the V-valley."
+    },
+    {
+      "area": "Ignition",
+      "item": "Misfire & Coil Pack History",
+      "redFlag": "Stored misfire codes or unreplaced early-spec moisture-prone ignition coil boots."
+    },
+    {
+      "area": "Transmission",
+      "item": "ZF Transaxle & E-Diff Test",
+      "redFlag": "Excessive E-Diff chatter, binding, or missed transmission fluid service history."
+    },
+    {
+      "area": "Electrical",
+      "item": "Battery & CEM Fender Stud",
+      "redFlag": "Parasitic battery drain, unresponsive COMAND switches, or corrosion near the CEM fuse box."
+    },
+    {
+      "area": "Bodywork",
+      "item": "Paint Meter & Aluminium Check",
+      "redFlag": "Prior accident repairs on aluminium panels or pre-2020 micro-blistering under mirror arms."
+    },
+    {
+      "area": "Interior",
+      "item": "Tropical UV & A/C Check",
+      "redFlag": "Heat-shrink dashboard lifting near the windscreen base or clogged A/C drains."
+    },
+    {
+      "area": "Hardware",
+      "item": "Flush Handles & Exhaust Valves",
+      "redFlag": "Faulty motorized door handles, window indexing issues, or stuck exhaust valves."
+    },
+    {
+      "area": "Running Gear",
+      "item": "Homologated Tyres & Brakes",
+      "redFlag": "Mismatched tyre DOT dates, excessive inner-edge wear, or worn carbon-ceramic/steel discs."
+    }
+  ],
+  "slug": "aston-martin-vantage-4-0-v8-coffeetable-monograph",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases/download/guides-archive/aston-martin-vantage-4-0-v8-coffeetable-monograph.pdf",
+  "driveFileId": "1bKQ0lLxJYrOP0iAtlLx3txbWsaB0CPev",
+  "safeFilename": "aston-martin-vantage-4-0-v8-coffeetable-monograph.pdf",
+  "pdfFileSizeBytes": 12699829,
+  "publishedAt": "2026-12-22",
+  "sampleGuide": false
+}
