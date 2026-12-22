@@ -1,0 +1,192 @@
+{
+  "make": "Volkswagen",
+  "model": "Golf GTI",
+  "chassisCode": "Typ 1K",
+  "year": "2006-2008",
+  "segment": "Euro Executive Hatchback",
+  "verdict": "INSPECT",
+  "verdictSummary": "The Mk5 Golf GTI is an exceptional enthusiast bargain if purchased with eyes wide open to its aging components. Budget at least RM 10,000 to RM 12,000 for day-one preventive maintenance including the cam follower, timing belt, and DSG servicing.",
+  "targetMileageKm": "200,000 km",
+  "marketPriceRangeRm": "RM 17,600 - RM 40,000",
+  "tenYearCostRm": "RM 10,000 - RM 12,000 initial buffer",
+  "summary": "The Mk5 Golf GTI pairs a punchy EA113 2.0 TFSI engine and a snappy 6-speed wet-clutch DSG with a rigid PQ35 four-link chassis. It is the definitive modern-classic hot hatch for daily driving in Malaysia.",
+  "topFaults": [
+    "HPFP Cam Follower wear and failure",
+    "Mechatronic solenoid and clutch wear in the DQ250 DSG",
+    "Timing belt snap leading to bent valves",
+    "PCV valve and oil breather failures",
+    "Air-conditioning compressor valve failure"
+  ],
+  "tags": [
+    "hot-hatch",
+    "EA113",
+    "DQ250",
+    "PQ35",
+    "turbo",
+    "petrol"
+  ],
+  "variants": [
+    {
+      "name": "Golf GTI Mk5 Standard",
+      "engine": "1,984 cc EA113 2.0 TFSI I4",
+      "transmission": "6-spd DQ250 DSG",
+      "years": "2006-2008",
+      "recommendation": "RECOMMENDED",
+      "notes": "Standard Malaysian specification featuring 200 PS and 280 Nm."
+    },
+    {
+      "name": "Golf GTI Edition 30",
+      "engine": "1,984 cc K04 Turbo I4 (BYD)",
+      "transmission": "6-spd DQ250 DSG",
+      "years": "2007-2008",
+      "recommendation": "RECOMMENDED",
+      "notes": "Special edition with K04 turbo making 230 PS and 300 Nm."
+    },
+    {
+      "name": "Golf GTI Pirelli Edition",
+      "engine": "1,984 cc K04 Turbo I4 (BYD)",
+      "transmission": "6-spd DQ250 DSG",
+      "years": "2007-2008",
+      "recommendation": "RECOMMENDED",
+      "notes": "Homage edition with K04 turbo making 230 PS, yellow options, and specific interior trim."
+    }
+  ],
+  "diagnosticThresholds": [
+    {
+      "mileageKm": "30,000-40,000 km",
+      "system": "Fuel System",
+      "fault": "HPFP Cam Follower wear",
+      "obdCodes": "P0087",
+      "symptoms": "Hard warm start, stumble above 4,500 rpm",
+      "repairCostRm": "RFQ-only",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "Any",
+      "system": "Turbocharger",
+      "fault": "Diverter Valve tear",
+      "obdCodes": "Underboost",
+      "symptoms": "Sudden loss of boost pressure, flat and laggy performance",
+      "repairCostRm": "RFQ-only",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "Any",
+      "system": "Emissions / Engine",
+      "fault": "PCV Valve / Oil Breather",
+      "obdCodes": "N/A",
+      "symptoms": "Rough idle, whistling air leak, sudden oil consumption",
+      "repairCostRm": "RFQ-only",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "90,000-100,000 km",
+      "system": "Engine Timing",
+      "fault": "Timing Belt & Water Pump Wear",
+      "obdCodes": "N/A",
+      "symptoms": "Zero warning before snap, bent valves, ruined head",
+      "repairCostRm": "RFQ-only",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "150,000 km+",
+      "system": "Ignition / Induction",
+      "fault": "Coil Packs & Carbon Buildup",
+      "obdCodes": "P0301-P0304",
+      "symptoms": "Flashing CEL, shuddering acceleration, uneven idle",
+      "repairCostRm": "RFQ-only",
+      "severity": "HIGH"
+    }
+  ],
+  "ownerConsensus": {
+    "summary": "Owners appreciate the blend of everyday practicality and sharp handling, though maintenance discipline is mandatory.",
+    "strengths": [
+      "Rigid PQ35 four-link independent rear suspension",
+      "Strong EA113 cast-iron tuning potential",
+      "Refined 6-speed wet-clutch DSG wet capability",
+      "Practical hatchback layout and iconic styling"
+    ],
+    "weaknesses": [
+      "High-pressure fuel pump cam follower wear",
+      "Mechatronic vulnerability if DSG services are neglected",
+      "Interior plastic peeling and headliner sag",
+      "A/C compressor and cooling system failures in tropical heat"
+    ],
+    "mechanicQuote": "When was the cam follower last changed?"
+  },
+  "ownershipCosts": [
+    {
+      "category": "Road Tax",
+      "annualRm": "RM 372.00",
+      "tenYearRm": "RM 3,720.00",
+      "notes": "Official 1,801-2,000 cc band for Peninsular Malaysia"
+    },
+    {
+      "category": "Fuel Spend",
+      "annualRm": "RM 3,996.00",
+      "tenYearRm": "RM 39,960.00",
+      "notes": "Calculated at 12,000 km/yr @ 9.0 L/100 km using RON97 at RM 3.70/L"
+    },
+    {
+      "category": "Preventive Baseline & Contingency",
+      "annualRm": "Variable",
+      "tenYearRm": "RM 10,000 - RM 12,000",
+      "notes": "Day-1 reserve for belt, cam follower, DSG maintenance and general repairs"
+    }
+  ],
+  "rivals": [
+    {
+      "name": "Honda Civic Type R FD2R",
+      "years": "2007-2010",
+      "priceRangeRm": "RM 88,800 - RM 168,800",
+      "comparison": "Track-raw JDM icon with higher collector pricing and steeper road tax."
+    },
+    {
+      "name": "Renault Mégane R26",
+      "years": "2007-2008",
+      "priceRangeRm": "Very rare MY",
+      "comparison": "Purest cornering chassis with manual transmission and limited local supply."
+    },
+    {
+      "name": "Ford Focus ST Mk2",
+      "years": "2006-2008",
+      "priceRangeRm": "Rare MY import",
+      "comparison": "Volvo-derived 5-cylinder soundtrack with higher engine displacement road tax."
+    },
+    {
+      "name": "Mazda3 MPS",
+      "years": "2006-2008",
+      "priceRangeRm": "Very rare MY",
+      "comparison": "Brutal torque-steer rocket with higher displacement penalty."
+    }
+  ],
+  "ppiChecklist": [
+    {
+      "area": "Documentation",
+      "item": "VIN & Geran/VOC Match",
+      "redFlag": "Mismatch in year made, engine code, or engine number against JPJ paperwork"
+    },
+    {
+      "area": "Engine Start",
+      "item": "Stone-Cold Start",
+      "redFlag": "Rear cam chain slap, DMF metallic rattle in P/N, or blue smoke"
+    },
+    {
+      "area": "Valvetrain",
+      "item": "Cam Follower",
+      "redFlag": "No proof of replacement within 30,000 km (15,000 km on tuned cars)"
+    },
+    {
+      "area": "Transmission",
+      "item": "DSG Hot/Cold Drive",
+      "redFlag": "Clutch flare, clunks, or failing reverse engagement"
+    }
+  ],
+  "slug": "volkswagen-golf-gti-mk5-redline",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases/download/guides-archive/volkswagen-golf-gti-mk5-redline.pdf",
+  "driveFileId": "1JoaUuIaBzMtHh2_T21u5_uPrtgyNVMAp",
+  "safeFilename": "volkswagen-golf-gti-mk5-redline.pdf",
+  "pdfFileSizeBytes": 9892720,
+  "publishedAt": "2026-12-22",
+  "sampleGuide": false
+}
