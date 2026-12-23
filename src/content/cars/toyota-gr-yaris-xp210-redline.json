@@ -1,0 +1,163 @@
+{
+  "make": "Toyota",
+  "model": "GR Yaris",
+  "chassisCode": "XP210",
+  "year": "2020-2023",
+  "segment": "Homologation Special Hot Hatch",
+  "verdict": "BUY",
+  "verdictSummary": "The XP210 GR Yaris offers incredible rally-bred performance and mechanical robustness, making it an exceptional buy for enthusiasts. However, buyers must rigorously verify the chassis code to avoid the 1.5 RS CVT trap and inspect for heavy track use or clutch wear.",
+  "targetMileageKm": "65,000 km",
+  "marketPriceRangeRm": "RM 138,000 - RM 218,000",
+  "tenYearCostRm": "RM 15,000",
+  "summary": "The XP210 GR Yaris is a rare modern homologation special that feels unburstable in everyday traffic yet bites back like a 1990s rally weapon on B-roads. It is ideal for driving enthusiasts seeking analog performance and all-weather traction.",
+  "topFaults": [
+    "Premature clutch wear from hard launches or tuning",
+    "Transfer case heat build-up and bearing seal weeping",
+    "4WD high-temp cutout during sustained circuit driving",
+    "2nd/3rd gear synchro notchiness when cold",
+    "Handbrake cable stretch and door/boot weatherstrip water leaks"
+  ],
+  "tags": [
+    "budget tier: performance",
+    "fuel type: petrol",
+    "engine code: G16E-GTS",
+    "drivetrain: GR-Four AWD"
+  ],
+  "variants": [
+    {
+      "name": "1.5 RS (MXPA10, CVT)",
+      "engine": "1.5L 3-cylinder (Non-Turbo)",
+      "transmission": "CVT",
+      "years": "2021-2022",
+      "recommendation": "AVOID",
+      "notes": "Naturally aspirated FWD trap in a GR body. Zero turbo, zero AWD, zero Torsen LSD."
+    },
+    {
+      "name": "1.6T RZ High Perf. (6MT)",
+      "engine": "1,618 cc G16E-GTS Turbo",
+      "transmission": "6-speed Manual (iMT)",
+      "years": "2020-2023",
+      "recommendation": "RECOMMENDED",
+      "notes": "Japan recon value lane. Features G16E-GTS, dual Torsen LSD, and BBS wheels."
+    },
+    {
+      "name": "1.6T Perf. Pack (6MT)",
+      "engine": "1,618 cc G16E-GTS Turbo",
+      "transmission": "6-speed Manual (iMT)",
+      "years": "2021",
+      "recommendation": "RECOMMENDED",
+      "notes": "Collector choice with full Toyota Malaysia history, English cluster, and local provenance."
+    }
+  ],
+  "diagnosticThresholds": [
+    {
+      "mileageKm": "30,000 km",
+      "system": "Transmission / Transfer Case",
+      "fault": "Stiff synchros and fluid degradation",
+      "obdCodes": "N/A",
+      "symptoms": "2nd/3rd gear synchro crunching when cold",
+      "repairCostRm": "RFQ-only",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "65,000 km",
+      "system": "Powertrain / Clutch",
+      "fault": "Friction disc wear and glazing",
+      "obdCodes": "N/A",
+      "symptoms": "Slipping revs in 4th/5th gear or high bite point",
+      "repairCostRm": "RFQ-only",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "65,000 km",
+      "system": "Drivetrain",
+      "fault": "Transfer case seal weeping",
+      "obdCodes": "N/A",
+      "symptoms": "Oil mist beneath the sump or case",
+      "repairCostRm": "RFQ-only",
+      "severity": "HIGH"
+    }
+  ],
+  "ownerConsensus": {
+    "summary": "Owners praise its bulletproof engine performance, unmatched B-road agility, and real rally heritage, while noting high running costs and the need for meticulous fluid maintenance.",
+    "strengths": [
+      "Exceptional cornering grip and GR-Four AWD system",
+      "Punchy G16E-GTS three-cylinder turbo engine",
+      "Low annual road tax due to small engine displacement"
+    ],
+    "weaknesses": [
+      "High seating position",
+      "Cramped rear legroom and small boot",
+      "Prone to premature clutch and tire wear if driven hard"
+    ],
+    "mechanicQuote": "For road use, the G16E-GTS proves far tougher than enthusiasts feared at launch—just budget strictly for fluids, brakes, clutch life, and a thorough borescope/leak check on any car showing track stickers."
+  },
+  "ownershipCosts": [
+    {
+      "category": "Road Tax",
+      "annualRm": "RM207.20",
+      "tenYearRm": "RM2,072.00",
+      "notes": "Based on 1,618 cc private saloon schedule in Peninsular Malaysia."
+    },
+    {
+      "category": "Fuel (RON97)",
+      "annualRm": "Variable",
+      "tenYearRm": "Variable",
+      "notes": "Estimated using RM3.70/L market float for spirited driving."
+    }
+  ],
+  "rivals": [
+    {
+      "name": "Honda Civic Type R (FK8)",
+      "years": "2017-2021",
+      "priceRangeRm": "RM 170,000 - RM 200,000",
+      "comparison": "Offers proper 4/5-door utility and front-wheel-drive tracking, but lacks AWD traction."
+    },
+    {
+      "name": "Volkswagen Golf R (Mk8)",
+      "years": "2020+",
+      "priceRangeRm": "Est. RM 220,000 - RM 265,000",
+      "comparison": "More practical and effortless in straight-line speed, but heavier and less visceral."
+    },
+    {
+      "name": "Mercedes-AMG A 45 S (W177)",
+      "years": "2020+",
+      "priceRangeRm": "RFQ / Market",
+      "comparison": "Significantly more horsepower and torque, but much higher purchase and running costs."
+    }
+  ],
+  "ppiChecklist": [
+    {
+      "area": "Registration",
+      "item": "JPJ geran / VOC check",
+      "redFlag": "Lists 1.5 RS CVT instead of 1,618 cc G16E-GTS and chassis prefix GXPA16."
+    },
+    {
+      "area": "Underbody",
+      "item": "Transfer case inspection",
+      "redFlag": "Oil weeping or active leaks around the transfer case seam."
+    },
+    {
+      "area": "Exterior",
+      "item": "Forged carbon roof",
+      "redFlag": "Yellowing edges, chips, or film peel indicating heat damage."
+    },
+    {
+      "area": "Brakes",
+      "item": "Front 356 mm discs",
+      "redFlag": "Excessive lip wear or hairline heat cracks."
+    },
+    {
+      "area": "Wheels",
+      "item": "BBS wheel authenticity",
+      "redFlag": "Cracked inner barrels or poor structural repairs."
+    }
+  ],
+  "slug": "toyota-gr-yaris-xp210-redline",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases/download/guides-archive/toyota-gr-yaris-xp210-redline.pdf",
+  "driveFileId": "1g9RORnrnJhC2_z1FXeenHPi3l0bVmJF-",
+  "safeFilename": "toyota-gr-yaris-xp210-redline.pdf",
+  "pdfFileSizeBytes": 8836497,
+  "publishedAt": "2026-12-23",
+  "sampleGuide": false
+}
