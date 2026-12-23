@@ -1,0 +1,197 @@
+{
+  "make": "Bentley",
+  "model": "Bentayga EWB Azure",
+  "chassisCode": "MLB Evo",
+  "year": "2023-2026",
+  "segment": "Ultra-Luxury Extended Wheelbase SUV",
+  "verdict": "INSPECT",
+  "verdictSummary": "The Bentayga EWB Azure offers half-price flagship luxury with stunning rear-seat comfort and a potent EA825 V8. However, complex 48V active anti-roll systems, Hot-V thermal loading, and active water pump vacuum migration require rigorous pre-purchase inspection. Buy with a certified warranty or dedicated maintenance reserve.",
+  "targetMileageKm": "40,000 km",
+  "marketPriceRangeRm": "RM 909,000 - RM 1,295,000",
+  "tenYearCostRm": "RM 30,000+/yr standing costs",
+  "summary": "The Bentley Bentayga Extended Wheelbase Azure is a long-wheelbase grand touring sanctuary featuring an 180 mm stretch behind the B-pillar, Airline Seat specification, and a 4.0-litre twin-turbo V8. It targets luxury buyers seeking chauffeur-driven comfort or effortless transcontinental travel at a heavy depreciation discount.",
+  "topFaults": [
+    "Active water pump internal seal wear allowing coolant migration into vacuum lines",
+    "PCV oil-air separators developing torn diaphragms past ~80,000 km",
+    "48V sub-system battery drain causing chassis fault warnings during storage",
+    "Heavy 2,520 kg kerb mass accelerating inner shoulder tyre wear on 285/40 R22 tyres",
+    "Air suspension strut wear and potential corner sag after parking"
+  ],
+  "tags": [
+    "Ultra-Luxury",
+    "V8 Biturbo",
+    "EA825",
+    "AWD",
+    "Extended Wheelbase",
+    "Recon SUV"
+  ],
+  "variants": [
+    {
+      "name": "2023 EWB Azure 4.0 V8 (JP Spec)",
+      "engine": "3,996 cc EA825 V8 biturbo",
+      "transmission": "ZF 8HP90 8-speed automatic",
+      "years": "2023",
+      "recommendation": "RECOMMENDED",
+      "notes": "Observed asking around RM 909,000 for 10-15k km imports, reflecting roughly 63.8% depreciation from launch baseline."
+    },
+    {
+      "name": "2024 EWB Azure First Edition",
+      "engine": "3,996 cc EA825 V8 biturbo",
+      "transmission": "ZF 8HP90 8-speed automatic",
+      "years": "2024",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Features 4-seat configuration and lower mileage (5-10k km), asking around RM 1,249,000."
+    },
+    {
+      "name": "2025 EWB Atelier Edition",
+      "engine": "3,996 cc EA825 V8 biturbo",
+      "transmission": "ZF 8HP90 8-speed automatic",
+      "years": "2025",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Includes Harmony Diamond Quilting and refreshed options, asking around RM 1,295,000."
+    }
+  ],
+  "diagnosticThresholds": [
+    {
+      "mileageKm": "80,000 - 130,000 km",
+      "system": "Cooling / Vacuum",
+      "fault": "Active water pump internal seal failure",
+      "obdCodes": "N/A",
+      "symptoms": "Slow coolant drop without floor puddles, vacuum line coolant contamination",
+      "repairCostRm": "RFQ-only",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "80,000 km+",
+      "system": "Emissions / PCV",
+      "fault": "PCV oil-air separator diaphragm tear",
+      "obdCodes": "N/A",
+      "symptoms": "Audible idle whistle, oil-cap vacuum pull, oil mist at turbo inlet duct",
+      "repairCostRm": "RFQ-only",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "60,000 - 100,000 km",
+      "system": "Suspension",
+      "fault": "Three-chamber air strut aging",
+      "obdCodes": "N/A",
+      "symptoms": "Overnight corner sag, air suspension warning lights",
+      "repairCostRm": "RFQ-only",
+      "severity": "HIGH"
+    }
+  ],
+  "ownerConsensus": {
+    "summary": "Owners praise the peerless rear-seat comfort, effortless low-end torque from the Hot-V V8, and discreet elegance of the Azure trim compared to flashier S or Speed models.",
+    "strengths": [
+      "Unrivaled rear passenger legroom and Airline Seat ergonomics",
+      "Silky low-end power delivery (770 Nm from 2,000 rpm)",
+      "High-speed highway stability combined with 48V active anti-roll control",
+      "Substantial depreciation savings relative to new official pricing"
+    ],
+    "weaknesses": [
+      "High maintenance and insurance overheads",
+      "Complex electronics requiring dedicated VAG/Bentley diagnostic scanners",
+      "Heavy fuel consumption in urban driving cycles"
+    ],
+    "mechanicQuote": "Heat-soaked Hot-V packaging demands strict annual servicing, fresh oil, and careful inspection of vacuum lines and coolant expansion tanks."
+  },
+  "ownershipCosts": [
+    {
+      "category": "JPJ Road Tax (Non-Saloon SUV)",
+      "annualRm": "RM 3,233.60",
+      "tenYearRm": "RM 32,336.00",
+      "notes": "Calculated via non-saloon formula: RM 1,640 + RM 1.60 x (cc - 3,000)"
+    },
+    {
+      "category": "Insurance (RM 2.5M Sum Insured, 55% NCD)",
+      "annualRm": "RM 31,811.00",
+      "tenYearRm": "RM 318,110.00",
+      "notes": "Illustrative KL rate including 8% SST, excluding windscreen and special perils"
+    }
+  ],
+  "rivals": [
+    {
+      "name": "Rolls-Royce Cullinan (Series I)",
+      "years": "2018-2023",
+      "priceRangeRm": "RM 1.38M - RM 2.48M",
+      "comparison": "Offers ultimate badge theatre and V12 smoothness, but carries significantly higher road tax (RM 7,638.40/yr) and purchase cost."
+    },
+    {
+      "name": "Mercedes-Maybach GLS 600",
+      "years": "2021-2025",
+      "priceRangeRm": "RM 1.00M - RM 1.39M",
+      "comparison": "Direct market rival with comparable V8 output, slightly higher local workshop familiarity, but shorter wheelbase."
+    },
+    {
+      "name": "Range Rover SV LWB",
+      "years": "2022-2026",
+      "priceRangeRm": "RM 1.06M - RM 1.99M",
+      "comparison": "Strong British luxury alternative with competitive pricing and potent engine options."
+    },
+    {
+      "name": "Aston Martin DBX707",
+      "years": "2023-2025",
+      "priceRangeRm": "RM 838k - RM 1.68M",
+      "comparison": "Focused on driver performance and track capability rather than chauffeur-driven wellness."
+    }
+  ],
+  "ppiChecklist": [
+    {
+      "area": "Body & Trim",
+      "item": "Confirm EWB Wheelbase & Trim",
+      "redFlag": "Mistaking standard-wheelbase (SWB) models for EWB units; verify 3,175 mm wheelbase and rear door length."
+    },
+    {
+      "area": "Documentation",
+      "item": "JPJ Geran / VOC & MyJPJ Audit",
+      "redFlag": "Mismatched chassis VIN, incorrect engine cubic capacity class, or irregular AP import papers."
+    },
+    {
+      "area": "Engine Bay",
+      "item": "EA825 Water Pump & Vacuum Check",
+      "redFlag": "Coolant expansion tank level drop, sweet glycol smell, or moisture in vacuum lines."
+    },
+    {
+      "area": "Engine Bay",
+      "item": "Cold-Start PCV & Turbo Check",
+      "redFlag": "Idle diaphragm whistling or excessive oil mist at turbo inlet ducts."
+    },
+    {
+      "area": "Suspension",
+      "item": "Overnight Air-Suspension Drop Test",
+      "redFlag": "Uneven ride height or excessive corner drop after parking for 12 hours."
+    },
+    {
+      "area": "Chassis Electronics",
+      "item": "48V Dynamic Ride & AWS Scan",
+      "redFlag": "Active anti-roll actuator error codes or rear-wheel steering calibration faults."
+    },
+    {
+      "area": "Recalls",
+      "item": "Recall Campaign Clearance",
+      "redFlag": "Unresolved safety campaigns, particularly fuel flange wiring or tyre placard recalls."
+    },
+    {
+      "area": "Interior",
+      "item": "Power Close Doors & Airline Seat",
+      "redFlag": "Inoperative massage bladders, footrest mechanisms, or door assist motors."
+    },
+    {
+      "area": "Tyres",
+      "item": "285/40 R22 Inner Shoulder Wear",
+      "redFlag": "Excessive inner tread wear on heavy 22-inch tyres indicating alignment issues."
+    },
+    {
+      "area": "Structure",
+      "item": "Paint-Depth & Flood Audit",
+      "redFlag": "Repainted aluminium panels, damp carpets under rear console, or inconsistent service stamps."
+    }
+  ],
+  "slug": "bentley-bentayga-ewb-azure-coffeetable-monograph",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases/download/guides-archive/bentley-bentayga-ewb-azure-coffeetable-monograph.pdf",
+  "driveFileId": "1diHShbz38S3fLASDjnJNNAAH_axZAzqf",
+  "safeFilename": "bentley-bentayga-ewb-azure-coffeetable-monograph.pdf",
+  "pdfFileSizeBytes": 20277739,
+  "publishedAt": "2026-12-23",
+  "sampleGuide": false
+}
