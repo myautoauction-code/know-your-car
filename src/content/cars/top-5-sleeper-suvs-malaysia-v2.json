@@ -1,0 +1,236 @@
+{
+  "make": "Multiple",
+  "model": "Top 5 Sleeper Performance SUVs",
+  "chassisCode": "SJG, KF, AD1/BW2, SPA, G01",
+  "year": "2013-2025",
+  "segment": "Performance SUVs",
+  "verdict": "BUY",
+  "verdictSummary": "There is no single wrong choice here—only mismatched budgets. Pick Forester 2.0XT for sub-RM 70k cash thrills, CX-5 2.5G Turbo for lowest ownership drama, Tiguan Allspace R-Line when 7 seats are non-negotiable, XC60 T8 Recharge for absurd hybrid overtaking at RM 427.60 road tax, and BMW X3 M40i for the purest straight-six driver's chassis above RM 225k.",
+  "targetMileageKm": "25k-155k km",
+  "marketPriceRangeRm": "RM 30,000 - RM 345,000",
+  "tenYearCostRm": "Varies by model",
+  "summary": "This dossier covers five different engineering paths to hiding serious pace inside a family SUV for Malaysian car-guy dads. Every contender is judged strictly as the champion of its own Malaysian dad archetype.",
+  "topFaults": [
+    "Lineartronic CVT valve body wear",
+    "Intake carbon buildup and coolant weep",
+    "Water pump and thermostat housing leaks",
+    "ERAD rear motor and HV battery SOH issues",
+    "Plastic cooling circuit and filter housing leaks"
+  ],
+  "tags": [
+    "Sleeper SUVs",
+    "Turbo Boxer",
+    "Skyactiv-G Turbo",
+    "EA888",
+    "PHEV",
+    "B58 Inline-6"
+  ],
+  "variants": [
+    {
+      "name": "Subaru Forester 2.0XT",
+      "engine": "FA20DIT Flat-4",
+      "transmission": "Lineartronic CVT",
+      "years": "2013-2018",
+      "recommendation": "RECOMMENDED",
+      "notes": "Purist sweet spot: 2016-2018 facelift SJG 2.0XT with LED steering lamps and verified CVT + diff oil records."
+    },
+    {
+      "name": "Mazda CX-5 2.5G Turbo AWD",
+      "engine": "PY-VPTS I4 Turbo",
+      "transmission": "6-Spd Skyactiv AT",
+      "years": "2019-2023",
+      "recommendation": "RECOMMENDED",
+      "notes": "Purist sweet spot: 2022-2023 CKD 2.5G Turbo AWD—revised casting plus updated cabin electronics."
+    },
+    {
+      "name": "VW Tiguan Allspace R-Line",
+      "engine": "EA888 Gen 3 I4",
+      "transmission": "7-Spd Wet DSG",
+      "years": "2020-2025",
+      "recommendation": "RECOMMENDED",
+      "notes": "Purist sweet spot: 2022-2024 facelift BW2 R-Line—ventilated Vienna seats, Harman Kardon audio & illuminated grille."
+    },
+    {
+      "name": "Volvo XC60 T8 Recharge",
+      "engine": "1,969 cc I4 Turbo + e-Motor",
+      "transmission": "8-Spd Geartronic",
+      "years": "2021-2024",
+      "recommendation": "RECOMMENDED",
+      "notes": "Purist sweet spot: 2022+ 18.8 kWh Recharge T8 (462 PS) with active 8-year Volvo hybrid warranty."
+    },
+    {
+      "name": "BMW X3 M40i",
+      "engine": "B58B30 I6 Turbo",
+      "transmission": "ZF 8HP 8-Spd AT",
+      "years": "2018-2023",
+      "recommendation": "RECOMMENDED",
+      "notes": "Purist sweet spot: 2020-2023 B58TU (387 PS) with documented Grade 4+/UK service history and matched tyres."
+    }
+  ],
+  "diagnosticThresholds": [
+    {
+      "mileageKm": "40,000 km",
+      "system": "Transmission",
+      "fault": "CVT Fluid Degradation",
+      "obdCodes": "N/A",
+      "symptoms": "Jerky shifts and dashboard warning lights due to valve body wear",
+      "repairCostRm": "RFQ-only",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "80,000 - 120,000 km",
+      "system": "Engine",
+      "fault": "Intake Carbon Buildout",
+      "obdCodes": "N/A",
+      "symptoms": "Dulling throttle response on direct-injection engines",
+      "repairCostRm": "RFQ-only",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "80,000 - 100,000 km",
+      "system": "Cooling / Engine",
+      "fault": "Plastic Cooling Circuit & Filter Housing Leaks",
+      "obdCodes": "N/A",
+      "symptoms": "Gradual coolant drops, dried pink crust under manifold",
+      "repairCostRm": "RFQ-only",
+      "severity": "HIGH"
+    }
+  ],
+  "ownerConsensus": {
+    "summary": "Owners appreciate the stealth performance and everyday usability across all five models, though maintenance vigilance and proper service history are non-negotiable.",
+    "strengths": [
+      "Substantial power and torque output",
+      "Understated commuter sleeper styling",
+      "Practical family space and everyday comfort"
+    ],
+    "weaknesses": [
+      "Steep depreciation on luxury models",
+      "High insurance and road tax brackets for larger engines",
+      "Complex hybrid and turbo systems require specialist care"
+    ],
+    "mechanicQuote": "Always request a written VIN-specific quotation (RFQ) specifying genuine OEM vs. OE-supplier brands before authorising work."
+  },
+  "ownershipCosts": [
+    {
+      "category": "Forester 2.0XT",
+      "annualRm": "RM 439.20 (Road Tax)",
+      "tenYearRm": "Varies",
+      "notes": "Est. fuel ~RM 2,388 (BUDI95) / 12,000 km"
+    },
+    {
+      "category": "CX-5 2.5G Turbo",
+      "annualRm": "RM 830.40 (Road Tax)",
+      "tenYearRm": "Varies",
+      "notes": "Est. fuel ~RM 1,958 (BUDI95) / 12,000 km"
+    },
+    {
+      "category": "Tiguan R-Line",
+      "annualRm": "RM 433.60 (Road Tax)",
+      "tenYearRm": "Varies",
+      "notes": "Est. fuel ~RM 2,054 (BUDI95) / 12,000 km"
+    },
+    {
+      "category": "XC60 T8 PHEV",
+      "annualRm": "RM 427.60 (Road Tax)",
+      "tenYearRm": "Varies",
+      "notes": "Est. fuel ~RM 1,350 + home AC / 12,000 km"
+    },
+    {
+      "category": "BMW X3 M40i",
+      "annualRm": "RM 1,636.80 (Road Tax)",
+      "tenYearRm": "Varies",
+      "notes": "Est. fuel ~RM 4,350 (RON97) / 12,000 km"
+    }
+  ],
+  "rivals": [
+    {
+      "name": "Forester 2.0XT",
+      "years": "2013-2018",
+      "priceRangeRm": "RM 30k - RM 68k",
+      "comparison": "Budget Boxer Underdog"
+    },
+    {
+      "name": "CX-5 2.5G Turbo AWD",
+      "years": "2019-2023",
+      "priceRangeRm": "RM 95k - RM 148k",
+      "comparison": "Anonymous Torque Assassin"
+    },
+    {
+      "name": "Tiguan Allspace R-Line",
+      "years": "2020-2025",
+      "priceRangeRm": "RM 83k - RM 165k",
+      "comparison": "Seven-Seat German Tuner"
+    },
+    {
+      "name": "XC60 T8 Recharge",
+      "years": "2021-2024",
+      "priceRangeRm": "RM 100k - RM 195k",
+      "comparison": "Nordic Hybrid Rocket"
+    },
+    {
+      "name": "BMW X3 M40i",
+      "years": "2018-2023",
+      "priceRangeRm": "RM 225k - RM 345k",
+      "comparison": "Straight-Six Flagship Sleeper"
+    }
+  ],
+  "ppiChecklist": [
+    {
+      "area": "Documentation",
+      "item": "JPJ Geran / VOC Match",
+      "redFlag": "Chassis VIN, engine number, AP origin mismatches or incorrect year made vs. registered."
+    },
+    {
+      "area": "Engine",
+      "item": "Cold-Start Audio & Smoke",
+      "redFlag": "Rattle, turbo smoke, or rough idle before seller warms the engine."
+    },
+    {
+      "area": "Cooling",
+      "item": "Cooling System Pressure",
+      "redFlag": "Dried crust around expansion tank, filter housing & water pump seam."
+    },
+    {
+      "area": "Transmission",
+      "item": "Gearbox / AWD Stress Test",
+      "redFlag": "Hard 1-2-3 shifts, hill hold failures, or diff chatter/binding on full-lock tight turns."
+    },
+    {
+      "area": "Hybrid System",
+      "item": "PHEV Battery SOH & ERAD",
+      "redFlag": "Failed VIDA battery SOH readout or clicking on pure-EV launch for XC60 T8."
+    },
+    {
+      "area": "Electronics",
+      "item": "Full OBD Module Scan",
+      "redFlag": "ECU, TCU, ABS, airbag or adaptive damper faults."
+    },
+    {
+      "area": "Body",
+      "item": "Flood & Silt Markers",
+      "redFlag": "Silt or ozone smell under carpets, seat rails, spare wheel well, or fuse boxes."
+    },
+    {
+      "area": "Tyres",
+      "item": "Matched AWD Tyres",
+      "redFlag": "Mismatched brand, model, or tread depth across corners damaging transfer cases."
+    },
+    {
+      "area": "Suspension / Brakes",
+      "item": "Brakes & Adaptive Shocks",
+      "redFlag": "Rotor lips, weeping DCC shocks, and control-arm knocks over bumps."
+    },
+    {
+      "area": "Legal",
+      "item": "Puspakom B5 & Lien Check",
+      "redFlag": "Bank settlement holds, JPJ blacklists, or irregular paint thickness."
+    }
+  ],
+  "slug": "top-5-sleeper-suvs-malaysia-v2",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases/download/guides-archive/top-5-sleeper-suvs-malaysia-v2.pdf",
+  "driveFileId": "18DFv6OG1S4Bgh_QqJj-3k9vX0KZVpJyd",
+  "safeFilename": "top-5-sleeper-suvs-malaysia-v2.pdf",
+  "pdfFileSizeBytes": 15220962,
+  "publishedAt": "2026-12-23",
+  "sampleGuide": false
+}
