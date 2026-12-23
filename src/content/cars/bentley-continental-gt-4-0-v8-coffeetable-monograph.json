@@ -1,0 +1,241 @@
+{
+  "make": "Bentley",
+  "model": "Continental GT 4.0L V8",
+  "chassisCode": "Gen 2 / Gen 3 / Gen 4",
+  "year": "2012-Present",
+  "segment": "Luxury Grand Tourer",
+  "verdict": "INSPECT",
+  "verdictSummary": "Early Gen 2 V8 models offer compelling deprecation value starting below RM 200k, but buyers must budget heavily for complex maintenance like air struts and Hot-V turbo servicing. Always inspect the oil strainer screens, cooling valley, and air suspension before purchase.",
+  "targetMileageKm": "60,000-120,000 km",
+  "marketPriceRangeRm": "RM 163,000 - RM 1,200,000",
+  "tenYearCostRm": "RM 65,000 - RM 268,000",
+  "summary": "The Bentley Continental GT 4.0L V8 combines twin-turbo performance with everyday usability, bridging luxury comfort and long-distance grand touring. It is an appealing proposition for used buyers seeking high-end presence, provided running costs and maintenance are properly factored in.",
+  "topFaults": [
+    "Clogged fine oil strainer screen (079115175G) starving Hot-V turbos",
+    "Leaking air-spring bladders and overworked compressors",
+    "Brittle brake-booster vacuum line (079 131 055 DG) behind steering rack",
+    "Weak boot-mounted dual 12V batteries causing electrical errors",
+    "Tropical UV damage leading to dashboard leather shrinkage and headliner sag"
+  ],
+  "tags": [
+    "luxury coupe",
+    "twin-turbo V8",
+    "grand tourer",
+    "AWD",
+    "recon import"
+  ],
+  "variants": [
+    {
+      "name": "Gen 2 V8",
+      "engine": "3,993 cc EA824 Hot-V V8",
+      "transmission": "ZF 8HP auto",
+      "years": "2012-2018",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Offers significant depreciation relief from original launch price; check oil strainer and air suspension."
+    },
+    {
+      "name": "Gen 2 V8 S",
+      "engine": "3,993 cc EA824 Hot-V V8",
+      "transmission": "ZF 8HP auto",
+      "years": "2014-2018",
+      "recommendation": "RECOMMENDED",
+      "notes": "Adds stiffer springs, recalibrated damping, and 528 PS for sharper handling with no extra tax penalty."
+    },
+    {
+      "name": "Gen 2 GT3-R",
+      "engine": "3,993 cc EA824 tuned V8",
+      "transmission": "ZF 8HP short ratio",
+      "years": "2014",
+      "recommendation": "RECOMMENDED",
+      "notes": "Strictly limited to 300 units worldwide, 100 kg lighter, rear seats deleted, titanium exhaust."
+    },
+    {
+      "name": "Gen 3 V8",
+      "engine": "3,996 cc EA825 Hot-V V8",
+      "transmission": "8-speed PDK dual-clutch",
+      "years": "2019-2024",
+      "recommendation": "RECOMMENDED",
+      "notes": "Features MSB platform, Active AWD, three-chamber air springs, and 48V active anti-roll bars."
+    },
+    {
+      "name": "Gen 3 V8 S",
+      "engine": "3,996 cc EA825 Hot-V V8",
+      "transmission": "8-speed PDK dual-clutch",
+      "years": "2022-2024",
+      "recommendation": "RECOMMENDED",
+      "notes": "Maintains 550 PS performance spec with dynamic enhancements."
+    },
+    {
+      "name": "Gen 4 Speed PHEV",
+      "engine": "3,996 cc V8 Evo + P2 e-motor",
+      "transmission": "8-speed DCT + e-motor",
+      "years": "2024-2026",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Combines V8 with 190 PS electric motor for 782 PS total system output and electric cruise range."
+    }
+  ],
+  "diagnosticThresholds": [
+    {
+      "mileageKm": "60,000 - 100,000",
+      "system": "Powertrain",
+      "fault": "Hot-V turbo oil starvation",
+      "obdCodes": "P0299",
+      "symptoms": "Underboost faults, siren whine from 2000 rpm",
+      "repairCostRm": "RFQ-Only",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "60,000 - 80,000",
+      "system": "Suspension",
+      "fault": "Air-spring bladder leak",
+      "obdCodes": "N/A",
+      "symptoms": "Sagging corner stance after overnight parking, compressor strain",
+      "repairCostRm": "RFQ-Only",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "Any",
+      "system": "Cooling",
+      "fault": "Coolant leak in 90 degree valley",
+      "obdCodes": "N/A",
+      "symptoms": "Pink G13 coolant crusting inside engine valley",
+      "repairCostRm": "RFQ-Only",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "Any",
+      "system": "Electrical",
+      "fault": "Boot-mounted battery degradation",
+      "obdCodes": "Multiple module errors",
+      "symptoms": "Phantom error messages, air suspension faults",
+      "repairCostRm": "RFQ-Only",
+      "severity": "MEDIUM"
+    }
+  ],
+  "ownerConsensus": {
+    "summary": "Owners praise the effortless low-end torque, refined long-distance cruising comfort, and visceral V8 exhaust note, while noting that regular preventative maintenance is mandatory to avoid costly surprises.",
+    "strengths": [
+      "Substantial power delivery from low revs",
+      "High-grade bespoke interior craftsmanship",
+      "Stable high-speed grand touring capability",
+      "Refined AWD traction and grip"
+    ],
+    "weaknesses": [
+      "High complexity of electronic and air suspension systems",
+      "Steep replacement costs for brakes and specialised components",
+      "Susceptibility to heat-related degradation in tropical climates"
+    ],
+    "mechanicQuote": "Never mistake a RM 185k purchase price for RM 185k running costs when dealing with an aging luxury flagship."
+  },
+  "ownershipCosts": [
+    {
+      "category": "Road Tax (Individual)",
+      "annualRm": "RM 6,598.50 - RM 6,612.00",
+      "tenYearRm": "RM 65,985 - RM 66,120",
+      "notes": "Based on Peninsular Malaysia JPJ 4.0L engine capacity formulas."
+    },
+    {
+      "category": "Comprehensive Insurance",
+      "annualRm": "Estimated mid-range",
+      "tenYearRm": "Scaling by agreed market value",
+      "notes": "Varies by NCD status and agreed vehicle valuation."
+    },
+    {
+      "category": "Routine Servicing",
+      "annualRm": "RFQ-Only",
+      "tenYearRm": "Variable",
+      "notes": "Depends on specialist vs authorised service center and parts sourcing."
+    }
+  ],
+  "rivals": [
+    {
+      "name": "Porsche 911 (992.1)",
+      "years": "2019-2024",
+      "priceRangeRm": "RM 528k - RM 882k",
+      "comparison": "Lower annual road tax due to 2,981 cc displacement, focusing on sports agility rather than heavy grand-touring luxury."
+    },
+    {
+      "name": "Aston Martin DB11 V8",
+      "years": "2022 Recon",
+      "priceRangeRm": "RM 627k - RM 638k",
+      "comparison": "Direct British grand-touring rival sharing similar 4.0L V8 performance architecture."
+    },
+    {
+      "name": "Ferrari Roma",
+      "years": "2021-2023",
+      "priceRangeRm": "RM 988k - RM 1,230k",
+      "comparison": "Italian front-engine luxury GT offering sharper track-oriented dynamics."
+    },
+    {
+      "name": "Mercedes-AMG GT S",
+      "years": "2016-2017",
+      "priceRangeRm": "RM 368k - RM 495k",
+      "comparison": "Stuttgart sports coupe alternative with a focus on aggressive track performance."
+    },
+    {
+      "name": "Maserati GranTurismo 4.7",
+      "years": "2014-2018",
+      "priceRangeRm": "RM 200k - RM 468k",
+      "comparison": "Naturally aspirated Italian GT with significantly higher annual road tax burdens."
+    }
+  ],
+  "ppiChecklist": [
+    {
+      "area": "Provenance",
+      "item": "VIN, AP & Import Audit",
+      "redFlag": "Mismatched auction sheets, unverified import papers, or unregistered vehicle discrepancies."
+    },
+    {
+      "area": "Recalls",
+      "item": "Official Recall Clearance",
+      "redFlag": "Unperformed safety campaigns including battery cable nuts or coolant pump fixes."
+    },
+    {
+      "area": "Engine",
+      "item": "EA824 Oil Strainer & Turbos",
+      "redFlag": "Lack of preventative maintenance history on turbo oil screens; siren noises under boost."
+    },
+    {
+      "area": "Cooling",
+      "item": "Hot-V Coolant Valley",
+      "redFlag": "Crusting or pink residue indicating coolant leaks in the 90-degree V valley."
+    },
+    {
+      "area": "Suspension",
+      "item": "Overnight Air Suspension Drop Test",
+      "redFlag": "Sagging corners after overnight parking indicating leaking air-spring bladders."
+    },
+    {
+      "area": "Electrical",
+      "item": "Dual-Battery Health & ODIS Scan",
+      "redFlag": "Weak boot batteries triggering phantom electronic faults and module errors."
+    },
+    {
+      "area": "Transmission",
+      "item": "Gearbox Fluid & AWD Engagement",
+      "redFlag": "Shuddering on cold 1-2-3 shifts, delayed reverse engagement, or parking-lot binding."
+    },
+    {
+      "area": "Brakes",
+      "item": "Vacuum Lines & Rotor Wear",
+      "redFlag": "Heat-brittle plastic vacuum lines or heavily worn carbon-ceramic brake discs."
+    },
+    {
+      "area": "Interior",
+      "item": "Rotating Display & Trim Condition",
+      "redFlag": "Jammed rotating screens or sun-damaged, peeling dashboard leather."
+    },
+    {
+      "area": "Tyres",
+      "item": "Homologated Tyres & Warranty",
+      "redFlag": "Mismatched tyre specs, uneven inner-edge wear, or unverified extended warranty status."
+    }
+  ],
+  "slug": "bentley-continental-gt-4-0-v8-coffeetable-monograph",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases/download/guides-archive/bentley-continental-gt-4-0-v8-coffeetable-monograph.pdf",
+  "driveFileId": "1opmPP2dgfdQP19QumRN5h5yVNVWyK7cx",
+  "safeFilename": "bentley-continental-gt-4-0-v8-coffeetable-monograph.pdf",
+  "pdfFileSizeBytes": 15868027,
+  "publishedAt": "2026-12-23",
+  "sampleGuide": false
+}
