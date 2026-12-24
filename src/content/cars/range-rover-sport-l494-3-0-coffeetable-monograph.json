@@ -1,0 +1,246 @@
+{
+  "make": "Land Rover",
+  "model": "Range Rover Sport",
+  "chassisCode": "L494",
+  "year": "2013-2022",
+  "segment": "Performance Luxury SUV",
+  "verdict": "INSPECT",
+  "verdictSummary": "The L494 Range Rover Sport offers supreme dynamic capability and dramatic depreciation relief, dropping to sub-RM100,000 entry figures for early models. However, severe high-mileage failure modes—including 306DT crankshaft failure, AJ126 plastic coolant pipe degradation, and air-suspension wear—demand strict pre-purchase inspection and healthy cash reserves.",
+  "targetMileageKm": "180,000 km",
+  "marketPriceRangeRm": "RM 73,800 - RM 519,000",
+  "tenYearCostRm": "RFQ-Only",
+  "summary": "A lighter, aluminum-bodied luxury performance tourer combining sharp handling with genuine off-road capability. Best approached with a comprehensive PPI, verified service history, and dedicated maintenance funds.",
+  "topFaults": [
+    "306DT diesel crankshaft / main bearing failure and DPF dilution",
+    "AJ126 supercharged V6 plastic V-valley coolant pipe cracking",
+    "Air-suspension compressor wear and front lower arm hydrobushed tear",
+    "ZF 8HP transmission fluid degradation past 60,000-80,000 km",
+    "Touch Pro Duo screen freezes and software glitches on 2018-2020 models"
+  ],
+  "tags": [
+    "luxury-suv",
+    "diesel",
+    "petrol",
+    "supercharged",
+    "mild-hybrid",
+    "awd"
+  ],
+  "variants": [
+    {
+      "name": "TDV6 (2013-18)",
+      "engine": "2,993 cc 306DT V6 twin-turbo diesel",
+      "transmission": "ZF 8HP70 8-speed automatic",
+      "years": "2013–2018",
+      "recommendation": "ACCEPTABLE",
+      "notes": "258 PS / 600 Nm. Strong torque, but requires strict oil changes and dual-belt replacement."
+    },
+    {
+      "name": "SDV6 (2013-15 MY)",
+      "engine": "2,993 cc 306DT V6 bi-turbo diesel",
+      "transmission": "ZF 8HP70 8-speed automatic",
+      "years": "2013–2015",
+      "recommendation": "ACCEPTABLE",
+      "notes": "292 PS / 600 Nm. Watch for DPF saturation and potential crankshaft bearing issues."
+    },
+    {
+      "name": "SDV6 (2015-20)",
+      "engine": "2,993 cc 306DT V6 bi-turbo diesel",
+      "transmission": "ZF 8HP70 8-speed automatic",
+      "years": "2015–2020",
+      "recommendation": "ACCEPTABLE",
+      "notes": "306 PS / 700 Nm. Higher power output, excellent low-end pull, but high mileage mandates stringent belt checks."
+    },
+    {
+      "name": "V6 SC (2013-18 MY)",
+      "engine": "2,995 cc AJ126 90-degree V6 SC petrol",
+      "transmission": "ZF 8HP70 8-speed automatic",
+      "years": "2013–2018",
+      "recommendation": "RECOMMENDED",
+      "notes": "340 PS / 450 Nm. Linear high-revving theater; requires proactive cast-aluminium Y-pipe cooling upgrades."
+    },
+    {
+      "name": "P360 MHEV (2019-22)",
+      "engine": "2,996 cc AJ300 I6 turbo + 48V MHEV petrol",
+      "transmission": "ZF 8HP70 8-speed automatic",
+      "years": "2019–2022",
+      "recommendation": "RECOMMENDED",
+      "notes": "360 PS / 495 Nm. Smooth straight-six mild hybrid; lacks electric supercharger found on the P400."
+    },
+    {
+      "name": "P400 MHEV (2019-22)",
+      "engine": "2,996 cc AJ300 I6 e-SC + turbo 48V petrol",
+      "transmission": "ZF 8HP70 8-speed automatic",
+      "years": "2019–2022",
+      "recommendation": "RECOMMENDED",
+      "notes": "400 PS / 550 Nm. Electric supercharger completely eliminates lag; rapid 6.2s 0-100 km/h sprint."
+    }
+  ],
+  "diagnosticThresholds": [
+    {
+      "mileageKm": "96,000 - 160,000 km",
+      "system": "Chassis & Suspension",
+      "fault": "Front lower arm hydrobushing tear",
+      "obdCodes": "C1A20 / C1A13",
+      "symptoms": "Clunks over speed humps and inner-edge tyre scrubbing",
+      "repairCostRm": "RFQ-Only",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "110,000 km+",
+      "system": "Cooling System",
+      "fault": "Plastic V-valley Y-pipe coolant leak",
+      "obdCodes": "N/A",
+      "symptoms": "Dried white or pink crust under supercharger, zero-drip evaporation",
+      "repairCostRm": "RFQ-Only",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "150,000 - 180,000 km",
+      "system": "Engine / Fuel",
+      "fault": "Fuel rail low pressure / rear HPFP belt wear",
+      "obdCodes": "P0087",
+      "symptoms": "Potential fuel delivery issues, strict interval replacement required",
+      "repairCostRm": "RFQ-Only",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "General High Mileage",
+      "system": "Engine / Emissions",
+      "fault": "EGR or DPF soot load accumulation",
+      "obdCodes": "P0401 / P2463",
+      "symptoms": "Restricted performance, frequent DPF regeneration interruptions in city traffic",
+      "repairCostRm": "RFQ-Only",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "General High Mileage",
+      "system": "Engine / PCV",
+      "fault": "Lean PCV diaphragm leak",
+      "obdCodes": "P0171 / P0174",
+      "symptoms": "Rough idle, check engine light, unmetered air intake",
+      "repairCostRm": "RFQ-Only",
+      "severity": "MEDIUM"
+    }
+  ],
+  "ownerConsensus": {
+    "summary": "Owners praise the L494 for its majestic highway ride, agile handling thanks to the 420 kg weight reduction, and commanding seating position, but caution that maintenance must be proactive rather than reactive.",
+    "strengths": [
+      "Exceptional handling dynamics and reduced body roll",
+      "Luxurious interior with comfortable command seating",
+      "Effortless torque delivery across both diesel and supercharged petrol options",
+      "Strong visual presence and timeless floating-roof silhouette"
+    ],
+    "weaknesses": [
+      "High complexity and repair costs for air suspension and electronics",
+      "Prone to coolant leaks and potential diesel crankshaft issues if neglected",
+      "Steep early-year depreciation curve",
+      "Infotainment software glitches on post-facelift Touch Pro Duo models"
+    ],
+    "mechanicQuote": "Never buy a cheap Range Rover Sport; if you cannot afford preventative maintenance on the cooling pipes and timing belts, you cannot afford the car."
+  },
+  "ownershipCosts": [
+    {
+      "category": "Road Tax (3.0L Petrol/Diesel)",
+      "annualRm": "RM 1,629 - RM 1,634",
+      "tenYearRm": "RM 16,300+",
+      "notes": "Based on JPJ non-saloon engine displacement schedules."
+    },
+    {
+      "category": "Scheduled Servicing & Fluids",
+      "annualRm": "RFQ-Only",
+      "tenYearRm": "RFQ-Only",
+      "notes": "Includes strict 8,000-13,000 km oil changes and periodic ZF 8HP transmission fluid/pan services."
+    },
+    {
+      "category": "Preventive Maintenance (Belts/Cooling)",
+      "annualRm": "RFQ-Only",
+      "tenYearRm": "RFQ-Only",
+      "notes": "Required overhauls for AJ126 aluminum pipes, water pump, and 306DT timing/HPFP belts."
+    }
+  ],
+  "rivals": [
+    {
+      "name": "Porsche Cayenne (9Y0)",
+      "years": "2021–2022",
+      "priceRangeRm": "RM 262,999 - RM 528,000",
+      "comparison": "Sharper chassis dynamics and badge cachet, holding a stronger median resale floor than a comparable 2021 L494."
+    },
+    {
+      "name": "Mercedes-Benz GLE (W166 / V167)",
+      "years": "2015–2022",
+      "priceRangeRm": "RM 97,400 - RM 220,288",
+      "comparison": "Offers lower-stress service access and competitive pricing, with the V167 GLE450 undercutting facelift L494 models."
+    },
+    {
+      "name": "BMW X5 (F15 / G05)",
+      "years": "2015–2022",
+      "priceRangeRm": "RM 59,900 - RM 145,350",
+      "comparison": "Stronger local liquidity thanks to CKD assembly, providing high practicality and robust market availability."
+    },
+    {
+      "name": "Audi Q7 (4M)",
+      "years": "2016–2020",
+      "priceRangeRm": "RM 75,700 - RM 189,000",
+      "comparison": "Delivers stealthy seven-seat family practicality at a significant discount compared to a facelift L494."
+    }
+  ],
+  "ppiChecklist": [
+    {
+      "area": "Engine / Acoustic",
+      "item": "Cold-Start Acoustic Audit & Oil Check",
+      "redFlag": "AJ126 timing chain clatter (2-5s), supercharger snout rattle, or 306DT diesel knock."
+    },
+    {
+      "area": "Electronics",
+      "item": "Full JLR SDD / Pathfinder Multi-Module Scan",
+      "redFlag": "Active chassis codes (C1A20/C1A13) or weak AGM 12V battery health triggering false warnings."
+    },
+    {
+      "area": "Cooling System",
+      "item": "Cooling System Pressure Test & V-Valley Check",
+      "redFlag": "Dried white or pink crust under the supercharger indicating hidden coolant leaks."
+    },
+    {
+      "area": "Engine / Fuel",
+      "item": "Diesel Emissions, Inlet Manifolds & Both Belts",
+      "redFlag": "High DPF soot mass, oily weeping from plastic manifolds, or missing belt replacement records."
+    },
+    {
+      "area": "Suspension",
+      "item": "Air Suspension Overnight Drop & Compressor Test",
+      "redFlag": "Uneven wheel-arch heights after 60 minutes or short-cycling compressor."
+    },
+    {
+      "area": "Body / Interior",
+      "item": "Monsoon Water-Ingress & Panoramic Drain Test",
+      "redFlag": "Wet footwell carpets, damp audio amplifier under front passenger seat, or stained headliners."
+    },
+    {
+      "area": "Chassis",
+      "item": "Underbody Lift: Hydrobushings & Dynamic Response",
+      "redFlag": "Dark fluid tears on front lower control arm hydrobushings or roll-bar hydraulic leaks."
+    },
+    {
+      "area": "Transmission",
+      "item": "ZF 8HP & Driveline Road Test",
+      "redFlag": "Differential whine, transfer-case hum, or rough 1-2-3 shift quality."
+    },
+    {
+      "area": "Cabin / Tech",
+      "item": "Cabin Heat-Soak & Touch Pro Duo Stress Test",
+      "redFlag": "Screen freeze, blackout, unresponsive 360 cameras, or faulty soft-close door latches."
+    },
+    {
+      "area": "Administrative",
+      "item": "JPJ Geran/VOC, Recall Clearance & 48V Check",
+      "redFlag": "Mismatched chassis/engine numbers (fake SVR bodykit clones) or uncompleted safety recalls."
+    }
+  ],
+  "slug": "range-rover-sport-l494-3-0-coffeetable-monograph",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases/download/guides-archive/range-rover-sport-l494-3-0-coffeetable-monograph.pdf",
+  "driveFileId": "1OMwR7K8GZ3rTuIlGDutdaY3uUcpRmx9j",
+  "safeFilename": "range-rover-sport-l494-3-0-coffeetable-monograph.pdf",
+  "pdfFileSizeBytes": 21719722,
+  "publishedAt": "2026-12-24",
+  "sampleGuide": false
+}
