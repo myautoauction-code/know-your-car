@@ -1,0 +1,216 @@
+{
+  "make": "Audi",
+  "model": "RS3 Sedan",
+  "chassisCode": "8Y",
+  "year": "2021-2026",
+  "segment": "C-Segment Executive Hyper-Saloon",
+  "verdict": "BUY",
+  "verdictSummary": "At the RM 297,000 median, a clean 42,000 km 2023 Audi RS3 Sedan delivers 100% of a five-cylinder icon for roughly 45 cents on the original ringgit. Reserve cash for RON97, fresh tyres, and an impeccable dual-fluid Torque Splitter service.",
+  "targetMileageKm": "42,000 km",
+  "marketPriceRangeRm": "RM 273,000 - RM 313,800",
+  "tenYearCostRm": "RFQ-ONLY",
+  "summary": "The 2023 Audi RS3 Sedan features a 400 PS inline-5 engine and a torque-splitting rear axle. It is the ideal purchase for enthusiasts seeking everyday executive practicality paired with true performance pedigree.",
+  "topFaults": [
+    "Direct-injection carbon deposits from short KL city trips",
+    "Accelerated spark plug and coil wear under tropical heat and boost",
+    "Active exhaust-flap actuator spindles seizing or rattling at idle",
+    "Isolated thermostat housing weeping and high-pressure fuel hesitation",
+    "Infotainment dropouts, camera, or SOS module glitches"
+  ],
+  "tags": [
+    "High-Performance",
+    "Turbo Inline-5",
+    "DNWC",
+    "DQ500",
+    "AWD Torque Splitter"
+  ],
+  "variants": [
+    {
+      "name": "2023 PHSAM Launch CBU",
+      "engine": "2.480 cc Inline-5 (DNWC)",
+      "transmission": "7-spd S tronic (DQ500)",
+      "years": "2023",
+      "recommendation": "RECOMMENDED",
+      "notes": "Official Malaysian launch specification, remaining 5-year AAP warranty if optioned, tropical cooling specs, and verified history."
+    },
+    {
+      "name": "Unreg Recon (JP / UK)",
+      "engine": "2.480 cc Inline-5 (DNWC)",
+      "transmission": "7-spd S tronic (DQ500)",
+      "years": "2023-2024",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Ultra-low km; requires strict verification of Japanese/UK auction sheets and odometer history."
+    },
+    {
+      "name": "8V.2 Facelift",
+      "engine": "2.5L Turbo I5 (DAZA)",
+      "transmission": "7-spd S tronic (DQ500)",
+      "years": "2017-2020",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Lower entry price, lighter aluminum block, but lacks the Magna RS Torque Splitter."
+    }
+  ],
+  "diagnosticThresholds": [
+    {
+      "mileageKm": "60,000 - 90,000 km",
+      "system": "Intake Valves",
+      "fault": "Direct-injection carbon deposits",
+      "obdCodes": "RFQ-ONLY",
+      "symptoms": "Rough idle or hesitant midrange",
+      "repairCostRm": "RFQ-ONLY",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "30,000 - 45,000 km",
+      "system": "Coils & Plugs",
+      "fault": "Accelerated wear under tropical heat and boost",
+      "obdCodes": "RFQ-ONLY",
+      "symptoms": "Misfires under WOT",
+      "repairCostRm": "RFQ-ONLY",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "Any time",
+      "system": "Exhaust Flaps",
+      "fault": "Actuator spindles seize or rattle",
+      "obdCodes": "RFQ-ONLY",
+      "symptoms": "Stored fault codes, rattle at idle",
+      "repairCostRm": "RFQ-ONLY",
+      "severity": "LOW"
+    },
+    {
+      "mileageKm": "48,000 - 60,000 km / 3 yrs",
+      "system": "Torque Splitter",
+      "fault": "Improper fluid servicing destroys unit",
+      "obdCodes": "RFQ-ONLY",
+      "symptoms": "Rear-axle binding, clicking, or harsh judder during tight U-turns",
+      "repairCostRm": "RFQ-ONLY",
+      "severity": "HIGH"
+    }
+  ],
+  "ownerConsensus": {
+    "summary": "Owners praise the unique soundtrack, effortless acceleration, and all-weather capability of the five-cylinder engine, though high maintenance costs and fuel consumption are noted.",
+    "strengths": [
+      "Unmistakable 1-2-4-5-3 exhaust sound profile",
+      "Exceptional launch and wet-weather traction via Magna Torque Splitter",
+      "Executive sedan practicality with performance capability"
+    ],
+    "weaknesses": [
+      "Prone to carbon buildup on intake valves",
+      "Sensitive to improper fluid changes on the torque splitter",
+      "High insurance and road tax maintenance relative to 4-cylinder rivals"
+    ],
+    "mechanicQuote": "You don't buy an RS3 because it's the cheapest way to 100 km/h. You buy it because nothing else in the basement car park sounds like a scaled-down Group B war drum at 6,500 rpm."
+  },
+  "ownershipCosts": [
+    {
+      "category": "JPJ Annual Road Tax",
+      "annualRm": "RM 860.00",
+      "tenYearRm": "RFQ-ONLY",
+      "notes": "Exact 2,480 cc calculation for Peninsular private saloon."
+    },
+    {
+      "category": "Fuel Economics (RON97)",
+      "annualRm": "RM 5,230",
+      "tenYearRm": "RFQ-ONLY",
+      "notes": "Based on 10.5 L/100 km KL mixed cycle (~1,120 km/month) at RM 3.70/L."
+    },
+    {
+      "category": "Comprehensive Insurance",
+      "annualRm": "RFQ-ONLY",
+      "tenYearRm": "RFQ-ONLY",
+      "notes": "Varies by NCD (0-55%) and sum insured."
+    },
+    {
+      "category": "PIAM Betterment",
+      "annualRm": "0% (Years 1-4)",
+      "tenYearRm": "RFQ-ONLY",
+      "notes": "15% kicks in at Year 5 (2028), rising 5%/year to 40% at Year 10+."
+    }
+  ],
+  "rivals": [
+    {
+      "name": "Mercedes-AMG CLA 45 S",
+      "years": "2019+",
+      "priceRangeRm": "RFQ-ONLY",
+      "comparison": "Heavier, slightly quicker to higher top speeds with an inline-4 turbo, but lacks the 5-cylinder acoustic character."
+    },
+    {
+      "name": "BMW M2 (G87)",
+      "years": "2023+",
+      "priceRangeRm": "RFQ-ONLY",
+      "comparison": "Pure rear-wheel-drive dynamics and a manual option, but carries a higher annual road tax (RM 2,132) and lacks 4-door practicality."
+    },
+    {
+      "name": "VW Golf R (Mk8)",
+      "years": "2022+",
+      "priceRangeRm": "RFQ-ONLY",
+      "comparison": "Offers 80% of the torque-splitting chassis for significantly less running drama and lower road tax."
+    },
+    {
+      "name": "Honda Civic Type R (FL5)",
+      "years": "2023+",
+      "priceRangeRm": "RFQ-ONLY",
+      "comparison": "Analogue track purity and lighter front-wheel-drive steering feel, but lower power and front-drive only."
+    }
+  ],
+  "ppiChecklist": [
+    {
+      "area": "Diagnostics",
+      "item": "ODIS Full Scan & TD1 Check",
+      "redFlag": "Hidden faults, launch-control counters, or permanent TD1 powertrain tune flags."
+    },
+    {
+      "area": "Transmission",
+      "item": "Torque Splitter Lock Test",
+      "redFlag": "Rear-axle binding, clicking, or harsh judder during low-speed dry-tarmac U-turns."
+    },
+    {
+      "area": "Engine",
+      "item": "Cold-Start Valve & Misfire Check",
+      "redFlag": "Rough idle, light-throttle misfires, or metallic rattling from seized exhaust-flap actuators."
+    },
+    {
+      "area": "Transmission",
+      "item": "DQ500 Mechatronic Shift Test",
+      "redFlag": "Unsmooth 1-2-3 low-speed crawl or harsh slams when toggling Drive and Reverse."
+    },
+    {
+      "area": "Cooling",
+      "item": "Coolant & Thermostat Inspection",
+      "redFlag": "Dried crust or slow weeping at the thermostat housing under tropical heat cycles."
+    },
+    {
+      "area": "Brakes",
+      "item": "Front 375 mm Discs & Pads",
+      "redFlag": "Outer rotor lip thickness, thin pad meat, or hairline heat-crazing cracks in drilled holes."
+    },
+    {
+      "area": "Tyres",
+      "item": "Tyre Spec & Tread Matching",
+      "redFlag": "Mismatched sizes, brands, or uneven inner-shoulder wear harming the Torque Splitter."
+    },
+    {
+      "area": "Body",
+      "item": "Paint Thickness & Underbody",
+      "redFlag": "Filler on widened front fenders/bonnet, scraped sump trays, or flood-line silt in boot."
+    },
+    {
+      "area": "History",
+      "item": "Service & Dual-Fluid Receipts",
+      "redFlag": "Missing annual oil history, overdue brake fluid, or unrecorded Torque Splitter fluid changes."
+    },
+    {
+      "area": "Electronics",
+      "item": "MIB3, ADAS & Keys",
+      "redFlag": "Virtual Cockpit errors, camera dropouts, non-functional switches, or missing spare keys."
+    }
+  ],
+  "slug": "2026-12-24-audi-rs3-8y-redline-issue03",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases/download/guides-archive/2026-12-24-audi-rs3-8y-redline-issue03.pdf",
+  "driveFileId": "1w-y1LF8NX_l8H9e0KL1LKYGAFwaHrqXk",
+  "safeFilename": "2026-12-24-audi-rs3-8y-redline-issue03.pdf",
+  "pdfFileSizeBytes": 9730048,
+  "publishedAt": "2026-12-24",
+  "sampleGuide": false
+}
