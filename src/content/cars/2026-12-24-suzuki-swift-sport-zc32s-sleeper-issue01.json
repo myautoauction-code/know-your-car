@@ -1,0 +1,157 @@
+{
+  "publicationType": "single-car",
+  "make": "Suzuki",
+  "model": "Swift Sport",
+  "chassisCode": "ZC32S",
+  "year": "2013-2016",
+  "segment": "Compact Hot Hatchback",
+  "verdict": "BUY",
+  "verdictSummary": "The Suzuki Swift Sport ZC32S is Malaysia's benchmark budget sleeper, combining a high-revving naturally aspirated engine with low running costs. Inspect the CVT and steering rack closely, but a manual model offers bulletproof enthusiast fun.",
+  "targetMileageKm": "140,000 km+",
+  "marketPriceRangeRm": "RM 38,000 - RM 46,000",
+  "tenYearCostRm": "RFQ-ONLY",
+  "summary": "A featherweight, high-revving 1.6-litre CBU Japanese hatchback that slips past Malaysian hype taxes and depreciation. It offers sharp handling, a manual gearbox, and low annual road tax.",
+  "topFaults": [
+    "Steering rack knock (EPS bush wear)",
+    "Engine and gearbox mount sagging",
+    "Jatco CVT sensitivity and fluid neglect",
+    "A/C compressor wear under Malaysian heat"
+  ],
+  "tags": [
+    "budget tier",
+    "petrol",
+    "M16A",
+    "FWD",
+    "manual"
+  ],
+  "variants": [
+    {
+      "name": "2013-2016 Sport 6MT",
+      "engine": "1,586 cc M16A NA I4",
+      "transmission": "6-speed Manual",
+      "years": "2013-2016",
+      "recommendation": "RECOMMENDED",
+      "notes": "The undisputed enthusiast pick with direct mechanical shift action and lower kerb weight."
+    },
+    {
+      "name": "2013-2016 Sport CVT",
+      "engine": "1,586 cc M16A NA I4",
+      "transmission": "7-step Jatco CVT",
+      "years": "2013-2016",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Lower entry price but requires careful transmission fluid history inspection."
+    }
+  ],
+  "diagnosticThresholds": [
+    {
+      "mileageKm": "100,000 km+",
+      "system": "Steering",
+      "fault": "EPS steering rack play",
+      "obdCodes": "N/A",
+      "symptoms": "Light clunking over potholes or dry-steering left-to-right",
+      "repairCostRm": "RFQ-ONLY",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "120,000 km+",
+      "system": "Drivetrain",
+      "fault": "Engine and box mounts",
+      "obdCodes": "N/A",
+      "symptoms": "Cabin buzz at idle and driveline thumps during brisk shifts",
+      "repairCostRm": "RFQ-ONLY",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "130,000 km+",
+      "system": "Transmission",
+      "fault": "Jatco CVT wear",
+      "obdCodes": "N/A",
+      "symptoms": "Hesitation on pull-away, shuddering between 30-60 km/h, or whining",
+      "repairCostRm": "RFQ-ONLY",
+      "severity": "HIGH"
+    }
+  ],
+  "ownerConsensus": {
+    "summary": "Owners praise the ZC32S for its mechanical simplicity, agile handling, and exceptionally low road tax in Malaysia.",
+    "strengths": [
+      "Extremely light kerb weight (1,060 kg)",
+      "Low annual road tax (RM 90)",
+      "Precise manual shift action",
+      "Daily usability with 5 doors"
+    ],
+    "weaknesses": [
+      "Hard plastics on door cards",
+      "Tyre and wind noise at highway speeds",
+      "Rare CBU body parts carry longer lead times"
+    ],
+    "mechanicQuote": "You do not need 300 PS to embarrass a heavy coupe on Karak or Genting. You need 1,060 kg, honest gearing, and a throttle pedal that tells the truth."
+  },
+  "ownershipCosts": [
+    {
+      "category": "Road Tax",
+      "annualRm": "RM 90",
+      "tenYearRm": "RM 900",
+      "notes": "Peninsular Malaysia private saloon/hatch tariff for 1,401-1,600 cc."
+    },
+    {
+      "category": "Fuel (15,000 km/yr)",
+      "annualRm": "RM 1,910",
+      "tenYearRm": "RM 19,100",
+      "notes": "Based on 6.4 L/100 km at BUDI95 RM 1.99/L ceiling."
+    }
+  ],
+  "rivals": [
+    {
+      "name": "Ford Fiesta ST Mk7",
+      "years": "2013-2016",
+      "priceRangeRm": "RM 45k-68k",
+      "comparison": "Raw punch from a turbo engine, but 3-door practicality and pricier upkeep."
+    },
+    {
+      "name": "Mazda 3 BM 2.0",
+      "years": "2014-2018",
+      "priceRangeRm": "RM 42k-65k",
+      "comparison": "Smoother daily cruiser, but heavier and subject to higher 2.0L road tax."
+    },
+    {
+      "name": "Toyota 86 ZN6",
+      "years": "2012-2016",
+      "priceRangeRm": "RM 70k-95k",
+      "comparison": "Brilliant RWD layout, but carries significant hype tax and higher road tax."
+    }
+  ],
+  "ppiChecklist": [
+    {
+      "area": "Documentation",
+      "item": "VIN & 5-Lug Authenticity",
+      "redFlag": "4-lug hubs, rear drum brakes, or mismatched engine code."
+    },
+    {
+      "area": "Engine",
+      "item": "Cold-Start Health",
+      "redFlag": "Timing-chain rattle, uneven idle, or blue exhaust smoke."
+    },
+    {
+      "area": "Transmission",
+      "item": "Gearbox / CVT Stress Test",
+      "redFlag": "Synchro crunch on manual or metallic whining/shuddering on CVT."
+    },
+    {
+      "area": "Steering",
+      "item": "EPS Rack Play",
+      "redFlag": "Persistent knocking when rocking wheel left-to-right."
+    },
+    {
+      "area": "Engine Bay",
+      "item": "Coolant & Head Gasket",
+      "redFlag": "Oily film in reservoir or crusty leaks around radiator end tanks."
+    }
+  ],
+  "slug": "2026-12-24-suzuki-swift-sport-zc32s-sleeper-issue01",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases/download/guides-archive/2026-12-24-suzuki-swift-sport-zc32s-sleeper-issue01.pdf",
+  "driveFileId": "1ZKK3vAfvr9Au5cupH2k947Q7T97hsoeW",
+  "safeFilename": "2026-12-24-suzuki-swift-sport-zc32s-sleeper-issue01.pdf",
+  "pdfFileSizeBytes": 5027901,
+  "publishedAt": "2026-12-25",
+  "sampleGuide": false
+}
