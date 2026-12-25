@@ -96,20 +96,31 @@ const carGuideJsonSchema = {
   properties: {
     publicationType: {
       type: "string",
-      enum: ["single-car", "comparison"],
+      enum: ["single-car", "comparison", "auction-list"],
       description:
-        "Classify as 'comparison' if the PDF is a multi-car roundup, Top 5 / Top 10 / Best Cars list, or head-to-head shootout comparing 2 or more distinct models as its primary subject. Classify as 'single-car' if it focuses on one specific car model/chassis (even if it includes a short rivals section or covers multiple trims of the same model).",
+        "Classify as 'auction-list' if the PDF is a repossessed vehicle auction list, weekly auction research dossier, or bank/auction-house lot catalogue (e.g., listing multiple upcoming auction lots with reserve prices, auction dates, Malaysian auction houses like Ng Chan Mau / G-Mart / Pickles / Bank Repo, or titled 'Auction This Week' / 'Malaysia Repo Auction Research Dossier'). Classify as 'comparison' if the PDF is a multi-car roundup, Top 5 / Top 10 / Best Cars list, or head-to-head shootout comparing 2 or more distinct models as its primary subject. Classify as 'single-car' if it focuses on one specific car model/chassis (even if it includes a short rivals section or covers multiple trims of the same model).",
     },
     comparisonTitle: {
       type: "string",
       description:
-        "For 'comparison' PDFs only: a clean editorial title (e.g. 'Top 5 High-HP Cars Under RM 50,000'). Leave empty string for 'single-car' guides.",
+        "For 'comparison' or 'auction-list' PDFs only: a clean editorial title (e.g. 'Top 5 High-HP Cars Under RM 50,000' or 'Malaysia Repo Auction List — 25 Dec 2026'). Leave empty string for 'single-car' guides.",
     },
     featuredCars: {
       type: "array",
       items: { type: "string" },
       description:
-        "For 'comparison' PDFs only: list of the distinct car models compared in the PDF. Empty array for 'single-car' guides.",
+        "For 'comparison' or 'auction-list' PDFs only: list of the distinct/key car models featured or compared in the PDF. Empty array for 'single-car' guides.",
+    },
+    auctionDate: {
+      type: "string",
+      description:
+        "For 'auction-list' PDFs only: ISO date YYYY-MM-DD of the auction week or dossier publication date (used for newest-on-top sorting). Leave empty string otherwise.",
+    },
+    auctionHouses: {
+      type: "array",
+      items: { type: "string" },
+      description:
+        "For 'auction-list' PDFs only: list of Malaysian auction houses or banks covered (e.g. ['Ng Chan Mau', 'G-Mart']). Empty array otherwise.",
     },
     make: { type: "string", description: "Manufacturer name, e.g. Mercedes-Benz" },
     model: { type: "string", description: "Common model name, e.g. E250 CGI" },
@@ -331,11 +342,13 @@ async function main() {
       "3. Ensure 'make', 'model', 'chassisCode', and 'year' are clearly populated (use filename hints if needed and consistent with the PDF).",
       "4. Only populate 'tiktokUrl' if an explicit https://www.tiktok.com/... URL appears in the PDF; otherwise leave it empty.",
       "5. Never include HTML tags or <script> tags in any field.",
-      "6. Read the actual PDF content (not just the filename) to classify 'publicationType' as 'comparison' or 'single-car':",
+      "6. Read the actual PDF content (not just the filename) to classify 'publicationType' as 'auction-list', 'comparison', or 'single-car':",
+      "   - Use 'auction-list' if the PDF is a repossessed vehicle auction list, weekly auction research dossier, or bank/auction-house lot catalogue (listing multiple upcoming lots with reserve prices, auction dates, auction houses like Ng Chan Mau / G-Mart / Pickles / Bank Repo, or titled 'Auction This Week' / 'Malaysia Repo Auction Research Dossier').",
       "   - Use 'comparison' if the PDF is a full multi-car roundup, Top 5 / Top 10 / Best Cars list, or head-to-head shootout comparing 2 or more distinct models as its primary subject.",
       "   - Use 'single-car' if the PDF focuses on one specific car model/chassis (even if it includes a short rivals section or covers multiple trims/generations of the same model).",
-      "7. If 'publicationType' is 'comparison': do NOT force the PDF into a single car's make/model (never pick just the #1 ranked car). Set 'make' to 'Multi-Car', set both 'comparisonTitle' and 'model' to the clean comparison headline, list every distinct car compared in 'featuredCars', and summarize each contender in 'variants'.",
-      "8. If 'publicationType' is 'single-car': leave 'comparisonTitle' as an empty string and 'featuredCars' as an empty array.",
+      "7. If 'publicationType' is 'auction-list': set 'make' to 'Malaysia Repo Auction', 'chassisCode' to 'AUCTION', set both 'comparisonTitle' and 'model' to a clear dated headline (e.g. 'Malaysia Repo Auction List — 25 Dec 2026'), set 'auctionDate' to 'YYYY-MM-DD' (from the PDF content or filename), list key vehicles in 'featuredCars', list auction houses covered in 'auctionHouses', set 'marketPriceRangeRm' to the reserve price range, and summarize the top lots inside 'variants'.",
+      "8. If 'publicationType' is 'comparison': do NOT force the PDF into a single car's make/model (never pick just the #1 ranked car). Set 'make' to 'Multi-Car', set both 'comparisonTitle' and 'model' to the clean comparison headline, list every distinct car compared in 'featuredCars', summarize each contender in 'variants', and leave 'auctionDate' empty and 'auctionHouses' empty.",
+      "9. If 'publicationType' is 'single-car': leave 'comparisonTitle' and 'auctionDate' as empty strings, and 'featuredCars' and 'auctionHouses' as empty arrays.",
     ].join("\n");
 
     console.log(`Extracting structured guide using model: ${model}`);
@@ -365,8 +378,11 @@ async function main() {
     }
 
     const parsed = stripScriptTags(JSON.parse(rawText));
-    const publicationType =
-      parsed.publicationType === "comparison" ? "comparison" : "single-car";
+    const allowedTypes = new Set(["single-car", "comparison", "auction-list"]);
+    const publicationType = allowedTypes.has(parsed.publicationType)
+      ? parsed.publicationType
+      : "single-car";
+    const publishedAt = new Date().toISOString().slice(0, 10);
     const finalGuide = {
       ...parsed,
       publicationType,
@@ -375,11 +391,11 @@ async function main() {
       driveFileId,
       safeFilename,
       pdfFileSizeBytes: pdfStats.size,
-      publishedAt: new Date().toISOString().slice(0, 10),
+      publishedAt,
       sampleGuide: false,
     };
 
-    if (publicationType === "comparison") {
+    if (publicationType === "comparison" || publicationType === "auction-list") {
       const cleanTitle =
         typeof parsed.comparisonTitle === "string" && parsed.comparisonTitle.trim()
           ? parsed.comparisonTitle.trim()
@@ -415,6 +431,33 @@ async function main() {
       } else {
         delete finalGuide.featuredCars;
       }
+
+      if (publicationType === "auction-list") {
+        const rawAuctionDate =
+          typeof parsed.auctionDate === "string" ? parsed.auctionDate.trim() : "";
+        finalGuide.auctionDate = /^\d{4}-\d{2}-\d{2}$/.test(rawAuctionDate)
+          ? rawAuctionDate
+          : publishedAt;
+
+        const cleanedHouses = Array.isArray(parsed.auctionHouses)
+          ? Array.from(
+              new Set(
+                parsed.auctionHouses
+                  .filter((item) => typeof item === "string")
+                  .map((item) => item.trim())
+                  .filter(Boolean)
+              )
+            )
+          : [];
+        if (cleanedHouses.length > 0) {
+          finalGuide.auctionHouses = cleanedHouses;
+        } else {
+          delete finalGuide.auctionHouses;
+        }
+      } else {
+        delete finalGuide.auctionDate;
+        delete finalGuide.auctionHouses;
+      }
     } else {
       if (typeof finalGuide.comparisonTitle !== "string" || !finalGuide.comparisonTitle.trim()) {
         delete finalGuide.comparisonTitle;
@@ -422,6 +465,8 @@ async function main() {
       if (!Array.isArray(finalGuide.featuredCars) || finalGuide.featuredCars.length === 0) {
         delete finalGuide.featuredCars;
       }
+      delete finalGuide.auctionDate;
+      delete finalGuide.auctionHouses;
     }
 
     const safeTikTokUrl = sanitizeOptionalTikTokUrl(parsed.tiktokUrl);

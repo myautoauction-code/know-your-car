@@ -61,13 +61,19 @@ const trackEndpoint = trackingConfig.trackingEnabled
           </div>
         </a>
 
-        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-5 text-sm font-semibold">
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-4 lg:gap-5 text-sm font-semibold">
           <a href="/directory" class="text-[#E2E8F0] hover:text-[#FFFFFF] transition-colors">All Guides</a>
           <a
             href="/comparisons"
-            class="border border-[#60A5FA]/50 bg-[#2563EB]/20 hover:bg-[#2563EB]/35 text-[#FFFFFF] px-3 py-1.5 rounded text-xs font-mono uppercase tracking-wider min-h-[38px] inline-flex items-center transition-colors"
+            class="border border-[#60A5FA]/50 bg-[#2563EB]/20 hover:bg-[#2563EB]/35 text-[#FFFFFF] px-3 py-1.5 rounded text-xs font-mono uppercase tracking-wider min-h-[38px] inline-flex items-center transition-colors whitespace-nowrap"
           >
             Special Comparisons
+          </a>
+          <a
+            href="/auctions"
+            class="auction-btn-outline px-3 py-1.5 rounded text-xs font-mono uppercase tracking-wider font-bold min-h-[38px] inline-flex items-center transition-colors whitespace-nowrap"
+          >
+            Auction List
           </a>
           <a href="/about" class="text-[#E2E8F0] hover:text-[#FFFFFF] transition-colors">About</a>
           <a href="/contact" class="text-[#E2E8F0] hover:text-[#FFFFFF] transition-colors">Contact</a>
@@ -106,6 +112,12 @@ const trackEndpoint = trackingConfig.trackingEnabled
             class="px-3 py-2.5 rounded border border-[#60A5FA]/50 bg-[#2563EB]/20 hover:bg-[#2563EB]/35 text-[#FFFFFF] font-mono text-xs uppercase tracking-wider min-h-[44px] flex items-center"
           >
             Special Comparisons
+          </a>
+          <a
+            href="/auctions"
+            class="auction-btn-outline px-3 py-2.5 rounded font-mono text-xs uppercase tracking-wider font-bold min-h-[44px] flex items-center"
+          >
+            Auction List
           </a>
           <a href="/about" class="px-3 py-2.5 rounded text-[#FFFFFF] hover:bg-white/10 min-h-[44px] flex items-center">About</a>
           <a href="/contact" class="px-3 py-2.5 rounded text-[#FFFFFF] hover:bg-white/10 min-h-[44px] flex items-center">Contact</a>
@@ -153,6 +165,7 @@ const trackEndpoint = trackingConfig.trackingEnabled
             <ul class="space-y-2 text-sm">
               <li><a href="/directory" class="text-[#CBD5E1] hover:text-[#FFFFFF] underline underline-offset-4">All Car Guides</a></li>
               <li><a href="/comparisons" class="text-[#CBD5E1] hover:text-[#FFFFFF] underline underline-offset-4">Special Comparisons</a></li>
+              <li><a href="/auctions" class="auction-link underline underline-offset-4 font-semibold">Auction Vehicles List</a></li>
               <li><a href="/about" class="text-[#CBD5E1] hover:text-[#FFFFFF] underline underline-offset-4">About Know Your Car</a></li>
               <li><a href="/contact" class="text-[#CBD5E1] hover:text-[#FFFFFF] underline underline-offset-4">Contact &amp; Feedback</a></li>
             </ul>

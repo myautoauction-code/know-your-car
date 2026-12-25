@@ -40,7 +40,7 @@ export interface PpiCheckItem {
   redFlag: string;
 }
 
-export type PublicationType = "single-car" | "comparison";
+export type PublicationType = "single-car" | "comparison" | "auction-list";
 
 export interface CarGuide {
   make: string;
@@ -53,6 +53,8 @@ export interface CarGuide {
   publicationType?: PublicationType;
   comparisonTitle?: string;
   featuredCars?: string[];
+  auctionDate?: string;
+  auctionHouses?: string[];
   verdict: "BUY" | "INSPECT" | "AVOID";
   verdictSummary: string;
   targetMileageKm: string;
@@ -109,16 +111,34 @@ export function isComparisonGuide(guide: CarGuide): boolean {
   return guide.publicationType === "comparison";
 }
 
+export function isAuctionGuide(guide: CarGuide): boolean {
+  return guide.publicationType === "auction-list";
+}
+
 export function getSingleCarGuides(): CarGuide[] {
-  return getAllCarGuides().filter((g) => !isComparisonGuide(g));
+  return getAllCarGuides().filter((g) => !isComparisonGuide(g) && !isAuctionGuide(g));
 }
 
 export function getComparisonGuides(): CarGuide[] {
   return getAllCarGuides().filter((g) => isComparisonGuide(g));
 }
 
+export function getAuctionGuides(): CarGuide[] {
+  return getAllCarGuides()
+    .filter((g) => isAuctionGuide(g))
+    .sort((a, b) => {
+      const auctionDateDiff = (b.auctionDate || b.publishedAt || "").localeCompare(
+        a.auctionDate || a.publishedAt || ""
+      );
+      if (auctionDateDiff !== 0) return auctionDateDiff;
+      const pubDiff = (b.publishedAt || "").localeCompare(a.publishedAt || "");
+      if (pubDiff !== 0) return pubDiff;
+      return b.slug.localeCompare(a.slug);
+    });
+}
+
 export function getGuideDisplayTitle(guide: CarGuide): string {
-  if (isComparisonGuide(guide)) {
+  if (isComparisonGuide(guide) || isAuctionGuide(guide)) {
     return (guide.comparisonTitle || guide.model).trim();
   }
   return `${guide.make} ${guide.model}`.trim();

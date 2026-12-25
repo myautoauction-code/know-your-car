@@ -14,6 +14,9 @@
   --bg-top: #1a2642;
   --bg-mid: #0f172a;
   --bg-deep: #070b16;
+  --auction: #e85d04;
+  --auction-hover: #c2410c;
+  --auction-soft: #fb923c;
 }
 
 @layer base {
@@ -91,6 +94,49 @@
 
 .accent-border-left {
   border-left: 4px solid var(--accent);
+}
+
+.auction-btn {
+  background-color: var(--auction);
+  color: #ffffff;
+}
+
+.auction-btn:hover {
+  background-color: var(--auction-hover);
+}
+
+.auction-btn-outline {
+  border: 1px solid rgba(251, 146, 60, 0.72);
+  background-color: rgba(232, 93, 4, 0.24);
+  color: #ffffff;
+}
+
+.auction-btn-outline:hover {
+  background-color: rgba(232, 93, 4, 0.42);
+  border-color: var(--auction-soft);
+}
+
+.auction-badge {
+  background-color: var(--auction);
+  color: #ffffff;
+}
+
+.auction-kicker {
+  color: var(--auction-soft);
+}
+
+.auction-link {
+  color: var(--auction-soft);
+}
+
+.auction-link:hover {
+  color: #ffffff;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.auction-border-left {
+  border-left: 4px solid var(--auction);
 }
 
 .brochure-header {

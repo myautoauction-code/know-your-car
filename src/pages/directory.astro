@@ -24,13 +24,22 @@ const segments = Array.from(new Set(guides.map((g) => g.segment))).sort();
       <p class="text-sm sm:text-base text-[#CBD5E1] max-w-2xl mb-5">
         Instant typo-tolerant search across Make, Common Model, Chassis Code (e.g., W212, FD2), Production Year, and things to watch before buying.
       </p>
-      <a
-        href="/comparisons"
-        class="inline-flex items-center justify-center gap-2 border border-[#60A5FA]/60 bg-[#2563EB]/20 hover:bg-[#2563EB]/35 text-[#FFFFFF] px-4 py-2.5 rounded text-xs font-mono uppercase tracking-wider font-bold min-h-[44px] transition-colors"
-      >
-        <span>Special Comparisons &amp; Top-5 Roundups</span>
-        <span aria-hidden="true">&rarr;</span>
-      </a>
+      <div class="flex flex-wrap items-center gap-3">
+        <a
+          href="/comparisons"
+          class="inline-flex items-center justify-center gap-2 border border-[#60A5FA]/60 bg-[#2563EB]/20 hover:bg-[#2563EB]/35 text-[#FFFFFF] px-4 py-2.5 rounded text-xs font-mono uppercase tracking-wider font-bold min-h-[44px] transition-colors"
+        >
+          <span>Special Comparisons &amp; Top-5 Roundups</span>
+          <span aria-hidden="true">&rarr;</span>
+        </a>
+        <a
+          href="/auctions"
+          class="auction-btn inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded text-xs font-mono uppercase tracking-wider font-bold min-h-[44px] transition-colors"
+        >
+          <span>Auction Vehicles List</span>
+          <span aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
     </div>
   </section>
 
