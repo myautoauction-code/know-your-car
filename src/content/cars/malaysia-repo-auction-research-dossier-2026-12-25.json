@@ -1,0 +1,190 @@
+{
+  "publicationType": "auction-list",
+  "comparisonTitle": "Malaysia Repo Auction Research Dossier — 25 Dec 2026",
+  "featuredCars": [
+    "2023 Proton Saga 1.3L Premium S (AT)",
+    "2023 Perodua Bezza 1.3 Premium X (AT)",
+    "2025 Proton Saga 1.3L Standard (AT)",
+    "2023 Perodua Myvi 1.5 H (CVT)",
+    "2024 Perodua Bezza 1.3 AV (AT)",
+    "2023 Proton X50 1.5T Executive",
+    "2023 Perodua Aruz 1.5",
+    "2023 Ford Ranger 2.0L XLT Plus 4WD 10AT",
+    "2025 Isuzu D-Max 1.9",
+    "2024 Jaecoo J7 1.6T AWD",
+    "2023 Hyundai Staria 2.2L Plus (10-Seater)",
+    "2019 Mazda 6 FL 2.5L Skyactiv-G"
+  ],
+  "auctionDate": "2026-12-25",
+  "auctionHouses": [
+    "Ng Chan Mau",
+    "AmBank",
+    "Too Warehouse",
+    "e-Biddi",
+    "G-Mart"
+  ],
+  "make": "Malaysia Repo Auction",
+  "model": "Malaysia Repo Auction List — 25 Dec 2026",
+  "chassisCode": "AUCTION",
+  "year": "2019-2025",
+  "segment": "Repo Auction List",
+  "verdict": "INSPECT",
+  "verdictSummary": "Auction vehicles are sold as-is where-is with no test drives. Always inspect physically at the yard, verify ownership and Puspakom status, check unpaid summonses, and stick to a strict Max Walk-Away Bid.",
+  "targetMileageKm": "Not Specified",
+  "marketPriceRangeRm": "RM 9,646 - RM 85,750",
+  "tenYearCostRm": "Not Specified",
+  "summary": "Comprehensive weekly research dossier covering deduplicated repossessed vehicle lots across Malaysia with up to 54 percent savings versus retail market prices.",
+  "topFaults": [
+    "Engine number or chassis verification discrepancies",
+    "E-hailing wear and tear or structural damage",
+    "Flood marks under carpets and trim components",
+    "Outstanding JPJ and PDRM summonses",
+    "Missing smart keys or unverified service history"
+  ],
+  "tags": [
+    "repo-auction",
+    "malaysia-auctions",
+    "used-cars",
+    "ng-chan-mau",
+    "ambank"
+  ],
+  "variants": [
+    {
+      "name": "2023 Proton Saga 1.3L Premium S (AT)",
+      "engine": "1,332 cc S4PE DOHC VVT",
+      "transmission": "4-speed Aisin AT",
+      "years": "2023",
+      "recommendation": "RECOMMENDED",
+      "notes": "Reserve RM 9,647 (All-In RM 13,747), 53.8% below retail."
+    },
+    {
+      "name": "2023 Perodua Bezza 1.3 Premium X (AT)",
+      "engine": "1,329 cc 1NR-VE Dual VVT-i",
+      "transmission": "4-speed AT",
+      "years": "2023",
+      "recommendation": "RECOMMENDED",
+      "notes": "Reserve RM 15,303 (All-In RM 19,503), 45.5% below retail."
+    },
+    {
+      "name": "2025 Proton Saga 1.3L Standard (AT)",
+      "engine": "1,332 cc S4PE DOHC VVT",
+      "transmission": "4-speed Aisin AT",
+      "years": "2025",
+      "recommendation": "RECOMMENDED",
+      "notes": "Reserve RM 10,148 (All-In RM 13,998), 57.8% below retail."
+    },
+    {
+      "name": "2023 Perodua Myvi 1.5 H (CVT)",
+      "engine": "1,496 cc 2NR-VE Dual VVT-i",
+      "transmission": "D-CVT",
+      "years": "2023",
+      "recommendation": "RECOMMENDED",
+      "notes": "Reserve RM 24,280 (All-In RM 28,580), 36.4% below retail."
+    },
+    {
+      "name": "2024 Perodua Bezza 1.3 AV (AT)",
+      "engine": "1,329 cc 1NR-VE",
+      "transmission": "4-speed AT",
+      "years": "2024",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Reserve RM 26,078 (All-In RM 30,178), 18.9% below retail."
+    },
+    {
+      "name": "2023 Proton X50 1.5T Executive",
+      "engine": "1,477 cc JLH-3G15T",
+      "transmission": "7-speed wet DCT",
+      "years": "2023",
+      "recommendation": "RECOMMENDED",
+      "notes": "Reserve RM 34,470 (All-In RM 39,570), 35.1% below retail."
+    },
+    {
+      "name": "2023 Perodua Aruz 1.5",
+      "engine": "1,496 cc 2NR-VE",
+      "transmission": "4-speed AT",
+      "years": "2023",
+      "recommendation": "RECOMMENDED",
+      "notes": "Reserve RM 30,000 (All-In RM 35,000), 33.1% below retail."
+    },
+    {
+      "name": "2023 Ford Ranger 2.0L XLT Plus 4WD 10AT",
+      "engine": "1,996 cc EcoBlue single-turbo diesel",
+      "transmission": "10-speed AT",
+      "years": "2023",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Reserve RM 54,698 (All-In RM 62,698), 34.4% below retail."
+    },
+    {
+      "name": "2025 Isuzu D-Max 1.9",
+      "engine": "1,898 cc RZ4E-TC diesel",
+      "transmission": "Manual / Automatic",
+      "years": "2025",
+      "recommendation": "RECOMMENDED",
+      "notes": "Reserve RM 49,800 (All-In RM 56,600), 36.9% below retail."
+    },
+    {
+      "name": "2024 Jaecoo J7 1.6T AWD",
+      "engine": "1,598 cc SQRF4J16C turbo",
+      "transmission": "7-speed wet DCT",
+      "years": "2024",
+      "recommendation": "RECOMMENDED",
+      "notes": "Reserve RM 53,980 (All-In RM 59,230), 38.2% below retail."
+    },
+    {
+      "name": "2023 Hyundai Staria 2.2L Plus (10-Seater)",
+      "engine": "2,199 cc D4HB CRDi diesel",
+      "transmission": "8-speed AT",
+      "years": "2023",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Reserve RM 85,750 (All-In RM 94,650), 21.0% below retail."
+    },
+    {
+      "name": "2019 Mazda 6 FL 2.5L Skyactiv-G",
+      "engine": "2,488 cc PY-VPS Skyactiv-G NA",
+      "transmission": "6-speed AT",
+      "years": "2019",
+      "recommendation": "RECOMMENDED",
+      "notes": "Reserve RM 30,049 (All-In RM 36,649), 54.4% below retail."
+    }
+  ],
+  "diagnosticThresholds": [],
+  "ownerConsensus": {
+    "summary": "Repo auction vehicles require strict physical yard inspection and verification of legal documents before bidding.",
+    "strengths": [
+      "Significant cost savings compared to retail market pricing",
+      "Wide variety of vehicle segments and model years available",
+      "Many lots confirmed loan-eligible subject to bank approval"
+    ],
+    "weaknesses": [
+      "Vehicles sold strictly as-is where-is with no test drives permitted",
+      "Potential hidden repair costs, missing keys, or outstanding summonses",
+      "Tight bidding margins require strict adherence to max walk-away limits"
+    ],
+    "mechanicQuote": "Always verify engine and chassis numbers against ownership documents at the yard and stick firmly to your maximum budget."
+  },
+  "ownershipCosts": [],
+  "rivals": [],
+  "ppiChecklist": [
+    {
+      "area": "Documentation",
+      "item": "Engine and Chassis Numbers",
+      "redFlag": "Numbers do not match geran or inspection documentation"
+    },
+    {
+      "area": "Body & Interior",
+      "item": "Floor and Carpets",
+      "redFlag": "Flood marks, mud packing, or severe structural repair signs"
+    },
+    {
+      "area": "Legal & Compliance",
+      "item": "Summonses and Ownership status",
+      "redFlag": "Unpaid JPJ/PDRM summonses or unverified Puspakom status"
+    }
+  ],
+  "slug": "malaysia-repo-auction-research-dossier-2026-12-25",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases/download/guides-archive/malaysia-repo-auction-research-dossier-2026-12-25.pdf",
+  "driveFileId": "1wylycrKKQ1EYr-vwKv3BfqxNAkMpRcaz",
+  "safeFilename": "malaysia-repo-auction-research-dossier-2026-12-25.pdf",
+  "pdfFileSizeBytes": 100816,
+  "publishedAt": "2026-12-25",
+  "sampleGuide": false
+}
