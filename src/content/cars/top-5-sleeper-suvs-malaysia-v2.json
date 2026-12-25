@@ -232,5 +232,14 @@
   "safeFilename": "top-5-sleeper-suvs-malaysia-v2.pdf",
   "pdfFileSizeBytes": 15220962,
   "publishedAt": "2026-12-23",
-  "sampleGuide": false
+  "sampleGuide": false,
+  "publicationType": "comparison",
+  "comparisonTitle": "Top 5 Sleeper Performance SUVs in Malaysia",
+  "featuredCars": [
+    "Subaru Forester 2.0XT",
+    "Mazda CX-5 2.5G Turbo AWD",
+    "VW Tiguan Allspace R-Line",
+    "Volvo XC60 T8 Recharge",
+    "BMW X3 M40i"
+  ]
 }

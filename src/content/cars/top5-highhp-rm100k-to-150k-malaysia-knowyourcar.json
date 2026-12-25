@@ -186,5 +186,14 @@
   "safeFilename": "top5-highhp-rm100k-to-150k-malaysia-knowyourcar.pdf",
   "pdfFileSizeBytes": 7626830,
   "publishedAt": "2026-12-20",
-  "sampleGuide": false
+  "sampleGuide": false,
+  "publicationType": "comparison",
+  "comparisonTitle": "Top 5 High-HP Enthusiast Cars (RM 100k–150k)",
+  "featuredCars": [
+    "Mercedes-AMG C43 4MATIC Sedan",
+    "Ford Mustang 2.3 EcoBoost Fastback",
+    "Volkswagen Golf R",
+    "Porsche Cayman",
+    "Subaru BRZ 2.4"
+  ]
 }

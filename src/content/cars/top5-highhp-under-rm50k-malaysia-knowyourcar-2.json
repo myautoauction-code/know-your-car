@@ -159,5 +159,14 @@
   "safeFilename": "top5-highhp-under-rm50k-malaysia-knowyourcar-2.pdf",
   "pdfFileSizeBytes": 2101268,
   "publishedAt": "2026-12-20",
-  "sampleGuide": false
+  "sampleGuide": false,
+  "publicationType": "comparison",
+  "comparisonTitle": "Top 5 High-Horsepower Cars Under RM 50,000 (Edition 2)",
+  "featuredCars": [
+    "Volvo S60 T6 Drive-E",
+    "BMW 328i F30",
+    "Lexus GS300 GRS190",
+    "Subaru Forester 2.0XT SJ",
+    "VW Golf GTI Mk6"
+  ]
 }

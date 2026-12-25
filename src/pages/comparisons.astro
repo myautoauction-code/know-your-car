@@ -1,0 +1,137 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { getComparisonGuides, getGuideDisplayTitle } from "../lib/cars";
+
+const guides = getComparisonGuides();
+---
+
+<BaseLayout
+  title="Special Comparisons"
+  description="Full multi-car comparison PDFs, Top-5 roundups, and head-to-head enthusiast shootouts for Malaysia — kept separate from single-car buyer guides."
+  canonicalPath="/comparisons"
+>
+  <section class="brochure-hero">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-14">
+      <div class="flex flex-wrap items-center gap-2 mb-4 text-xs font-mono text-[#CBD5E1]">
+        <a href="/" class="accent-link">Home</a>
+        <span aria-hidden="true">/</span>
+        <span class="text-[#FFFFFF]">Special Comparisons</span>
+      </div>
+      <p class="font-mono text-xs uppercase tracking-widest accent-kicker font-semibold mb-2">
+        Special Publications &bull; Multi-Car Comparisons
+      </p>
+      <h1 class="text-3xl sm:text-5xl font-black tracking-tight text-[#FFFFFF] mb-3">
+        Special Comparisons &amp; Roundups
+      </h1>
+      <p class="text-sm sm:text-base text-[#E2E8F0] max-w-2xl leading-relaxed">
+        Full head-to-head shootouts, Top-5 lists, and multi-car budget guides kept in their own dedicated shelf — separate from the general single-car search directory.
+      </p>
+    </div>
+  </section>
+
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-12" aria-labelledby="comparisons-list-heading">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 border-b border-white/12 pb-4 mb-7">
+      <div>
+        <p class="font-mono text-xs uppercase tracking-widest accent-kicker font-semibold mb-1">
+          Curated Multi-Car Publications
+        </p>
+        <h2 id="comparisons-list-heading" class="text-2xl sm:text-3xl font-black tracking-tight text-[#FFFFFF]">
+          All Comparison PDFs ({guides.length})
+        </h2>
+      </div>
+      <a href="/directory" class="accent-link text-sm font-bold min-h-[36px] inline-flex items-center">
+        Looking for a Single Car? Browse All Guides &rarr;
+      </a>
+    </div>
+
+    {guides.length === 0 ? (
+      <div class="brochure-card rounded-lg p-8 text-center">
+        <p class="text-2xl font-extrabold text-[#FFFFFF] mb-1">No Special Comparisons Yet</p>
+        <p class="text-sm text-[#CBD5E1]">
+          Multi-car comparison PDFs uploaded to Know Your Car will appear here automatically.
+        </p>
+      </div>
+    ) : (
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+        {guides.map((guide) => {
+          const title = getGuideDisplayTitle(guide);
+          const featured = guide.featuredCars || [];
+          return (
+            <article class="brochure-card brochure-card-hover accent-border-left rounded-lg flex flex-col justify-between overflow-hidden">
+              <div class="p-5 sm:p-6">
+                <div class="flex items-center justify-between gap-2 mb-3.5">
+                  <span class="accent-badge font-mono text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded">
+                    Special Comparison
+                  </span>
+                  <span class="font-mono text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 bg-white/10 text-[#F8FAFC] border border-white/15 rounded tabular-nums">
+                    {guide.year}
+                  </span>
+                </div>
+
+                <h3 class="text-xl sm:text-2xl font-extrabold tracking-tight text-[#FFFFFF] leading-snug mb-2">
+                  <a
+                    href={`/cars/${guide.slug}`}
+                    class="hover:underline underline-offset-4"
+                    data-track-event="car_click"
+                    data-track-slug={guide.slug}
+                    data-track-car={title}
+                    data-track-make={guide.make}
+                    data-track-model={title}
+                    data-track-chassis={guide.chassisCode}
+                  >
+                    {title}
+                  </a>
+                </h3>
+
+                <p class="text-sm text-[#E2E8F0] leading-relaxed mb-4">
+                  {guide.summary}
+                </p>
+
+                {featured.length > 0 && (
+                  <div class="border-t border-white/12 pt-3.5">
+                    <p class="text-[11px] font-mono uppercase tracking-wider accent-kicker mb-2">
+                      Cars Compared
+                    </p>
+                    <div class="flex flex-wrap gap-1.5">
+                      {featured.slice(0, 6).map((carName) => (
+                        <span class="font-mono text-[11px] px-2 py-1 bg-white/10 text-[#F8FAFC] border border-white/15 rounded">
+                          {carName}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                )}
+              </div>
+
+              <div class="px-5 sm:px-6 py-4 bg-black/25 border-t border-white/12 flex items-center justify-between gap-3">
+                <div>
+                  <span class="block text-[10px] font-mono uppercase tracking-wider text-[#CBD5E1]">
+                    Market Range
+                  </span>
+                  <span class="font-mono tabular-nums text-sm font-bold text-[#FFFFFF]">
+                    {guide.marketPriceRangeRm}
+                  </span>
+                </div>
+                <a
+                  href={`/cars/${guide.slug}`}
+                  class="accent-link inline-flex items-center gap-1.5 text-sm font-bold min-h-[40px] shrink-0"
+                  data-track-event="car_click"
+                  data-track-slug={guide.slug}
+                  data-track-car={title}
+                  data-track-make={guide.make}
+                  data-track-model={title}
+                  data-track-chassis={guide.chassisCode}
+                >
+                  <span>Read Comparison</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                    <path d="M5 12h14M13 5l7 7-7 7" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+          );
+        })}
+      </div>
+    )}
+  </section>
+</BaseLayout>

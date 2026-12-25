@@ -94,6 +94,23 @@ function sanitizeOptionalSlides(rawSlides) {
 const carGuideJsonSchema = {
   type: "object",
   properties: {
+    publicationType: {
+      type: "string",
+      enum: ["single-car", "comparison"],
+      description:
+        "Classify as 'comparison' if the PDF is a multi-car roundup, Top 5 / Top 10 / Best Cars list, or head-to-head shootout comparing 2 or more distinct models as its primary subject. Classify as 'single-car' if it focuses on one specific car model/chassis (even if it includes a short rivals section or covers multiple trims of the same model).",
+    },
+    comparisonTitle: {
+      type: "string",
+      description:
+        "For 'comparison' PDFs only: a clean editorial title (e.g. 'Top 5 High-HP Cars Under RM 50,000'). Leave empty string for 'single-car' guides.",
+    },
+    featuredCars: {
+      type: "array",
+      items: { type: "string" },
+      description:
+        "For 'comparison' PDFs only: list of the distinct car models compared in the PDF. Empty array for 'single-car' guides.",
+    },
     make: { type: "string", description: "Manufacturer name, e.g. Mercedes-Benz" },
     model: { type: "string", description: "Common model name, e.g. E250 CGI" },
     chassisCode: {
@@ -225,6 +242,7 @@ const carGuideJsonSchema = {
     },
   },
   required: [
+    "publicationType",
     "make",
     "model",
     "chassisCode",
@@ -313,6 +331,11 @@ async function main() {
       "3. Ensure 'make', 'model', 'chassisCode', and 'year' are clearly populated (use filename hints if needed and consistent with the PDF).",
       "4. Only populate 'tiktokUrl' if an explicit https://www.tiktok.com/... URL appears in the PDF; otherwise leave it empty.",
       "5. Never include HTML tags or <script> tags in any field.",
+      "6. Read the actual PDF content (not just the filename) to classify 'publicationType' as 'comparison' or 'single-car':",
+      "   - Use 'comparison' if the PDF is a full multi-car roundup, Top 5 / Top 10 / Best Cars list, or head-to-head shootout comparing 2 or more distinct models as its primary subject.",
+      "   - Use 'single-car' if the PDF focuses on one specific car model/chassis (even if it includes a short rivals section or covers multiple trims/generations of the same model).",
+      "7. If 'publicationType' is 'comparison': do NOT force the PDF into a single car's make/model (never pick just the #1 ranked car). Set 'make' to 'Multi-Car', set both 'comparisonTitle' and 'model' to the clean comparison headline, list every distinct car compared in 'featuredCars', and summarize each contender in 'variants'.",
+      "8. If 'publicationType' is 'single-car': leave 'comparisonTitle' as an empty string and 'featuredCars' as an empty array.",
     ].join("\n");
 
     console.log(`Extracting structured guide using model: ${model}`);
@@ -342,8 +365,11 @@ async function main() {
     }
 
     const parsed = stripScriptTags(JSON.parse(rawText));
+    const publicationType =
+      parsed.publicationType === "comparison" ? "comparison" : "single-car";
     const finalGuide = {
       ...parsed,
+      publicationType,
       slug,
       pdfUrl: pdfPublicUrl,
       driveFileId,
@@ -352,6 +378,51 @@ async function main() {
       publishedAt: new Date().toISOString().slice(0, 10),
       sampleGuide: false,
     };
+
+    if (publicationType === "comparison") {
+      const cleanTitle =
+        typeof parsed.comparisonTitle === "string" && parsed.comparisonTitle.trim()
+          ? parsed.comparisonTitle.trim()
+          : String(parsed.model || "").trim();
+      finalGuide.comparisonTitle = cleanTitle;
+
+      const cleanedFeatured = Array.isArray(parsed.featuredCars)
+        ? Array.from(
+            new Set(
+              parsed.featuredCars
+                .filter((item) => typeof item === "string")
+                .map((item) => item.trim())
+                .filter(Boolean)
+            )
+          )
+        : [];
+
+      if (cleanedFeatured.length > 0) {
+        finalGuide.featuredCars = cleanedFeatured;
+      } else if (Array.isArray(parsed.variants)) {
+        const fromVariants = Array.from(
+          new Set(
+            parsed.variants
+              .map((v) => (v && typeof v.name === "string" ? v.name.trim() : ""))
+              .filter(Boolean)
+          )
+        );
+        if (fromVariants.length > 0) {
+          finalGuide.featuredCars = fromVariants;
+        } else {
+          delete finalGuide.featuredCars;
+        }
+      } else {
+        delete finalGuide.featuredCars;
+      }
+    } else {
+      if (typeof finalGuide.comparisonTitle !== "string" || !finalGuide.comparisonTitle.trim()) {
+        delete finalGuide.comparisonTitle;
+      }
+      if (!Array.isArray(finalGuide.featuredCars) || finalGuide.featuredCars.length === 0) {
+        delete finalGuide.featuredCars;
+      }
+    }
 
     const safeTikTokUrl = sanitizeOptionalTikTokUrl(parsed.tiktokUrl);
     if (safeTikTokUrl) {

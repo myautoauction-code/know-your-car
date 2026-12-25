@@ -1,8 +1,8 @@
 import type { APIRoute } from "astro";
-import { getAllCarGuides } from "../lib/cars";
+import { getSingleCarGuides } from "../lib/cars";
 
 export const GET: APIRoute = () => {
-  const guides = getAllCarGuides().map((g) => ({
+  const guides = getSingleCarGuides().map((g) => ({
     slug: g.slug,
     make: g.make,
     model: g.model,

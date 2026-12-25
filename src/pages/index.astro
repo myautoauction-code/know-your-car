@@ -2,9 +2,10 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import AdSlot from "../components/AdSlot.astro";
 import CarCard from "../components/CarCard.astro";
-import { getAllCarGuides } from "../lib/cars";
+import { getSingleCarGuides, getComparisonGuides } from "../lib/cars";
 
-const guides = getAllCarGuides();
+const guides = getSingleCarGuides();
+const comparisonGuides = getComparisonGuides();
 const latestGuides = guides.slice(0, 6);
 const quickChips = ["BMW", "Mercedes-Benz", "W212", "Toyota 86", "Mazda 3", "Proton"];
 ---
@@ -54,6 +55,16 @@ const quickChips = ["BMW", "Mercedes-Benz", "W212", "Toyota 86", "Mazda 3", "Pro
               {chip}
             </a>
           ))}
+        </div>
+
+        <div class="mt-5">
+          <a
+            href="/comparisons"
+            class="inline-flex items-center justify-center gap-2 border border-[#60A5FA]/60 bg-[#2563EB]/20 hover:bg-[#2563EB]/35 text-[#FFFFFF] px-4 py-2.5 rounded text-xs font-mono uppercase tracking-wider font-bold min-h-[44px] transition-colors"
+          >
+            <span>Special Comparisons ({comparisonGuides.length})</span>
+            <span aria-hidden="true">&rarr;</span>
+          </a>
         </div>
       </div>
     </div>

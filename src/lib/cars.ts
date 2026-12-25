@@ -40,6 +40,8 @@ export interface PpiCheckItem {
   redFlag: string;
 }
 
+export type PublicationType = "single-car" | "comparison";
+
 export interface CarGuide {
   make: string;
   model: string;
@@ -48,6 +50,9 @@ export interface CarGuide {
   slug: string;
   pdfUrl: string;
   segment: string;
+  publicationType?: PublicationType;
+  comparisonTitle?: string;
+  featuredCars?: string[];
   verdict: "BUY" | "INSPECT" | "AVOID";
   verdictSummary: string;
   targetMileageKm: string;
@@ -98,6 +103,25 @@ export function getAllCarGuides(): CarGuide[] {
     if (dateDiff !== 0) return dateDiff;
     return `${a.make} ${a.model}`.localeCompare(`${b.make} ${b.model}`);
   });
+}
+
+export function isComparisonGuide(guide: CarGuide): boolean {
+  return guide.publicationType === "comparison";
+}
+
+export function getSingleCarGuides(): CarGuide[] {
+  return getAllCarGuides().filter((g) => !isComparisonGuide(g));
+}
+
+export function getComparisonGuides(): CarGuide[] {
+  return getAllCarGuides().filter((g) => isComparisonGuide(g));
+}
+
+export function getGuideDisplayTitle(guide: CarGuide): string {
+  if (isComparisonGuide(guide)) {
+    return (guide.comparisonTitle || guide.model).trim();
+  }
+  return `${guide.make} ${guide.model}`.trim();
 }
 
 export function formatBytes(bytes?: number): string {

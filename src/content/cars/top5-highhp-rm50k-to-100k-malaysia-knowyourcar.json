@@ -213,5 +213,14 @@
   "safeFilename": "top5-highhp-rm50k-to-100k-malaysia-knowyourcar.pdf",
   "pdfFileSizeBytes": 2558477,
   "publishedAt": "2026-12-20",
-  "sampleGuide": false
+  "sampleGuide": false,
+  "publicationType": "comparison",
+  "comparisonTitle": "Top 5 Cars for Car Guys (RM 50k–100k)",
+  "featuredCars": [
+    "Mercedes-AMG A45",
+    "Audi S5 3.0 TFSI",
+    "Nissan Fairlady 350Z",
+    "Renault Megane RS 265 Cup",
+    "BMW 330i M Sport"
+  ]
 }

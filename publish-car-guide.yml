@@ -343,6 +343,16 @@ jobs:
                 }
               }
             }
+            if (data.publicationType !== undefined && data.publicationType !== "single-car" && data.publicationType !== "comparison") {
+              console.error(`Rejected publicationType in ${filePath}: must be "single-car" or "comparison".`);
+              process.exit(1);
+            }
+            if (data.featuredCars !== undefined && data.featuredCars !== null) {
+              if (!Array.isArray(data.featuredCars) || data.featuredCars.some((c) => typeof c !== "string" || c.trim() === "")) {
+                console.error(`Rejected featuredCars in ${filePath}: must be an array of non-empty strings.`);
+                process.exit(1);
+              }
+            }
             console.log(`Validated ${filePath} successfully.`);
           '
 
