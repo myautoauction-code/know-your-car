@@ -1,0 +1,190 @@
+{
+  "publicationType": "comparison",
+  "comparisonTitle": "Volvo XC90 (SPA) T5 vs B5 vs T8 Ownership Efficiency Comparison",
+  "featuredCars": [
+    "Volvo XC90 T5 Momentum",
+    "Volvo XC90 B5 MHEV",
+    "Volvo XC90 T8 Recharge / Ultra"
+  ],
+  "make": "Multi-Car",
+  "model": "Volvo XC90 (SPA) T5 vs B5 vs T8",
+  "chassisCode": "SPA",
+  "year": "2016-2026",
+  "segment": "Luxury 7-Seat SUV",
+  "verdict": "INSPECT",
+  "verdictSummary": "All three variants share the same boron-steel safety cell and low road tax, but auxiliary hardware complexity varies radically. Choose based on home charging access, active warranty status, and your tolerance for out-of-warranty hybrid or air suspension risk.",
+  "targetMileageKm": "150,000 km+",
+  "marketPriceRangeRm": "RM 110,000 - RM 350,000",
+  "tenYearCostRm": "RM 2,376 - RM 4,159 annual energy plus maintenance",
+  "summary": "Comprehensive 3-way head-to-head comparison of the second-generation SPA Volvo XC90 T5, B5, and T8 powertrains for Malaysian buyers, weighting maintenance costs, uptime predictability, 7-seat practicality, and safety.",
+  "topFaults": [
+    "Timing belt and auxiliary belt tensioner wear on T5",
+    "Four-C air suspension rubber bladders and compressor sagging on B5 and T8",
+    "ERAD rear motor clutch/spline failure on early 2016-2021 T8 units",
+    "High-voltage electric AC compressor failure on early T8 units",
+    "PCV oil trap blockage and hydraulic engine mount degradation"
+  ],
+  "tags": [
+    "B4204T23",
+    "B420T2",
+    "B4204T56",
+    "Plug-in Hybrid",
+    "Mild Hybrid",
+    "AWD",
+    "SPA Platform",
+    "Malaysia"
+  ],
+  "variants": [
+    {
+      "name": "XC90 T5 Momentum",
+      "engine": "1,969 cc B4204T23 Turbo I4",
+      "transmission": "8-Sp Aisin TG-81SC",
+      "years": "2018-2020",
+      "recommendation": "RECOMMENDED",
+      "notes": "Analogue cash-smart pick. Features steel front coils and transverse composite leaf spring with no air suspension or hybrid complexity."
+    },
+    {
+      "name": "XC90 B5 MHEV",
+      "engine": "1,969 cc B420T2 + 48V ISG",
+      "transmission": "8-Sp Geartronic",
+      "years": "2022-2026",
+      "recommendation": "RECOMMENDED",
+      "notes": "Doctor's #1 overall choice. Features 4-corner air suspension, Nappa leather, and Google built-in backed by 5-year unlimited-mileage warranty."
+    },
+    {
+      "name": "XC90 T8 Recharge / Ultra",
+      "engine": "1,969 cc B4204T56 Turbo + ERAD 3",
+      "transmission": "8-Sp Geartronic",
+      "years": "2022.5-2026",
+      "recommendation": "RECOMMENDED",
+      "notes": "Home-charger efficiency king with 462 PS combined output, 77 km EV range, and supercharger deleted on post-2022.5 models."
+    }
+  ],
+  "diagnosticThresholds": [
+    {
+      "mileageKm": "120,000 km",
+      "system": "Engine / Timing",
+      "fault": "Rubber timing belt and auxiliary belt tensioner wear",
+      "obdCodes": "Visual inspection / Service record check",
+      "symptoms": "Cracked belt, aging tensioner pulley noise",
+      "repairCostRm": "RM 2,200 - RM 2,500+",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "100,000 km+",
+      "system": "Suspension / Engine Mounts",
+      "fault": "Hydraulic engine mount collapse",
+      "obdCodes": "Visual check",
+      "symptoms": "Vibration transmitted to steering wheel at idle",
+      "repairCostRm": "RFQ-ONLY",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "Year 5-7",
+      "system": "Four-C Air Suspension",
+      "fault": "Air bladder degradation and compressor wear",
+      "obdCodes": "VIDA compressor runtime / leak fault codes",
+      "symptoms": "Overnight rear corner sagging, over-running compressor",
+      "repairCostRm": "RM 2,500 - RM 5,000+ per corner",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "Post-100,000 km (Early T8)",
+      "system": "Rear Electric Axle Drive (ERAD)",
+      "fault": "Gen 1/2 ERAD bearing and spline wear",
+      "obdCodes": "ERAD fault history, torque codes, HV cell SoH %",
+      "symptoms": "Rear-axle whine, clunking, hesitation, Hybrid System Failure warning",
+      "repairCostRm": "RFQ-ONLY",
+      "severity": "HIGH"
+    }
+  ],
+  "ownerConsensus": {
+    "summary": "Owners appreciate the unmatched safety, spacious 7-seat family practicality, and low road tax across all SPA models, though maintenance costs require careful budgeting depending on powertrain complexity.",
+    "strengths": [
+      "World-benchmark Euro NCAP 5-star boron safety cell",
+      "Identical low RM 427.60/year JPJ road tax for all three variants",
+      "Comfortable and supportive orthopaedic seating",
+      "Exceptional fuel efficiency and smooth electric torque on T8 when charged at home"
+    ],
+    "weaknesses": [
+      "High out-of-warranty repair exposure on early T8 ERAD and HV systems",
+      "Air suspension prone to rubber aging and overnight sagging in tropical climate",
+      "Complex electronics require specialist VIDA diagnostics"
+    ],
+    "mechanicQuote": "Match the powertrain to your charging reality and warranty coverage. Buy a B5 under warranty or a T5 for simplicity, and only touch a T8 if you can charge at home and verify active HV warranty."
+  },
+  "ownershipCosts": [
+    {
+      "category": "Road Tax",
+      "annualRm": "RM 427.60",
+      "tenYearRm": "RM 4,276",
+      "notes": "Non-saloon SUV formula for all variants (1,969 cc)"
+    },
+    {
+      "category": "Minor Routine Service (20k km)",
+      "annualRm": "RM 1,300 - RM 1,700",
+      "tenYearRm": "Variable",
+      "notes": "Authorised SC reference pricing for oil, filters, and safety check"
+    },
+    {
+      "category": "Major 80k Service",
+      "annualRm": "RM 2,200 - RM 2,500+",
+      "tenYearRm": "Variable",
+      "notes": "Includes spark plugs, multi-filters, and brake fluid"
+    }
+  ],
+  "rivals": [
+    {
+      "name": "BMW X5 xDrive45e / 40i (G05)",
+      "years": "2022-2026",
+      "priceRangeRm": "Market dependent",
+      "comparison": "Demands higher RM 1,637/year 3.0L tax compared to Volvo's RM 427.60/year."
+    },
+    {
+      "name": "Mercedes-Benz GLE 450 (W167)",
+      "years": "2022-2026",
+      "priceRangeRm": "Market dependent",
+      "comparison": "Direct European luxury rival carrying higher annual 3.0L engine road tax."
+    },
+    {
+      "name": "Mazda CX-8 2.5T AWD (New)",
+      "years": "Current",
+      "priceRangeRm": "RM 195,000 - RM 215,000",
+      "comparison": "Brand-new alternative with 5-year free service, but lacks Volvo's boron prestige and crash safety halo."
+    }
+  ],
+  "ppiChecklist": [
+    {
+      "area": "Documentation",
+      "item": "VOC & Engine Code Verification",
+      "redFlag": "Discrepancies in 1,969 cc displacement or mismatched engine codes on the original JPJ grant."
+    },
+    {
+      "area": "Diagnostics",
+      "item": "Full VIDA / DiCE Module Scan",
+      "redFlag": "Stored ECU, TCU, CEM, 48V ISG, HV battery cell SoH %, or air-suspension fault codes."
+    },
+    {
+      "area": "Suspension",
+      "item": "Four-C Air Suspension Test",
+      "redFlag": "Overnight rear corner sagging, compressor over-running, or failure to cycle height modes."
+    },
+    {
+      "area": "Powertrain",
+      "item": "T8 ERAD & Pure EV Launch",
+      "redFlag": "Rear whining, clunking, hesitation, or Hybrid System Failure warnings on EV takeoff."
+    },
+    {
+      "area": "Climate Control",
+      "item": "Midday KL AC Compressor Test",
+      "redFlag": "Weak cooling or failure of the electric HV compressor on T8 units."
+    }
+  ],
+  "slug": "2026-12-26-volvo-xc90-t5-vs-b5-vs-t8-bumpertobumper-issue01",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases/download/guides-archive/2026-12-26-volvo-xc90-t5-vs-b5-vs-t8-bumpertobumper-issue01.pdf",
+  "driveFileId": "1S0sxC-sKhMvB2H5YdKpe6jOKIXaRWgmm",
+  "safeFilename": "2026-12-26-volvo-xc90-t5-vs-b5-vs-t8-bumpertobumper-issue01.pdf",
+  "pdfFileSizeBytes": 10321995,
+  "publishedAt": "2026-12-26",
+  "sampleGuide": false
+}
