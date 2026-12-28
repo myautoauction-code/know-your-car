@@ -1,0 +1,223 @@
+{
+  "publicationType": "single-car",
+  "make": "BMW",
+  "model": "840i Gran Coupé",
+  "chassisCode": "G16",
+  "year": "2020-2026",
+  "segment": "Euro Executive Grand Tourer",
+  "verdict": "BUY",
+  "verdictSummary": "At 75,000 km and RM 240,000 to RM 369,000, the BMW 840i Gran Coupé offers a rock-solid B58 inline-six, four-adult luxury, and a sensible RM 2,125 annual road tax. Inspect cooling plastics and clear recall campaigns before purchase.",
+  "targetMileageKm": "75,000 km",
+  "marketPriceRangeRm": "RM 240,000 - RM 369,000",
+  "tenYearCostRm": "RM 21,250",
+  "summary": "The G16 840i Gran Coupé pairs flagship presence with the bulletproof B58 engine, delivering massive depreciation savings over its launch price. It is an exceptional grand tourer for buyers who budget for preventative cooling and fluid maintenance.",
+  "topFaults": [
+    "Composite oil filter housing and flange cracking",
+    "Water pump and expansion tank cap seepage",
+    "Integrated PCV diaphragm wear",
+    "ZF 8HP51 transmission fluid and pan service requirement at 80k-100k km",
+    "Integral Active Steering and arm bushing wear"
+  ],
+  "tags": [
+    "B58B30M1",
+    "inline-6",
+    "RWD",
+    "ZF 8HP51",
+    "luxury",
+    "grand-tourer"
+  ],
+  "variants": [
+    {
+      "name": "2020-2021 MY CBU",
+      "engine": "2,998 cc B58B30M1 Turbo Inline-6",
+      "transmission": "ZF 8HP51 8-Speed Steptronic Sport",
+      "years": "2020-2021",
+      "recommendation": "RECOMMENDED",
+      "notes": "Purest steering feel and documented BMW Malaysia history, subject to year-7 betterment co-pay."
+    },
+    {
+      "name": "Japan Recon Core",
+      "engine": "2,998 cc B58B30M1 Turbo Inline-6",
+      "transmission": "ZF 8HP51 8-Speed Steptronic Sport",
+      "years": "2021-2023",
+      "recommendation": "RECOMMENDED",
+      "notes": "Clean dry undersides and low mileage with rich factory options; verify original auction sheet."
+    },
+    {
+      "name": "UK Recon High Spec",
+      "engine": "2,998 cc B58B30M1 Turbo Inline-6",
+      "transmission": "ZF 8HP51 8-Speed Steptronic Sport",
+      "years": "2020-2023",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Generous option lists but requires close inspection of rear subframe and brake shields for UK winter salt corrosion."
+    },
+    {
+      "name": "2022-2023 LCI Recon",
+      "engine": "2,998 cc B58B30M1 Turbo Inline-6",
+      "transmission": "ZF 8HP51 8-Speed Steptronic Sport",
+      "years": "2022+",
+      "recommendation": "RECOMMENDED",
+      "notes": "Features 31.2 cm display, Iconic Glow grille, and newer rubber under 5 years old avoiding betterment."
+    }
+  ],
+  "diagnosticThresholds": [
+    {
+      "mileageKm": "75,000 km",
+      "system": "Cooling",
+      "fault": "Composite oil filter housing & flanges",
+      "obdCodes": "N/A",
+      "symptoms": "Pink or white dried residue behind intake side; header-tank drop under pressure test",
+      "repairCostRm": "RFQ-ONLY",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "75,000 km",
+      "system": "Heat Mgmt.",
+      "fault": "Water pump & expansion tank cap",
+      "obdCodes": "N/A",
+      "symptoms": "Quick-disconnect seepage; low-coolant chime after dead-cold overnight soak",
+      "repairCostRm": "RFQ-ONLY",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "75,000 km",
+      "system": "PCV / Cover",
+      "fault": "Integrated PCV diaphragm",
+      "obdCodes": "N/A",
+      "symptoms": "Whistling idle, rough cold start, faint burnt-oil whiff or blue tailpipe puff",
+      "repairCostRm": "RFQ-ONLY",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "80,000 km",
+      "system": "Transmission",
+      "fault": "ZF 8HP51 pan, filter & fluid",
+      "obdCodes": "N/A",
+      "symptoms": "Lifespan interval for fluid refresh despite lifetime labelling",
+      "repairCostRm": "RFQ-ONLY",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "75,000 km",
+      "system": "Chassis",
+      "fault": "Integral Active Steering & bushings",
+      "obdCodes": "N/A",
+      "symptoms": "Low-speed knock, uneven inner tyre wear, rear-steering warning in cluster",
+      "repairCostRm": "RFQ-ONLY",
+      "severity": "MEDIUM"
+    }
+  ],
+  "ownerConsensus": {
+    "summary": "Owners praise the G16 840i for its striking design, effortless B58 power delivery, and relatively low maintenance costs compared to V8 models.",
+    "strengths": [
+      "Smooth and powerful B58 engine",
+      "Stunning exterior presence and interior luxury",
+      "Low annual road tax relative to engine displacement class"
+    ],
+    "weaknesses": [
+      "Aging composite cooling plastics",
+      "High replacement cost for Laserlight headlamps",
+      "Strict maintenance requirements on tyres and fluids"
+    ],
+    "mechanicQuote": "Approach 75,000 km calmly, targeting plastics, seals, and fluids first."
+  },
+  "ownershipCosts": [
+    {
+      "category": "JPJ Road Tax",
+      "annualRm": "2,125.00",
+      "tenYearRm": "21,250.00",
+      "notes": "Private saloon rate for 2,998 cc engine"
+    },
+    {
+      "category": "Fuel (RON97)",
+      "annualRm": "4,440.00",
+      "tenYearRm": "44,400.00",
+      "notes": "Based on 12,000 km/year at 10.0 L/100 km"
+    }
+  ],
+  "rivals": [
+    {
+      "name": "Porsche Panamera 2.9 (971)",
+      "years": "2020-2022",
+      "priceRangeRm": "RM 334k - RM 455k",
+      "comparison": "Asks roughly RM 100,000 more than a clean 2021 840i Recon with similar performance."
+    },
+    {
+      "name": "Mercedes-AMG GT 43 (X290)",
+      "years": "2020-2022",
+      "priceRangeRm": "RM 269k - RM 433k",
+      "comparison": "Direct German competitor with comparable pricing and luxury footprint."
+    },
+    {
+      "name": "Audi A7 3.0 TFSI (C8)",
+      "years": "2018-2020",
+      "priceRangeRm": "RM 194k - RM 200k",
+      "comparison": "Undercuts the G16 in price but trails in rear-wheel steering and specialist B58 support."
+    },
+    {
+      "name": "Mercedes-Benz CLS 450 (C257)",
+      "years": "2018",
+      "priceRangeRm": "RM 168k - RM 185k",
+      "comparison": "Lower entry price point with a trade-off in model years and dynamic features."
+    }
+  ],
+  "ppiChecklist": [
+    {
+      "area": "Provenance",
+      "item": "VIN, VOC, AP & Auction Sheet Audit",
+      "redFlag": "Mismatched chassis stamps or missing Kastam documents"
+    },
+    {
+      "area": "Recalls",
+      "item": "Official BMW Safety Campaign Clearance",
+      "redFlag": "Open starter motor or driveshaft recalls"
+    },
+    {
+      "area": "Cooling",
+      "item": "B58TU Oil Filter Housing & Pressure Test",
+      "redFlag": "Dried coolant residue or pressure drop"
+    },
+    {
+      "area": "Engine",
+      "item": "Cold-Start PCV, Smoke & Injector Check",
+      "redFlag": "Whistling idle, blue oil-smoke puffs, or rough misfires"
+    },
+    {
+      "area": "Gearbox",
+      "item": "ZF 8HP51 Cold Shift & Service Log",
+      "redFlag": "Rough engagement or undocumented fluid history"
+    },
+    {
+      "area": "Chassis",
+      "item": "Integral Active Steering & Hoist Check",
+      "redFlag": "Low-speed knocks or leaking dampers"
+    },
+    {
+      "area": "Underbody",
+      "item": "Flood, Accident & UK Salt Inspection",
+      "redFlag": "Silt lines or winter salt corrosion"
+    },
+    {
+      "area": "Tyres",
+      "item": "Star-Marked R20 Tyres & Rim Straightness",
+      "redFlag": "Mismatched tread depth or cracked inner barrels"
+    },
+    {
+      "area": "Cabin",
+      "item": "Frameless Glass, Soft-Close & Optics",
+      "redFlag": "Slow window drop or Laserlight moisture condensation"
+    },
+    {
+      "area": "Diagnostics",
+      "item": "Full-Module ISTA Scan & 12V AGM Test",
+      "redFlag": "Stored fault codes or failing AGM battery"
+    }
+  ],
+  "slug": "2026-12-27-bmw-840i-gran-coupe-g16-monograph",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases/download/guides-archive/2026-12-27-bmw-840i-gran-coupe-g16-monograph.pdf",
+  "driveFileId": "1lk-2YN2eHGTgNAEm3RfeJWiMsoblEXQ2",
+  "safeFilename": "2026-12-27-bmw-840i-gran-coupe-g16-monograph.pdf",
+  "pdfFileSizeBytes": 10098432,
+  "publishedAt": "2026-12-28",
+  "sampleGuide": false
+}
