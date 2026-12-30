@@ -1,0 +1,180 @@
+{
+  "publicationType": "single-car",
+  "make": "Honda",
+  "model": "Civic Type R",
+  "chassisCode": "FK8",
+  "year": "2017-2021",
+  "segment": "High-Performance Hot Hatchback",
+  "verdict": "BUY",
+  "verdictSummary": "The FK8 Civic Type R is the last loud, uncorrupted manual front-drive weapon before electrification arrived. Buy the cleanest chassis you can verify, keep it close to OEM+, and drive it properly.",
+  "targetMileageKm": "150,000 km+",
+  "marketPriceRangeRm": "RM 168,000 - RM 228,000",
+  "tenYearCostRm": "RM 42,108 / yr (RON97 fuel baseline)",
+  "summary": "The fifth-generation Civic Type R (FK8) combines a 310-320 PS 2.0L K20C1 turbocharged engine with a 6-speed manual gearbox and advanced dual-axis strut front suspension. It delivers uncompromising track capability alongside daily driveable adaptive comfort.",
+  "topFaults": [
+    "High-rpm 1st-2nd gear grind and synchro notchiness",
+    "Denso low-pressure fuel pump impeller swelling",
+    "AC condenser stone leaks and Sepang heat-soak",
+    "R20 245/30 sidewall pothole pinch-flats and cracked inner barrels"
+  ],
+  "tags": [
+    "manual",
+    "turbo",
+    "k20c1",
+    "fwd",
+    "hot-hatch",
+    "malaysia-cbu"
+  ],
+  "variants": [
+    {
+      "name": "Pre-Facelift FK8",
+      "engine": "1,996 cc K20C1 Turbo I4",
+      "transmission": "6-speed manual",
+      "years": "2017-2019",
+      "recommendation": "RECOMMENDED",
+      "notes": "Typical ask RM 168k-202k. Official Honda Malaysia CBU cars with full service history command clean-history premiums."
+    },
+    {
+      "name": "Facelift FK8",
+      "engine": "1,996 cc K20C1 Turbo I4",
+      "transmission": "6-speed manual",
+      "years": "2020-2021",
+      "recommendation": "RECOMMENDED",
+      "notes": "Typical ask RM 198k-228k. Features upgraded cooling grille, 2-piece floating front rotors, Alcantara steering wheel, and Honda LogR telemetry."
+    },
+    {
+      "name": "Limited Edition",
+      "engine": "1,996 cc K20C1 Turbo I4",
+      "transmission": "6-speed manual",
+      "years": "2020",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Rare collector spec (-47 kg, forged BBS wheels, Sunlight Yellow). Asks around RM 368k."
+    }
+  ],
+  "diagnosticThresholds": [
+    {
+      "mileageKm": "Any",
+      "system": "Transmission",
+      "fault": "High-rpm 1st-2nd gear grind / synchro notchiness",
+      "obdCodes": "N/A",
+      "symptoms": "Crunch or resistance when shifting quickly above 5,000 rpm",
+      "repairCostRm": "RFQ-ONLY",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "Any",
+      "system": "Fuel System",
+      "fault": "Denso low-pressure fuel pump impeller swelling",
+      "obdCodes": "Hard-start / Stalling codes",
+      "symptoms": "Engine stalling or hard-starting issues",
+      "repairCostRm": "Recall covered",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "Any",
+      "system": "Cooling / AC",
+      "fault": "Condenser stone leaks & heat-soak",
+      "obdCodes": "N/A",
+      "symptoms": "Loss of cabin cooling or coolant loss",
+      "repairCostRm": "RFQ-ONLY",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "Any",
+      "system": "ECU / Engine",
+      "fault": "Undocumented flash tunes / boost spikes",
+      "obdCodes": "U0155 / P0640",
+      "symptoms": "Abnormal torque delivery or flash counter mismatches",
+      "repairCostRm": "RFQ-ONLY",
+      "severity": "HIGH"
+    }
+  ],
+  "ownerConsensus": {
+    "summary": "Owners praise the FK8 for its exceptional chassis balance, everyday comfort in Comfort mode, and bulletproof mechanical core when left unmolested.",
+    "strengths": [
+      "Unmatched 6-speed manual engagement",
+      "Bulletproof K20C1 engine architecture",
+      "Practical 5-door cabin and massive boot space",
+      "World-class Nordschleife-proven handling composure"
+    ],
+    "weaknesses": [
+      "Prone to 2nd-gear synchro wear if abused",
+      "Expensive R20 tyre and 350mm brake rotor replacements",
+      "Prone to wheel rim cracks on poor Malaysian roads"
+    ],
+    "mechanicQuote": "The FK8 is an engineered masterpiece, but poorly executed Stage 2 tunes and ignored gearbox grinds will quickly empty your wallet."
+  },
+  "ownershipCosts": [
+    {
+      "category": "Road Tax",
+      "annualRm": "RM 378.00",
+      "tenYearRm": "RM 3,780.00",
+      "notes": "1,996 cc displacement qualifies for low private hatch road tax."
+    },
+    {
+      "category": "Fuel (RON97)",
+      "annualRm": "RM 4,210.80",
+      "tenYearRm": "RM 42,108.00",
+      "notes": "Based on 8.8 L/100 km at 15,000 km/yr (RM 3.19/L)."
+    }
+  ],
+  "rivals": [
+    {
+      "name": "VW Golf R (Mk7.5)",
+      "years": "2017-2020",
+      "priceRangeRm": "RM 115k-175k",
+      "comparison": "All-weather AWD rocket with a rapid dual-clutch transmission, though lacking the raw analog engagement of the FK8."
+    },
+    {
+      "name": "Renault Mégane R.S. 300",
+      "years": "2018-2022",
+      "priceRangeRm": "RM 125k-190k",
+      "comparison": "Features exceptional 4Control agility and sharp track dynamics, but commands a smaller specialist following in Malaysia."
+    },
+    {
+      "name": "Toyota GR Yaris",
+      "years": "2020-2023",
+      "priceRangeRm": "RM 185k-245k",
+      "comparison": "Rally-bred AWD grip and low 1.6L road tax, but features a much smaller 3-door layout."
+    }
+  ],
+  "ppiChecklist": [
+    {
+      "area": "Chassis & Docs",
+      "item": "VIN & Geran Match",
+      "redFlag": "Confirm SHHFK8 VIN prefix and 1,996 cc displacement; reject kit conversions (Civic FC clones)."
+    },
+    {
+      "area": "Transmission",
+      "item": "2nd-Gear Synchro Test",
+      "redFlag": "Crunching, lockout, or hesitation when shifting swiftly from 1st to 2nd and 3rd above 5,000 rpm."
+    },
+    {
+      "area": "Fuel System",
+      "item": "Denso Fuel-Pump Recall",
+      "redFlag": "Unresolved recall status or hard-starting codes."
+    },
+    {
+      "area": "Electronics",
+      "item": "OBD & ECU Flash Count",
+      "redFlag": "Presence of U0155/P0640 faults or flash counters indicating undocumented tunes."
+    },
+    {
+      "area": "Cooling",
+      "item": "AC Condenser & Core",
+      "redFlag": "Stone punctures, refrigerant leaks, or overheating during idle tests."
+    },
+    {
+      "area": "Wheels",
+      "item": "R20 Alloys & Tyres",
+      "redFlag": "Inner barrel cracks, bends, or sidewall bubbles on 245/30 ZR20 tyres."
+    }
+  ],
+  "slug": "2026-12-28-honda-civic-type-r-fk8-redline-issue04",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases/download/guides-archive/2026-12-28-honda-civic-type-r-fk8-redline-issue04.pdf",
+  "driveFileId": "12FsNaP1-BIjK6f-uq1p2-sDDL3ljfs8a",
+  "safeFilename": "2026-12-28-honda-civic-type-r-fk8-redline-issue04.pdf",
+  "pdfFileSizeBytes": 15915407,
+  "publishedAt": "2026-12-30",
+  "sampleGuide": false
+}
