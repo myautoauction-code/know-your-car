@@ -1,0 +1,199 @@
+{
+  "publicationType": "single-car",
+  "make": "Bufori",
+  "model": "MKIII La Joya",
+  "chassisCode": "MKIII",
+  "year": "2004-2024",
+  "segment": "Hand-Built Bespoke Coupé",
+  "verdict": "BUY",
+  "verdictSummary": "The Bufori MKIII La Joya offers exotic hand-laid carbon-Kevlar styling paired with a reliable Hyundai Delta V6 engine and reasonable local maintenance costs. However, buyers must verify provenance, timing belt history, and inspect composite paint carefully before purchase.",
+  "targetMileageKm": "Low Mileage Collector",
+  "marketPriceRangeRm": "RM 160,000 - RM 420,000",
+  "tenYearCostRm": "RM 54,938",
+  "summary": "Hand-built in Kepong, Kuala Lumpur, the Bufori MKIII La Joya combines 1930s grand tourer styling with a lightweight carbon-Kevlar body and a dependable 2.7-litre V6 engine. It provides rare coachbuilt presence and affordable local servicing for dedicated collectors.",
+  "topFaults": [
+    "Carbon-Kevlar delamination, spider-cracks, and micro-blistering on composite body panels",
+    "Deferred timing belt, tensioner, and water pump replacement on the Delta G6BA V6",
+    "Rocker-cover gasket weeping and ageing engine/gearbox mounts causing cabin vibration",
+    "Tiptronic transmission wear showing flare, harsh 2-3 thumps, or delayed Reverse engagement",
+    "Bespoke wiring loom aging affecting switches, central locks, and frameless window drop mechanisms",
+    "Burled wood fascia clearcoat UV cracking and leather shrinkage from tropical heat exposure"
+  ],
+  "tags": [
+    "bespoke",
+    "hand-built",
+    "carbon-kevlar",
+    "v6",
+    "rwd",
+    "kepong",
+    "malaysian-classic"
+  ],
+  "variants": [
+    {
+      "name": "Bufori MKIII La Joya Standard V6",
+      "engine": "2,656 cc Hyundai Delta G6BA V6 (NA)",
+      "transmission": "4-speed Tiptronic Automatic",
+      "years": "2004-2024",
+      "recommendation": "RECOMMENDED",
+      "notes": "The core production model featuring hand-laid carbon-Kevlar composite bodywork and standard V6 mechanicals."
+    }
+  ],
+  "diagnosticThresholds": [
+    {
+      "mileageKm": "Any Mileage / Age",
+      "system": "Engine",
+      "fault": "Timing Belt and Water Pump Failure",
+      "obdCodes": "N/A",
+      "symptoms": "Unknown service history with potential belt snapping risk",
+      "repairCostRm": "RFQ-ONLY",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "100,000 km+",
+      "system": "Engine / Seals",
+      "fault": "Rocker-Cover Gasket and Crank-Seal Seepage",
+      "obdCodes": "N/A",
+      "symptoms": "Oil weeping underneath the transverse V6, engine bay smells",
+      "repairCostRm": "RFQ-ONLY",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "Any Age",
+      "system": "Transmission",
+      "fault": "Tiptronic Solenoid and Shift Wear",
+      "obdCodes": "N/A",
+      "symptoms": "Shift flare, harsh 2-3 thumps, delayed Reverse engagement",
+      "repairCostRm": "RFQ-ONLY",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "Any Age",
+      "system": "Body / Exterior",
+      "fault": "Composite Paint Delamination and Spider Cracks",
+      "obdCodes": "N/A",
+      "symptoms": "Visible micro-blistering or spider-cracks under raking LED light on fender crowns",
+      "repairCostRm": "RFQ-ONLY",
+      "severity": "HIGH"
+    }
+  ],
+  "ownerConsensus": {
+    "summary": "Owners praise the car for its undeniable road presence, Malaysian heritage, and surprisingly manageable mechanical upkeep thanks to the Hyundai V6 engine. The primary caveat is that buyers must prioritize condition and verified factory provenance over quick-flip resale expectations.",
+    "strengths": [
+      "Stunning hand-built 1930s grand tourer styling",
+      "Rust-proof carbon-Kevlar composite body shell",
+      "Reliable and locally serviceable Hyundai V6 engine",
+      "Affordable road tax (RM 1,270 per year)"
+    ],
+    "weaknesses": [
+      "Very limited secondary market liquidity",
+      "Complex bespoke trim, glass, and interior restoration costs",
+      "Conventional bank financing is difficult due to vehicle age"
+    ],
+    "mechanicQuote": "I could pack my bags tomorrow and leave. But I don't, because the people in this factory keep me here."
+  },
+  "ownershipCosts": [
+    {
+      "category": "Road Tax",
+      "annualRm": "RM 1,270.00",
+      "tenYearRm": "RM 12,700.00",
+      "notes": "2,656 cc private registration in Peninsular Malaysia"
+    },
+    {
+      "category": "Fuel (BUDI95 Eligible)",
+      "annualRm": "RM 3,223.80",
+      "tenYearRm": "RM 32,238.00",
+      "notes": "Based on 15,000 km/yr at 10.8 L/100 km and RM 1.99/L"
+    },
+    {
+      "category": "Fuel (Market RON95)",
+      "annualRm": "RM 4,212.00",
+      "tenYearRm": "RM 42,120.00",
+      "notes": "Based on 15,000 km/yr at 10.8 L/100 km and RM 2.60/L"
+    }
+  ],
+  "rivals": [
+    {
+      "name": "Morgan Plus Six",
+      "years": "Current",
+      "priceRangeRm": "RM 490K - RM 740K",
+      "comparison": "Raw wind-tousled British nostalgia with an aluminum and ash frame, turbocharged inline-six, and much higher entry price."
+    },
+    {
+      "name": "Wiesmann GT MF4",
+      "years": "Current",
+      "priceRangeRm": "RM 680K - RM 980K",
+      "comparison": "Exclusive German investment sports car powered by a naturally aspirated V8 engine with significantly higher road tax and entry costs."
+    },
+    {
+      "name": "Mitsuoka Himiko",
+      "years": "Current",
+      "priceRangeRm": "RM 190K - RM 320K",
+      "comparison": "Japanese retro-styled roadster based on the Mazda MX-5 NC, offering lighter weight and lower running costs."
+    },
+    {
+      "name": "Jaguar XK X150",
+      "years": "2006-2014",
+      "priceRangeRm": "RM 135K - RM 285K",
+      "comparison": "Bonded aluminium British grand tourer delivering V8 thunder, higher road tax, and mass-market luxury appeal."
+    }
+  ],
+  "ppiChecklist": [
+    {
+      "area": "Factory Archive",
+      "item": "Build Sheet & VIN Provenance",
+      "redFlag": "Mismatched chassis numbers or unverified factory build records"
+    },
+    {
+      "area": "Body Shell",
+      "item": "Carbon-Kevlar Delamination & Paint Check",
+      "redFlag": "Spider-cracks, micro-blistering, or poor composite repairs under raking LED light"
+    },
+    {
+      "area": "Engine",
+      "item": "Delta G6BA Timing Belt & Water Pump",
+      "redFlag": "No dated invoice for timing belt, tensioner, and water pump replacement"
+    },
+    {
+      "area": "Thermal",
+      "item": "Mid-Engine Bay Heat Soak & Cooling Hoses",
+      "redFlag": "Coolant leaks, oil/coolant intermixing, or overheating at idle with A/C on"
+    },
+    {
+      "area": "Seals",
+      "item": "Valve-Cover Gaskets & Rear Sump Weeping",
+      "redFlag": "Excessive oil leaks and worn engine mounts causing severe cabin vibration"
+    },
+    {
+      "area": "Gearbox",
+      "item": "4-Speed Tiptronic Shift Quality",
+      "redFlag": "Shift flare, harsh 2-3 thumps, or delayed Reverse engagement"
+    },
+    {
+      "area": "Electrics",
+      "item": "Bespoke Wiring Loom & Window Regulators",
+      "redFlag": "Non-functional custom switches, gauges, or frameless window drop mechanisms"
+    },
+    {
+      "area": "Cabin",
+      "item": "Burled Veneer & Leather Shrinkage",
+      "redFlag": "UV cracking on wood fascia, severe leather wear, or damp carpets from aged seals"
+    },
+    {
+      "area": "Brightwork",
+      "item": "Chrome Bumpers, Grille & Brass Badges",
+      "redFlag": "Pitted chrome plating on upright grille, bumpers, or missing solid brass script emblems"
+    },
+    {
+      "area": "Paperwork",
+      "item": "JPJ, Puspakom & Agreed-Value Cover",
+      "redFlag": "Unresolved summonses, engine/chassis mismatch, or inability to secure collector insurance"
+    }
+  ],
+  "slug": "my-auto-auction-bufori-mkiii-la-joya-monograph",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases/download/guides-archive/my-auto-auction-bufori-mkiii-la-joya-monograph.pdf",
+  "driveFileId": "1IubAPXeC5AcMoFdReB8nbMHl09Qgjj8v",
+  "safeFilename": "my-auto-auction-bufori-mkiii-la-joya-monograph.pdf",
+  "pdfFileSizeBytes": 8377238,
+  "publishedAt": "2026-12-31",
+  "sampleGuide": false
+}
