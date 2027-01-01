@@ -1,0 +1,277 @@
+{
+  "publicationType": "auction-list",
+  "comparisonTitle": "Malaysia Repo Auction Research Dossier — 1 January 2027",
+  "featuredCars": [
+    "2025 Perodua Axia 1.0",
+    "2025 Proton Saga 1.3 Sedan",
+    "2018 Proton Saga 1.3",
+    "2023 Perodua Bezza 1.3",
+    "2025 Perodua Axia 1.0 X (CVT)",
+    "2018 Honda City 1.5 V i-VTEC",
+    "2023 Perodua Ativa 1.0T H (CVT)",
+    "2021 Perodua Alza 1.5 SE (AT)",
+    "2024 Proton X50 1.5T",
+    "2021 Nissan Navara 2.5 SE AT 4WD",
+    "2023 Ford Ranger 2.0",
+    "2024 Jaecoo J7",
+    "2025 Chery Jaecoo J7 AWD",
+    "2022 GAC GS3 GE 1.5 AT",
+    "2023 Hyundai Staria 2.2 CRDi",
+    "2024 Volkswagen Arteon 2.0 R-Line 4MOTION",
+    "2023 Mercedes-Benz GLB 250 4MATIC",
+    "2019 Mazda 6 2.5 SkyActiv-G",
+    "2022 Honda Civic 1.5T RS",
+    "2018 Nissan NV350 Urvan 2.5 High Roof"
+  ],
+  "auctionDate": "2027-01-01",
+  "auctionHouses": [
+    "Ng Chan Mau",
+    "Pickles Auctions",
+    "e-Biddi",
+    "Too Warehouse"
+  ],
+  "make": "Malaysia Repo Auction",
+  "model": "Malaysia Repo Auction Research Dossier — 1 January 2027",
+  "chassisCode": "AUCTION",
+  "year": "2027",
+  "segment": "Repossessed Vehicle Auction Dossier",
+  "verdict": "INSPECT",
+  "verdictSummary": "Review auction lot catalogues carefully, verify ownership documents and Puspakom status at the yard, and strictly adhere to maximum walk-away bids.",
+  "targetMileageKm": "Not Applicable",
+  "marketPriceRangeRm": "RM 2,324 - RM 133,000",
+  "tenYearCostRm": "Varies by vehicle",
+  "summary": "Weekly research dossier covering 1,038 deduplicated repo lots across Malaysia with up to 66 percent savings versus retail market values.",
+  "topFaults": [
+    "Unknown or missing key status requiring locksmith or dealer reprogramming",
+    "Wear and tear consistent with commercial or e-hailing usage",
+    "Unpaid JPJ and PDRM summonses attached to vehicles",
+    "Sold as-is, where-is with no test drives permitted prior to auction"
+  ],
+  "tags": [
+    "repo",
+    "auction",
+    "malaysia",
+    "used-cars",
+    "bargain"
+  ],
+  "variants": [
+    {
+      "name": "2025 Perodua Axia 1.0 (Base-Trim Floor)",
+      "engine": "998 cc 1KR-VE DOHC VVT-i",
+      "transmission": "5MT / D-CVT",
+      "years": "2025",
+      "recommendation": "RECOMMENDED",
+      "notes": "Reserve: RM 11,000 (All-In RM 14,600). 60.3% below retail."
+    },
+    {
+      "name": "2025 Proton Saga 1.3 Sedan (Base-Trim Floor)",
+      "engine": "1,332 cc S4PE DOHC VVT",
+      "transmission": "4-speed AT / 5MT",
+      "years": "2025",
+      "recommendation": "RECOMMENDED",
+      "notes": "Reserve: RM 13,000 (All-In RM 16,750). 54.3% below retail."
+    },
+    {
+      "name": "2018 Proton Saga 1.3 (Base-Trim Floor)",
+      "engine": "1,332 cc S4PE DOHC VVT",
+      "transmission": "Punch CVT / 5MT",
+      "years": "2018",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Reserve: RM 2,324 (All-In RM 6,924). 61.5% below retail."
+    },
+    {
+      "name": "2023 Perodua Bezza 1.3 (Base-Trim Floor)",
+      "engine": "1,329 cc 1NR-VE Dual VVT-i",
+      "transmission": "4-speed AT",
+      "years": "2023",
+      "recommendation": "RECOMMENDED",
+      "notes": "Reserve: RM 16,000 (All-In RM 20,000). 42.9% below retail."
+    },
+    {
+      "name": "2025 Perodua Axia 1.0 X (CVT)",
+      "engine": "998 cc 1KR-VE DOHC VVT-i",
+      "transmission": "D-CVT",
+      "years": "2025",
+      "recommendation": "RECOMMENDED",
+      "notes": "Reserve: RM 20,000 (All-In RM 23,710). 34.6% below retail."
+    },
+    {
+      "name": "2018 Honda City 1.5 V i-VTEC",
+      "engine": "1,497 cc L15Z1 SOHC i-VTEC",
+      "transmission": "Earth Dreams CVT",
+      "years": "2018",
+      "recommendation": "RECOMMENDED",
+      "notes": "Reserve: RM 17,000 (All-In RM 21,561). 44.4% below retail."
+    },
+    {
+      "name": "2023 Perodua Ativa 1.0T H (CVT)",
+      "engine": "998 cc 1KR-VET Turbo",
+      "transmission": "D-CVT",
+      "years": "2023",
+      "recommendation": "RECOMMENDED",
+      "notes": "Reserve: RM 25,000 (All-In RM 29,791). 47.1% below retail."
+    },
+    {
+      "name": "2021 Perodua Alza 1.5 SE (AT)",
+      "engine": "1,495 cc 3SZ-VE DOHC DVVT",
+      "transmission": "4-speed AT",
+      "years": "2021",
+      "recommendation": "RECOMMENDED",
+      "notes": "Reserve: RM 11,700 (All-In RM 16,200). 66.5% below retail."
+    },
+    {
+      "name": "2024 Proton X50 1.5T (Base-Trim Floor)",
+      "engine": "1,477 cc JLH-3G15T (PFI)",
+      "transmission": "7-speed wet DCT",
+      "years": "2024",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Reserve: RM 37,000 (All-In RM 42,000). 37.3% below retail."
+    },
+    {
+      "name": "2021 Nissan Navara 2.5 SE AT 4WD",
+      "engine": "2,488 cc YD25DDTi Turbo Diesel",
+      "transmission": "7-speed AT",
+      "years": "2021",
+      "recommendation": "RECOMMENDED",
+      "notes": "Reserve: RM 43,000 (All-In RM 49,083). 31.7% below retail."
+    },
+    {
+      "name": "2023 Ford Ranger 2.0 (Base-Trim Floor)",
+      "engine": "1,996 cc EcoBlue 2.0 Single-Turbo Diesel",
+      "transmission": "6-speed AT",
+      "years": "2023",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Reserve: RM 46,493 (All-In RM 52,493). 42.3% below retail."
+    },
+    {
+      "name": "2024 Jaecoo J7 (Base-Trim Floor)",
+      "engine": "1,598 cc SQRF4J16 1.6 TGDI",
+      "transmission": "7-speed wet DCT",
+      "years": "2024",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Reserve: RM 45,884 (All-In RM 51,184). 50.8% below retail."
+    },
+    {
+      "name": "2025 Chery Jaecoo J7 AWD",
+      "engine": "1,598 cc SQRF4J16 1.6 TGDI",
+      "transmission": "7-speed wet DCT",
+      "years": "2025",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Reserve: RM 74,800 (All-In RM 80,000). 28.7% below retail."
+    },
+    {
+      "name": "2022 GAC GS3 GE 1.5 AT",
+      "engine": "1,495 cc 4A15J1 DOHC",
+      "transmission": "6-speed Aisin AT",
+      "years": "2022",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Reserve: RM 35,000 (All-In RM 40,353). 51.1% below retail."
+    },
+    {
+      "name": "2023 Hyundai Staria 2.2 CRDi (Base-Trim Floor)",
+      "engine": "2,199 cc Smartstream D2.2 CRDi",
+      "transmission": "8-speed AT",
+      "years": "2023",
+      "recommendation": "RECOMMENDED",
+      "notes": "Reserve: RM 72,888 (All-In RM 79,188). 30.5% below retail."
+    },
+    {
+      "name": "2024 Volkswagen Arteon 2.0 R-Line 4MOTION",
+      "engine": "1,984 cc EA888 Evo 2.0 TSI",
+      "transmission": "7-speed wet DSG (DQ381)",
+      "years": "2024",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Reserve: RM 66,000 (All-In RM 73,855). 64.0% below retail."
+    },
+    {
+      "name": "2023 Mercedes-Benz GLB 250 4MATIC (X247)",
+      "engine": "1,991 cc M260 2.0T",
+      "transmission": "8G-DCT",
+      "years": "2023",
+      "recommendation": "ACCEPTABLE",
+      "notes": "Reserve: RM 133,000 (All-In RM 142,241). 32.9% below retail."
+    },
+    {
+      "name": "2019 Mazda 6 2.5 SkyActiv-G",
+      "engine": "2,488 cc PY-VPS SkyActiv-G",
+      "transmission": "6-speed SkyActiv-Drive AT",
+      "years": "2019",
+      "recommendation": "RECOMMENDED",
+      "notes": "Reserve: RM 24,040 (All-In RM 29,240). 61.4% below retail."
+    },
+    {
+      "name": "2022 Honda Civic 1.5T RS (FE)",
+      "engine": "1,498 cc L15B7 VTEC Turbo",
+      "transmission": "CVT",
+      "years": "2022",
+      "recommendation": "RECOMMENDED",
+      "notes": "Reserve: RM 70,000 (All-In RM 75,350). 29.0% below retail."
+    },
+    {
+      "name": "2018 Nissan NV350 Urvan 2.5 High Roof",
+      "engine": "2,488 cc YD25DDTi Turbo Diesel",
+      "transmission": "5-speed MT",
+      "years": "2018",
+      "recommendation": "RECOMMENDED",
+      "notes": "Reserve: RM 55,000 (All-In RM 61,277). 21.6% below retail."
+    }
+  ],
+  "diagnosticThresholds": [
+    {
+      "mileageKm": "N/A",
+      "system": "General",
+      "fault": "Missing or unknown keys",
+      "obdCodes": "N/A",
+      "symptoms": "Car listed with unknown key count or no key",
+      "repairCostRm": "RM 1,000 - RM 2,200",
+      "severity": "HIGH"
+    }
+  ],
+  "ownerConsensus": {
+    "summary": "Repo vehicle bidding offers significant discounts compared to retail market prices, but requires careful physical inspection at the yard.",
+    "strengths": [
+      "Substantial discounts ranging from 22% to 66% below retail",
+      "Wide selection of vehicle categories from economy cars to luxury SUVs",
+      "Loan-eligible options available across multiple auction houses"
+    ],
+    "weaknesses": [
+      "Sold strictly as-is, where-is with no test drives",
+      "Potential hidden repair costs including keys, servicing, and cosmetic fixes",
+      "Unpaid summonses and registration status checks required"
+    ],
+    "mechanicQuote": "Always inspect physically at the yard, verify ownership documents and Puspakom status, check unpaid summonses, and stick to a strict Max Walk-Away Bid."
+  },
+  "ownershipCosts": [
+    {
+      "category": "Auction Fees & All-In Costs",
+      "annualRm": "Varies",
+      "tenYearRm": "Varies",
+      "notes": "Includes administrative fees, runner fees, and Puspakom inspection costs added to reserve price."
+    }
+  ],
+  "rivals": [],
+  "ppiChecklist": [
+    {
+      "area": "Documentation",
+      "item": "Geran & Chassis Match",
+      "redFlag": "Chassis or engine number mismatch with auction catalog and geran"
+    },
+    {
+      "area": "Legal",
+      "item": "Summonses & Status",
+      "redFlag": "Unpaid JPJ/PDRM summonses or unresolved commercial registration permits"
+    },
+    {
+      "area": "Physical",
+      "item": "Keys & Security",
+      "redFlag": "Missing keys or non-functional immobiliser systems"
+    }
+  ],
+  "slug": "malaysia-repo-auction-research-dossier-2027-01-01",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases/download/guides-archive/malaysia-repo-auction-research-dossier-2027-01-01.pdf",
+  "driveFileId": "1DEhnEt6ogQDMe3H3IIHuIeGoLAcYdUFB",
+  "safeFilename": "malaysia-repo-auction-research-dossier-2027-01-01.pdf",
+  "pdfFileSizeBytes": 127904,
+  "publishedAt": "2027-01-01",
+  "sampleGuide": false
+}
