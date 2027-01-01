@@ -1,0 +1,209 @@
+{
+  "publicationType": "single-car",
+  "make": "Proton",
+  "model": "Suprima S",
+  "chassisCode": "P3-22A",
+  "year": "2013-2018",
+  "segment": "C-Segment Hatchback",
+  "verdict": "BUY",
+  "verdictSummary": "At RM 15,800 median used price, the Suprima S delivers a 140 PS CamPro CFE turbo engine, 5-star ANCAP safety, and Lotus-tuned multi-link handling. Maintain disciplined 40,000 km Punch VT3+ CVT fluid intervals and replace brittle rubber oil-cooler hoses to secure an exceptional sleeper daily.",
+  "targetMileageKm": "160,000 km+",
+  "marketPriceRangeRm": "RM 11,500 - RM 24,800",
+  "tenYearCostRm": "RM 2,716 / year fuel holding cost",
+  "summary": "The Proton Suprima S P3-22A is an overlooked Malaysian C-segment turbo hatchback offering robust multi-link handling, ample safety features, and strong deprecation value. With modest baseline refreshing for its CVT cooling lines, it serves as an economical and dynamic driver's daily.",
+  "topFaults": [
+    "Punch VT3+ CVT oil-cooler hose hardening and leak risks leading to fluid cross-contamination",
+    "Fouled Oil Control Valves (OCV) causing sluggish turbo spool or flat boost past 3,500 rpm",
+    "Brittle 10+ year plastic thermostat housings and radiator end tanks developing coolant weeping",
+    "Classic Proton power window cable and motor wear issues",
+    "First-generation Android head units showing age and lag"
+  ],
+  "tags": [
+    "budget tier",
+    "turbo",
+    "CamPro CFE",
+    "CVT",
+    "FWD",
+    "hatchback"
+  ],
+  "variants": [
+    {
+      "name": "2013-2016 Executive",
+      "engine": "1,561 cc CFE (140 PS)",
+      "transmission": "VT3+ CVT (No Paddles)",
+      "years": "2013-2016",
+      "recommendation": "ACCEPTABLE",
+      "notes": "2 airbags, cloth interior, basic audio. De-contented compared to Premium."
+    },
+    {
+      "name": "2013-2016 Premium",
+      "engine": "1,561 cc CFE (140 PS)",
+      "transmission": "VT3+ CVT + Paddles",
+      "years": "2013-2016",
+      "recommendation": "RECOMMENDED",
+      "notes": "Sweet spot. Includes 6 airbags, ESC, hill-hold assist, leather seats, and steering paddle shifters."
+    },
+    {
+      "name": "2014 Super Premium",
+      "engine": "1,561 cc CFE (140 PS)",
+      "transmission": "VT3+ CVT + Paddles",
+      "years": "2014",
+      "recommendation": "RECOMMENDED",
+      "notes": "Adds factory R3 bodykit and twin-tone R17 alloy wheels."
+    },
+    {
+      "name": "2014-2018 Standard",
+      "engine": "1,561 cc CFE (140 PS)",
+      "transmission": "VT3+ CVT (No Paddles)",
+      "years": "2014-2018",
+      "recommendation": "AVOID",
+      "notes": "De-contented entry or fleet specification missing key safety kit."
+    }
+  ],
+  "diagnosticThresholds": [
+    {
+      "mileageKm": "Any / High Mileage",
+      "system": "Transmission",
+      "fault": "Punch VT3+ CVT Fluid and Cooler Line Degradation",
+      "obdCodes": "N/A",
+      "symptoms": "Cold-start CVT shudder, delayed Drive/Reverse engagement, or milky coolant/CVTF cross-contamination",
+      "repairCostRm": "RFQ-ONLY",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "Any / High Mileage",
+      "system": "Engine / Turbo",
+      "fault": "Fouled Oil Control Valve (OCV)",
+      "obdCodes": "N/A",
+      "symptoms": "Sluggish spool or flat boost past 3,500 rpm",
+      "repairCostRm": "RFQ-ONLY",
+      "severity": "MEDIUM"
+    },
+    {
+      "mileageKm": "10+ Years Old",
+      "system": "Cooling System",
+      "fault": "Thermostat Housing & Radiator Neck Cracking",
+      "obdCodes": "N/A",
+      "symptoms": "Hairline coolant crust or weeping",
+      "repairCostRm": "RFQ-ONLY",
+      "severity": "HIGH"
+    },
+    {
+      "mileageKm": "Any",
+      "system": "Electrical / Body",
+      "fault": "Power Window Regulator Failure",
+      "obdCodes": "N/A",
+      "symptoms": "Sluggish or clicking window cables",
+      "repairCostRm": "RFQ-ONLY",
+      "severity": "LOW"
+    }
+  ],
+  "ownerConsensus": {
+    "summary": "Owners praise the Suprima S for offering exceptional C-segment multi-link ride comfort, strong low-end turbo torque, and unbeatable value-per-ringgit relative to Japanese and continental rivals. Common warnings stress the absolute necessity of rigorous CVT maintenance and oil-cooler hose upgrades.",
+    "strengths": [
+      "Lotus-tuned multi-link handling composure",
+      "205 Nm flat mid-range turbo torque from 2,000 rpm",
+      "Low RM 90 annual JPJ road tax for 1,561 cc engine",
+      "Full 5-star ANCAP safety with 6 airbags and ESC on Premium trims"
+    ],
+    "weaknesses": [
+      "Punch CVT requires disciplined fluid changes every 40,000 km",
+      "Factory rubber cooler hoses prone to hardening and leaks",
+      "Stigmatized resale value due to early Prevé cooling misconceptions"
+    ],
+    "mechanicQuote": "You do not need RM 45,000 or a red emblem to enjoy turbocharged mid-range punch and multi-link highway poise—just the discipline to buy a maintained Premium and respect the CVT."
+  },
+  "ownershipCosts": [
+    {
+      "category": "Road Tax",
+      "annualRm": "RM 90.00",
+      "tenYearRm": "RM 900.00",
+      "notes": "Peninsular Malaysia 1,401–1,600 cc tariff"
+    },
+    {
+      "category": "Fuel (15,000 km/yr)",
+      "annualRm": "RM 2,716.00",
+      "tenYearRm": "RM 27,160.00",
+      "notes": "Calculated at estimated 9.1 L/100 km combined using targeted BUDI95 RON95 at RM 1.99/L"
+    }
+  ],
+  "rivals": [
+    {
+      "name": "Peugeot 208 GTi (THP 200)",
+      "years": "2013-2018",
+      "priceRangeRm": "RM 27,500 median",
+      "comparison": "Offers faster 200 PS performance and a 6-speed manual gearbox, but demands stricter timing-chain and high-pressure fuel pump (HPFP) care with higher specialist bills."
+    },
+    {
+      "name": "Ford Fiesta ST Mk7",
+      "years": "2013-2017",
+      "priceRangeRm": "RM 40,000 median",
+      "comparison": "Delivers the sharpest B-road handling and 182 PS manual drive, but commands double the Suprima S entry price with scarce 3-door Malaysian availability."
+    },
+    {
+      "name": "Honda Civic 2.0 FD2",
+      "years": "2006-2011",
+      "priceRangeRm": "RM 37,500 median",
+      "comparison": "Iconic VTEC pedigree, but costs over twice as much per 100 PS and incurs a 4.2x higher annual JPJ road tax of RM 378."
+    }
+  ],
+  "ppiChecklist": [
+    {
+      "area": "Transmission",
+      "item": "Cold-Start CVT Engagement",
+      "redFlag": "Engagement takes longer than 1 second, or produces clunks, CVT shudder, or high-pitched step-motor whine."
+    },
+    {
+      "area": "Cooling / Transmission",
+      "item": "CVT Oil-Cooler & Hoses",
+      "redFlag": "Rubber cooler hoses showing hardening, leaks, or milky oil-coolant cross-contamination in the expansion tank."
+    },
+    {
+      "area": "Engine / Performance",
+      "item": "Turbo Oil-Feed & Sump",
+      "redFlag": "Fresh oil weeping on turbocharger feed/return pipes or sump gasket."
+    },
+    {
+      "area": "Engine / Boost",
+      "item": "OCV Boost Linearity",
+      "redFlag": "Flat spots or sluggish pull during 2,000–4,500 rpm acceleration in manual ProTronic mode."
+    },
+    {
+      "area": "Cooling",
+      "item": "Thermostat & Radiator Neck",
+      "redFlag": "Plastic thermostat housing or radiator end tanks showing hairline coolant crust or weeping."
+    },
+    {
+      "area": "Suspension",
+      "item": "Multi-Link Rear Bushes",
+      "redFlag": "Knocks over speed bumps or uneven inner tyre wear from worn lateral-link bushings."
+    },
+    {
+      "area": "Electrical",
+      "item": "Power Window Regulators",
+      "redFlag": "Sluggish or clicking cables when cycling windows."
+    },
+    {
+      "area": "Electronics",
+      "item": "OBD2 & SRS Airbag Light",
+      "redFlag": "Warning lights failing to illuminate at ignition or failing to extinguish cleanly."
+    },
+    {
+      "area": "Body Structure",
+      "item": "RESS Frame & Flood Check",
+      "redFlag": "Rust or repair welds in spare-wheel well, seat rails, or front chassis aprons."
+    },
+    {
+      "area": "Documentation",
+      "item": "CVTF Service Records",
+      "redFlag": "Missing documentation of disciplined 40,000 km Punch VT3+ fluid and filter changes."
+    }
+  ],
+  "slug": "2027-01-01-proton-suprima-s-cfe-sleeper-issue02",
+  "pdfUrl": "https://github.com/myautoauction-code/know-your-car/releases/download/guides-archive/2027-01-01-proton-suprima-s-cfe-sleeper-issue02.pdf",
+  "driveFileId": "1zt-eMxwZey3QqgFX3EAQeV4XqABaZTFz",
+  "safeFilename": "2027-01-01-proton-suprima-s-cfe-sleeper-issue02.pdf",
+  "pdfFileSizeBytes": 9226913,
+  "publishedAt": "2027-01-01",
+  "sampleGuide": false
+}
